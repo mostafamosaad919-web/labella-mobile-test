@@ -1,0 +1,45 @@
+name: mobile-test
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        job: [iphone13, iphone13-slow, iphone13-facebook, iphone13-instagram, iphoneSE-small, iphone8, iphone14promax, iphone13-landscape, iphone13-nostorage, ipad-mini, pixel5, pixel5-slow3g, pixel5-veryslow, pixel5-weakcpu, galaxyS9-facebook, galaxyS5-small, pixel5-dark, pixel5-nostorage, flows-ios, flows-android, flows-bundles-ios, flows-bundles-android, products]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm init -y && npm i playwright && npx playwright install --with-deps webkit chromium
+      - run: node test.js ${{ matrix.job }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r-${{ matrix.job }}
+          path: out
+  report:
+    needs: test
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: out
+          merge-multiple: true
+      - run: |
+          node merge.js
+          cat out/README.md >> $GITHUB_STEP_SUMMARY
+          git config user.name mobile-test
+          git config user.email mobile-test@users.noreply.github.com
+          git checkout --orphan results
+          git rm -rfq --cached .
+          git add out
+          git commit -qm results
+          git push -f origin results
