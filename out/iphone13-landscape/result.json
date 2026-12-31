@@ -1,0 +1,134 @@
+[
+ {
+  "job": "iphone13-landscape",
+  "test": "home",
+  "status": 200,
+  "ready": 4.1,
+  "path": "/",
+  "text": 2535,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [
+   "Load request cancelled blob:https://www.labella-perfume.com/c5899ad5-8a1f-463a-a535-2a2a64201ce7"
+  ],
+  "ok": true
+ },
+ {
+  "job": "iphone13-landscape",
+  "test": "offers",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/collections/bundles",
+  "text": 1282,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": false
+ },
+ {
+  "job": "iphone13-landscape",
+  "test": "men",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/collections/Men-perfumes",
+  "text": 374,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": false
+ },
+ {
+  "job": "iphone13-landscape",
+  "test": "women",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/collections/Women-perfumes",
+  "text": 374,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": false
+ },
+ {
+  "job": "iphone13-landscape",
+  "test": "product",
+  "status": 200,
+  "ready": 4,
+  "path": "/products/Khamrah-Lattafa-man",
+  "text": 1881,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable wPnXoaqY60PQ7ehCPw_970TOfnchtuWk82CDY5xespJz2n68E12_kTm_T8dmtdoh2uNOc6BceDuXnM4w"
+  ],
+  "ok": true
+ },
+ {
+  "job": "iphone13-landscape",
+  "test": "bundle",
+  "status": 200,
+  "ready": 4.6,
+  "path": "/products/bundle-two",
+  "text": 3264,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable tPxKdNT79iR_-DF3-kLt0dAc3lEkQAGG5Tfi5yYjjI9IpTL_D3pVS5FDiC2C6w48DnpKmcDUxa8XmTOQ"
+  ],
+  "ok": true
+ },
+ {
+  "job": "iphone13-landscape",
+  "test": "stage",
+  "status": 200,
+  "ready": 4,
+  "path": "/",
+  "text": 538,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [
+   "Load request cancelled blob:https://www.labella-perfume.com/ad096c46-2a8f-4029-aacf-e184ab9eaa8f"
+  ],
+  "ok": true
+ },
+ {
+  "job": "iphone13-landscape",
+  "test": "policy",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/pages/shipping-policy",
+  "text": 1559,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": false
+ },
+ {
+  "job": "iphone13-landscape",
+  "test": "checkout",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/products/bundle-two",
+  "text": 3436,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable YnMeNvryVSB949OZSBq7NSEBQof5AESuQ4PSJhTje6EYIuEco_0zVUxAnJ4bdiSfrBLayNsyVQQ71pLQ",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable Dma9nL_CpgU_IrxCbmDFYpNBibns8zhVALX_iwLngNT-MXxxDw-fijtBcdamT3Che4ZrAp9OGMzXCWvA",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable RzaBRJaMpua7jBacyzwU0xGK1BhSbTCO_wEucy156jmdaKI1P2jMiYBL9jGlbMDcHJtoJQVwUj7b-J2g",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable UKZrqvzkf3Vu2QzLv7ihhz1FZhhsyjkshJNU5nxZ8GfIRq8uD0mCZ9JkzS-LRUl3wqGWgFN7TkFWA8vg",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable TEO98OfDObtxzdfHNwJmKD2cS0l_GXS8BEpPaje7MIIupHCL6DneJz0tXAIFG2nW99UW1SaVGkuO7s5w",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable xcHDH1NnHrqan22VxrH-1oe7qrL3Pfg0oJx6D0Lnf7AC2ESrO9F-Snlck1V6EJ4YRVEg10WIwAz5hyQQ"
+  ],
+  "ok": false
+ }
+]

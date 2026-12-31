@@ -1,0 +1,130 @@
+[
+ {
+  "job": "iphoneSE-small",
+  "test": "home",
+  "status": 200,
+  "ready": 4,
+  "path": "/",
+  "text": 2535,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": true
+ },
+ {
+  "job": "iphoneSE-small",
+  "test": "offers",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/collections/bundles",
+  "text": 1282,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": false
+ },
+ {
+  "job": "iphoneSE-small",
+  "test": "men",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/collections/Men-perfumes",
+  "text": 374,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": false
+ },
+ {
+  "job": "iphoneSE-small",
+  "test": "women",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/collections/Women-perfumes",
+  "text": 374,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": false
+ },
+ {
+  "job": "iphoneSE-small",
+  "test": "product",
+  "status": 200,
+  "ready": 4.2,
+  "path": "/products/Khamrah-Lattafa-man",
+  "text": 1881,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable Z-c3x8DeJnsnXZPjEUEpFCRherTNq-kxaQ-YN8cO0uG7_m8SOBfIehvRmNTADC15TGpYK4WWbPXKXipA"
+  ],
+  "ok": true
+ },
+ {
+  "job": "iphoneSE-small",
+  "test": "bundle",
+  "status": 200,
+  "ready": 4.1,
+  "path": "/products/bundle-two",
+  "text": 3265,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable 2MjgdqfNX_9uMR9tM9CN4ge4jp5yIdZUhrrMTH_66IzRPLXiNY3onFuUPQzH5TXBcGwtWFQgTKzesziQ"
+  ],
+  "ok": true
+ },
+ {
+  "job": "iphoneSE-small",
+  "test": "stage",
+  "status": 200,
+  "ready": 3.9,
+  "path": "/",
+  "text": 538,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": true
+ },
+ {
+  "job": "iphoneSE-small",
+  "test": "policy",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/pages/shipping-policy",
+  "text": 1559,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": false
+ },
+ {
+  "job": "iphoneSE-small",
+  "test": "checkout",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/products/bundle-two",
+  "text": 3437,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable eE0Aae3SMjZm1qh-SOHj-BCyx19rE2Z0CyAC9Bo4rshPlQUti8nRtbZLxsrwsL55AJOhIZnltZathVUA",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable yJhq8AS_17m3q3WoqZ4m4fk8CLSq9msTceeSH5nw98YZ4D9DRwDNkT-nIXFJJx9wn1w-DHjlOzhqGLMA",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable qpmNhDPPXjNiH_lRKB9MTIyzYIRt0uVo6g3ajxvityPLRyXBY2Gxef1ecQyKW7PBwmwjky7muzKRt9Mg",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable eDgGRUL0ebdgUrrloD9KRkPiNEionz6QOgplS6H1LZSP0RQYjlAIITNQ-trZnEAKG0ELfxBD9vP70IZA",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable fd9eWm3WmIpSD-yIWmYWtR8oKQHzEv--GgyCxGYNzGChO7ghpjw1hJHmgDEYt-36574xnoGflwqldrMg",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable LkJTDbt7UIvJvBcyjvwJoNHPSYB_gWYZ6H6a-sNrF1LUEIjX19sCu96ybsO2yn4MDfEkqWjlMKhiVnZw"
+  ],
+  "ok": false
+ }
+]

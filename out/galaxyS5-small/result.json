@@ -1,0 +1,130 @@
+[
+ {
+  "job": "galaxyS5-small",
+  "test": "home",
+  "status": 200,
+  "ready": 4.2,
+  "path": "/",
+  "text": 2700,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": true
+ },
+ {
+  "job": "galaxyS5-small",
+  "test": "offers",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/collections/bundles",
+  "text": 1284,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": false
+ },
+ {
+  "job": "galaxyS5-small",
+  "test": "men",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/collections/Men-perfumes",
+  "text": 374,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": false
+ },
+ {
+  "job": "galaxyS5-small",
+  "test": "women",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/collections/Women-perfumes",
+  "text": 374,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": false
+ },
+ {
+  "job": "galaxyS5-small",
+  "test": "product",
+  "status": 200,
+  "ready": 4.2,
+  "path": "/products/Khamrah-Lattafa-man",
+  "text": 1884,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED gEiPi62H4_iMnfdxkOQJY84fOgsstH0P8AA0BrEWcBW1p_hpeih7eirwTgx0cbJPjnaMMD_XUNMy3S2A"
+  ],
+  "ok": true
+ },
+ {
+  "job": "galaxyS5-small",
+  "test": "bundle",
+  "status": 200,
+  "ready": 4.3,
+  "path": "/products/bundle-two",
+  "text": 3265,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED Wy5DjZ5nqqGRQS_3IBpK00aR1J3yGdRY5W_y2Hk9mLwWary-4EQ4owKn9il8zto_69bdJ9S2M8O1eFXw"
+  ],
+  "ok": true
+ },
+ {
+  "job": "galaxyS5-small",
+  "test": "stage",
+  "status": 200,
+  "ready": 4.3,
+  "path": "/",
+  "text": 538,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": true
+ },
+ {
+  "job": "galaxyS5-small",
+  "test": "policy",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/pages/shipping-policy",
+  "text": 1560,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": false
+ },
+ {
+  "job": "galaxyS5-small",
+  "test": "checkout",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/products/bundle-two",
+  "text": 3437,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED NM6uYyTsu_EPYhlNXXzBSDW1AUmwhmAXHtXlRFw2mFvlxhpQxzBLXHvoEug8Cmk8ybo0H_uZFTNHfE2w",
+   "net::ERR_NAME_NOT_RESOLVED POCCymtxZmBq-xBKNJ7J--5vq5SM9tDnbXRiP7_ePpSg7ye7GV_AmXcU3B4ceHTkgDOaCWP3mdPLyzMg",
+   "net::ERR_NAME_NOT_RESOLVED GeAWnLQUe_zz_GDQWLnfknM8-miBYcUxl4nU7CJgeKubH1s7j4PFJn4gWSgaETtuU3qktSXObZk8ZIlg",
+   "net::ERR_NAME_NOT_RESOLVED La3QKJlbVeqVvSmxpDy6opd5VEsVK4LBhvCgqp1IEutHDEnkUWdx93bdOZ7ndNaySKZV-BFnJV8f7Wyg",
+   "net::ERR_NAME_NOT_RESOLVED s175u5ElYs0zsoYW5bkFpNjyxph2kxjBTXrfRvX9n3uH83E6M9CzzZvdOccEoaqhLwUtMqZ-Up35wXLQ",
+   "net::ERR_NAME_NOT_RESOLVED graGnfteibI8T6p4jd7yJFcgywm83Y0mvOcYg-8q6zr2aGAbt57gCWrIf_3gQTqVdwlU5tE21XcjacBA"
+  ],
+  "ok": false
+ }
+]

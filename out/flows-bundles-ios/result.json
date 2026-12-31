@@ -1,0 +1,124 @@
+[
+ {
+  "job": "flows-bundles-ios",
+  "test": "bundle-three",
+  "ok": true,
+  "note": "اخترت 2 من 3  | subtotal 720",
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable Ak9DhoKrXkpzjjKr5vjDSY7sNmuMBkgpPTLZPb1UDEBfkt0jhxGcX6zHSQfHibbn7F-Bhu9TN3EV0bqQ",
+   "Load request cancelled https://api.easy-orders.net/api/v1/cart-items/guest/multi",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable dmi4A79dVFhBiv5cDEuL4yORhQaMUPpaYwr9hxWDUiZkzpeqYQnlD0pchEg-DqQ_bFZzV8R2h3mDL43w"
+  ]
+ },
+ {
+  "job": "flows-bundles-ios",
+  "test": "bundle-four",
+  "ok": true,
+  "note": "اخترت 4 من 4 ✓  | subtotal 940",
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable nlUFvv_F9hxY29k8UG3I1g6p-Pl6zn5zuU_Uv93O7zdAN6BNmq4CXGgtCdEDrnPzTAPY8kw7kfiSuE4g",
+   "Load request cancelled https://api.easy-orders.net/api/v1/cart-items/guest/multi",
+   "Load request cancelled https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/order-min",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable jE31dOf4J6HNKZN2J1NEVSBthIuaJTMz6qCsVB_75O3LiXPI5tvDQ3xG2Uo5BWaWRXQfgVu83CIZ-F3w"
+  ]
+ },
+ {
+  "job": "flows-bundles-ios",
+  "test": "bundle-five",
+  "ok": false,
+  "fail": "page.waitForSelector: Timeout 25000ms exceeded. Call log: - waiting for locator('[name=full_name]:visible') to be visible",
+  "errors": [],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable 9S-QxuQRiDo3J3jUcjq5D_UT20CYQ9F5Z05vfq209K6nEC4vUByopTQZwrgZ6NcdesND1FvuTRJ9Cxbw",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable aoqCo2AUin6qoSilwenL-RZA36vgXzpTLANfuZq3m3C7Oum9J92fkOgCg541svJtSJnHYI2LKwkgP6-Q",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable KLkt-yfLcOtWemOYWRYE3xy7iflkKKrMEsb4Gwkl4yHkc4fvzlv_eqPB4UFQTGKwH2AqEbzHlwRRSepg"
+  ]
+ },
+ {
+  "job": "flows-bundles-ios",
+  "test": "bundle-six",
+  "ok": true,
+  "note": "اخترت 1 من تستر واحد ✓  / اخترت 6 من 6 ✓  | subtotal 1380",
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable ZOabO0mDgS8aKXc3DZCLrOEVZb6WWS8gdxcvVvShgjLhGqxYuM5zF6_Un7xXFIm2faLILZqEjt_RMcsQ",
+   "Load request cancelled https://p.easyorders.shop/tr/add-to-cart",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable u8-Rkhnadzc2hPiBIis74NXc7BtcvWOPkfxOwnjVUZZ537FLlpngzp00T5vhdoseqgCzTuTXHykwQHoA"
+  ]
+ },
+ {
+  "job": "flows-bundles-ios",
+  "test": "bundle-seven",
+  "ok": true,
+  "note": "اخترت 2 من 2 تسترات ✓  / اخترت 7 من 7 ✓  | subtotal 1610",
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable J3C-vmT5HxRFuYsMNMJTt34UW5boGIFIhz6fk0jp8j8zTBw0_n_8bCQuRvrgQYH12L_enGEpjL7FmSaQ",
+   "Load request cancelled https://p.easyorders.shop/tr/add-to-cart",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable h2fzEh03Y_ynB-DrYz6FPyERPW-Qgyp9BtBg8GadGFjBVGeCul3dQsT2dpEYWpmaZpDoaj_JV6X6D2qA"
+  ]
+ },
+ {
+  "job": "flows-bundles-ios",
+  "test": "bundle-eight",
+  "ok": true,
+  "note": "اخترت 2 من 2 تسترات ✓  / اخترت 8 من 8 ✓  | subtotal 1840",
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable BvtnzFB8MUvz3jdox1lH5uOqLPrfVN0_aUrkFZKTbG_aLW1C54WMrKUtgyuuOI9KhrEznIo2pIc8d8VA",
+   "Load request cancelled https://p.easyorders.shop/tr/add-to-cart",
+   "Load request cancelled https://api.easy-orders.net/api/v1/cart-items/guest",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable ZJDntGXhnn5y5hVQlb5XYGoE_ed6uQY-10B8VBzXm6I8pujxH3tkMKfEspfXijTMc8MbFBHrjKq5flNg"
+  ]
+ },
+ {
+  "job": "flows-bundles-ios",
+  "test": "bundle-nine",
+  "ok": true,
+  "note": "اخترت 3 من 3 تسترات ✓  / اخترت 9 من 9 ✓  | subtotal 2070",
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable 753HpTBRMF7rxsvBtkVR8aGcrfyEoQo4pZPwQiPe6bPAOjFOJV6r7fbIpok2UMrV_g2g6VCc58QUUzEw",
+   "Load request cancelled https://api.easy-orders.net/api/v1/cart-items/guest/multi",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable -hIAm3sHvKRcgaazEllhWihTkhNzPT5h551kDU8kX2KmaCg1whpsw_pgjXY7i1TvnUK2AWjQ8lcmXWMA"
+  ]
+ },
+ {
+  "job": "flows-bundles-ios",
+  "test": "bundle-ten",
+  "ok": false,
+  "fail": "page.waitForSelector: Timeout 25000ms exceeded. Call log: - waiting for locator('[name=full_name]:visible') to be visible",
+  "errors": [],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable koBcF4txX72WMz7enSnm6RA80B1YRC2xVbLl0VqF3v6t6eNDb5fWCetTdDMJP1imipx4OVi5gQIl4glQ",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable _MzJaLHrRWWJJrK3sx3j3uHN0AscdzAUKAnJzAjrUXxHsz45GXcsHSrFghbqVcs4k3t2T7qiIFZaLATw",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable d7mrWbvb7XsQJQr0rBH775V6j5qYyZ8Rm2cgPYJH8tjKr5vl-m0QCHwTIeMTVgF6RPjm7WTUcOZFrvkA"
+  ]
+ },
+ {
+  "job": "flows-bundles-ios",
+  "test": "bundle-two",
+  "ok": false,
+  "fail": "page.waitForSelector: Timeout 25000ms exceeded. Call log: - waiting for locator('[name=full_name]:visible') to be visible",
+  "errors": [],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable OtZRn8fYXYO35c8X505ky877sWic9PpMDhdi_lldP23ok0KrnEBohS5pY6DjVsbRl4v9YzxZLMNAZdvg",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable FHYWCmzPblfJpJr8rUQUAkSjvCqd9vt6I69hzHVMvVQrpzY49qfB3y13e6eK1ZSbS-Cti2LCX3Tx3I7w",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable y9sR5tgofcY8oKnfzNCjGe9rgv9emtHYwGnQpQviurbla4WoQYTo0exgZFSoT4jWqlppH4CBJOjFE1xg"
+  ]
+ }
+]

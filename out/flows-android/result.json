@@ -1,0 +1,99 @@
+[
+ {
+  "job": "flows-android",
+  "test": "menu",
+  "ok": true,
+  "note": "links 6",
+  "errors": [],
+  "failed": []
+ },
+ {
+  "job": "flows-android",
+  "test": "search",
+  "ok": true,
+  "note": "matches 3",
+  "errors": [],
+  "failed": []
+ },
+ {
+  "job": "flows-android",
+  "test": "addNoSize",
+  "ok": true,
+  "note": "size message",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED FQZXN4PVEwRGpCd6HsVAqXWFEcJBDQfPDxYq0nOoB9JcEStGJUu6jVNVAMR2mBdRaMo7I76K1_aRj1MQ"
+  ]
+ },
+ {
+  "job": "flows-android",
+  "test": "single",
+  "ok": false,
+  "fail": "page.waitForSelector: Timeout 20000ms exceeded. Call log: - waiting for locator('[name=full_name]:visible') to be visible",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED dZdNop46ernEXAMdnuMb0OL0pi-8G8Z3W7wFbHsFwHSQTkNOaEfLJoLg4Xx5QvYQPsm6ljLFpcd384CA",
+   "net::ERR_NAME_NOT_RESOLVED F6s6qfx65E7yMAqsQCSC6KPfx1aHLBIKue0zVRXHmXC2lAIikTbA7-qpI_0aXxOWKMpEp_JbPItQAnoQ"
+  ]
+ },
+ {
+  "job": "flows-android",
+  "test": "minOrder",
+  "ok": false,
+  "note": "min 150 shown false at /products/Khamrah-Lattafa-man",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED nv71zxjRQlY9t3xAjAYATGzj_gZw-uzUQWFudp1YMwUogpPYNwuQwMq-Zm-7EtIAxlKRNbLNMTbYaYLw"
+  ]
+ },
+ {
+  "job": "flows-android",
+  "test": "reload",
+  "ok": false,
+  "fail": "page.waitForSelector: Timeout 40000ms exceeded. Call log: - waiting for locator('[name=full_name]:visible') to be visible",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED d7JPLBzU5nDKYD16eb5B3YE9jdkiw_0UJOB6yv2bE1GmMjIddU8s1Tulk4fJPbWqqXU8YZvetyOHy6Pw",
+   "net::ERR_NAME_NOT_RESOLVED P3xEuQMLt4prSd5Psiv04WE7tN0Ms9UKJK8h_KGa9BeojwmOEFZA1DeerQonDwcG4tQqsTuKXyZpWUcA",
+   "net::ERR_NAME_NOT_RESOLVED wqfun06HQ-kvDbTcrT-2n1TR7Zo11sBxGKhiN9XwjMKl9xrtLDamSVB_lUU_TdN8b3IazZQxXuJ6_Eiw",
+   "net::ERR_NAME_NOT_RESOLVED TfQEWmtM8X8EZp-t7McUuPAFBLD2Csnjs9QpWVb9cmZqToMfdZrKUaFP6h1FeLJIvXXJjdtMnSUAb5-g"
+  ]
+ },
+ {
+  "job": "flows-android",
+  "test": "back",
+  "ok": false,
+  "fail": "locator.click: Timeout 15000ms exceeded. Call log: - waiting for locator('a[href*=\"bundle-three\"]:visible').first()",
+  "errors": [],
+  "failed": []
+ },
+ {
+  "job": "flows-android",
+  "test": "stage",
+  "ok": true,
+  "note": "notes 6, next changes true",
+  "errors": [],
+  "failed": []
+ },
+ {
+  "job": "flows-android",
+  "test": "quiz",
+  "ok": true,
+  "note": "steps 7: L B جديد ✨ مش عارف تختار؟ مساعدك الشخصي في لابيلا قولّه بتحب إيه… ويختارلك عطرك في 15 ثانية + عرض يوفّرلك سؤال 1 من 5 بت",
+  "errors": [],
+  "failed": []
+ },
+ {
+  "job": "flows-android",
+  "test": "validation",
+  "ok": false,
+  "fail": "page.waitForSelector: Timeout 40000ms exceeded. Call log: - waiting for locator('[name=full_name]:visible') to be visible",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED A0bLeLKSW5JULG3z4QXZRgghvPgmZ-dFqyx7EE55HFS2vkLd-O7j9H1H7pSQjRlO_sU50ANmIrbfGS2Q",
+   "net::ERR_NAME_NOT_RESOLVED mUlcSgXVCNb9X2nt33Uss2Vc-TzBNqjoDMftWCVoguNqZ9TQtyOTrAD248ATSlCW1kOECM2UyvkjifMw",
+   "net::ERR_NAME_NOT_RESOLVED k1wn4UAh0AZaNMuib0cZLE2JzMczkgA02hh2CdXY4RcVu5Jf83Y7SJkimn-TOyrDwES9YPHXUHdBkNBQ",
+   "net::ERR_NAME_NOT_RESOLVED V98G6Ie98dnOzkp6z4otd9x0Ox1NhZy5T4wRfOXOXJCdrbzNjrBW0Q7PuGKtBtUQD8tB2MBtQR8w4QyQ"
+  ]
+ }
+]

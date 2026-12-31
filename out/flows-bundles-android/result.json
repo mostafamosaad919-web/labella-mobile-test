@@ -1,0 +1,107 @@
+[
+ {
+  "job": "flows-bundles-android",
+  "test": "bundle-three",
+  "ok": true,
+  "note": "اخترت 3 من 3 ✓  | subtotal 720",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED AeXYqcsxDCj_qCkIPaEVl2H8k30DQ5WPdhDTBhoWmoLSy7pxveTIdMqa_0N0vdJ8znGUBwOILhNUsNZQ",
+   "net::ERR_NAME_NOT_RESOLVED RbhdD71bqojeMnR3Vj7ztdbuHrXDDa2mg2lgoYFeEbc_KCCc2ZT2c_lPHi7F6z6biy8J-t8dv4Sgg8sg"
+  ]
+ },
+ {
+  "job": "flows-bundles-android",
+  "test": "bundle-four",
+  "ok": false,
+  "fail": "page.waitForSelector: Timeout 25000ms exceeded. Call log: - waiting for locator('[name=full_name]:visible') to be visible",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED f1W7WzhC4Kr7fiyO8q1jrBv4eSEqwAkyW83u81CpN-HokFqwXzjz0VdeIj4ov3JV-yjGq1JA4SWfoMjg",
+   "net::ERR_NAME_NOT_RESOLVED qeFRUDwxEiLJcJVleg9wulfk9tc70He92a752oUMDFkcTsIH7bcdU78MKYBC-3N-UT0DaHbcRpILijAg",
+   "net::ERR_NAME_NOT_RESOLVED OpzaBiPzovIw81XmCbl1IZ3IsUyiY8MSL8bKyBIRAXiMidGSk4hVjhbSExo7LJA6XLl6kCXoZFDKVQqg"
+  ]
+ },
+ {
+  "job": "flows-bundles-android",
+  "test": "bundle-five",
+  "ok": false,
+  "fail": "page.waitForSelector: Timeout 25000ms exceeded. Call log: - waiting for locator('[name=full_name]:visible') to be visible",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED OQXwDjIQASN9WNmK2KNp91_J1bs4MSaeRShBtMUUbCsZBRF5IKcAOM0ZTyBlzJt1LLi9viGKzTZjcqhA",
+   "net::ERR_NAME_NOT_RESOLVED li_pTV8Rn2-0XS3hpDWSxLVtWAAEC-rOi-ElHvAZSLqD1a886uhGrsGjhplHAyj6qarVIRif_COSwztg",
+   "net::ERR_NAME_NOT_RESOLVED lGbiOI8PsIoHz5ipbyof3Jf4XIzKxboNyg64gKbTgsO37JCY6ZNCTu81eTIQoeaLfMGFq4BqdWO2_18w"
+  ]
+ },
+ {
+  "job": "flows-bundles-android",
+  "test": "bundle-six",
+  "ok": true,
+  "note": "اخترت 1 من تستر واحد ✓  / اخترت 6 من 6 ✓  | subtotal 1380",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED TDqhk3ZbV_oF-2q-TpZxYmDHfa415K_dCqlzqRslc20A-hFaSHzCRRr5sDHQDo36mPZGMtWHQvc9667g",
+   "net::ERR_ABORTED https://api.easy-orders.net/api/v1/cart-items/guest",
+   "net::ERR_NAME_NOT_RESOLVED N3UUDzK1_R2fu_v_ioRxO42o5XpQ35U7na3KjFoBYi-YuA82uaPRMbp1hRtk9oBHa4zxqDFFqzLs-eng"
+  ]
+ },
+ {
+  "job": "flows-bundles-android",
+  "test": "bundle-seven",
+  "ok": true,
+  "note": "اخترت 2 من 2 تسترات ✓  / اخترت 7 من 7 ✓  | subtotal 1610",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED pesW7xYjkQGWB4NtwZvnS4auc2ULhN97gITgvmWGFoSYm9J5GgmgD2xpuNXlX182ahB9BbUut_QT9Sjw",
+   "net::ERR_NAME_NOT_RESOLVED YRJAkts7E_Ri1P3mkNVriJ86nXlRF3lOCtJI7WdF7a3Vd1sjtXENkezpsRMow0EIOrwvKNneg2o0-Cyw"
+  ]
+ },
+ {
+  "job": "flows-bundles-android",
+  "test": "bundle-eight",
+  "ok": true,
+  "note": "اخترت 2 من 2 تسترات ✓  / اخترت 8 من 8 ✓  | subtotal 1840",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED _uUSViOnVb3K7SqNSwkIn2IP1A-Fa3ElWAuC7DKezPyEhE-jT9arUZrq2XBfT0EXNxCAI3LPVnsG0Kmw",
+   "net::ERR_ABORTED https://p.easyorders.shop/tr/add-to-cart",
+   "net::ERR_NAME_NOT_RESOLVED R9gmCKbdlPp81nqWXFD6e9GjWVbpATQSzE59ZqEQECTxuE-4O5KWLP9toe3Z-cJkvPhrBVcJlPfs_z5A"
+  ]
+ },
+ {
+  "job": "flows-bundles-android",
+  "test": "bundle-nine",
+  "ok": true,
+  "note": "اخترت 3 من 3 تسترات ✓  / اخترت 9 من 9 ✓  | subtotal 2070",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED HmZfpqrKCch0COyd9Z-vusKo02VJk54x-IcnVk3oSe6b6vBMrD-jSZEImHe8BtR7sYUZtD6XwuFmG67A",
+   "net::ERR_NAME_NOT_RESOLVED a_gBokQabVWfp7uNLF0DmxrOmziTQwEUiw5H6nDG2GBlDpXt5qglMStdYx56XZOPxutwntj7rDKN4Sug"
+  ]
+ },
+ {
+  "job": "flows-bundles-android",
+  "test": "bundle-ten",
+  "ok": true,
+  "note": "اخترت 4 من 4 تسترات ✓  / اخترت 10 من 10 ✓  | subtotal 2300",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED 6ED9JDN41WAKGFWIhH4NxxJZa7KZPAboUryNpnI7p9T5KV5UAw7wROrOz7vm46ZgLKd23Rt89rZtO6EA",
+   "net::ERR_ABORTED https://api.easy-orders.net/api/v1/cart-items/guest",
+   "net::ERR_NAME_NOT_RESOLVED w-CbEzbcz9RncV0a2nl6ijhA9s0T-mzMh6k4mudiOkKAnPbbr8RQZVzbMtF1sBjzcchSuAemJFYmG47Q"
+  ]
+ },
+ {
+  "job": "flows-bundles-android",
+  "test": "bundle-two",
+  "ok": false,
+  "fail": "page.waitForSelector: Timeout 25000ms exceeded. Call log: - waiting for locator('[name=full_name]:visible') to be visible",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED HfPqYcUs443hk8rgbqd3wSNCjomlRFodWYU6cbHkTuBq1LXQ6jXNTSbugZy8Kil7dYuXOwRVyw1TSPWQ",
+   "net::ERR_NAME_NOT_RESOLVED TiEw64waHK7DkSDhocSMW1o7_flY6Hwok4u18gMUw0clLN4sGT8E1rQh16-wjbk7ffg8eoYw0IEE0RSQ",
+   "net::ERR_NAME_NOT_RESOLVED uYDal57vpSSyKsZODtBPJc4G_KZDHwCRITSvZxXxneDMbrAo7kxyVNYYnd6VqVPH7H7BG6H6dS7mYOQA"
+  ]
+ }
+]

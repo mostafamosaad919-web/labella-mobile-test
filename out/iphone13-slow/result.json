@@ -1,0 +1,135 @@
+[
+ {
+  "job": "iphone13-slow",
+  "test": "home",
+  "status": 200,
+  "ready": 8.8,
+  "path": "/",
+  "text": 2535,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": true
+ },
+ {
+  "job": "iphone13-slow",
+  "test": "offers",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/collections/bundles",
+  "text": 1281,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": false
+ },
+ {
+  "job": "iphone13-slow",
+  "test": "men",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/collections/Men-perfumes",
+  "text": 374,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": false
+ },
+ {
+  "job": "iphone13-slow",
+  "test": "women",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/collections/Women-perfumes",
+  "text": 374,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": false
+ },
+ {
+  "job": "iphone13-slow",
+  "test": "product",
+  "status": 200,
+  "ready": 5.4,
+  "path": "/products/Khamrah-Lattafa-man",
+  "text": 1881,
+  "broken": [],
+  "wa": "flex",
+  "errors": [
+   "Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full",
+   "Minified React error #423; visit https://reactjs.org/docs/error-decoder.html?invariant=423 for the full message or use the non-minified dev environment for full"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable PSxgIkbJJe0nlAHzuHx4173d8RViA-66j9G9ktS5t0s1_kdKEk8IER0ENgFcnMIsZOWkM-AcHBY4C7jQ"
+  ],
+  "ok": true
+ },
+ {
+  "job": "iphone13-slow",
+  "test": "bundle",
+  "status": 200,
+  "ready": 5.6,
+  "path": "/products/bundle-two",
+  "text": 3264,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable M20SDhtc65ZomtAvhEqrh22D_GSHiaih45QSUlqsr9RvDYjXVtmPN-1MxFzcf8STWgmKzoo8ZYnvf5iA"
+  ],
+  "ok": true
+ },
+ {
+  "job": "iphone13-slow",
+  "test": "stage",
+  "status": 200,
+  "ready": 7.5,
+  "path": "/",
+  "text": 538,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [
+   "Load request cancelled blob:https://www.labella-perfume.com/53fdf43b-15ed-4716-8725-d938e611f058"
+  ],
+  "ok": true
+ },
+ {
+  "job": "iphone13-slow",
+  "test": "policy",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/pages/shipping-policy",
+  "text": 1559,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": false
+ },
+ {
+  "job": "iphone13-slow",
+  "test": "checkout",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/products/bundle-two",
+  "text": 3436,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable MYnWVaGWtIfv6Q2vqvdSI9IM0hPJBm5cS1GrNoIh-FsjWAc_OMC9XW2t3r9nVl7SwpCwtYMUELhO-l9A",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable kZqRYowgXCSRZhgHLSWUZgsvYMP3hEE1qmsAfqxwkXP-FmKrd_Gnx4Zaf9kU4mnTtUErehikvQHxs7Tw",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable CFootIOJl2MHmZ7GcviTSEHiLEoIpb5Orj77pIzztVW8mzsa1OygEqRQ8ve55a1OYWnTp_WKq8-vJDtQ",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable hA0gZli9GFOyIrae7yPyxakuul6dowpDgfk35Dao4Fc_XVSm-qwMTZAo4hSO_efIqkNcukXoDyTyQxhQ",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable P_c_aqUCSS5xGQd64LAqVvRzb6PmwltO4Kzo2vaNHYLS7zGpFG_jPHJWweGI7gwHG5WA2rufZduY10Nw",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable jkKzv7qo8B93dYhk6-1U1Kz3b_pNyo0K_aLqv2IWfmLH0Xklw-ktR2Y-dGeDYa0fzDIjAN357ZTBBsPw"
+  ],
+  "ok": false
+ }
+]

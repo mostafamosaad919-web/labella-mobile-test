@@ -1,0 +1,122 @@
+[
+ {
+  "job": "pixel5-slow3g",
+  "test": "home",
+  "status": 200,
+  "ready": 39.3,
+  "path": "/",
+  "text": 2803,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": true
+ },
+ {
+  "job": "pixel5-slow3g",
+  "test": "offers",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/collections/bundles",
+  "text": 1284,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": false
+ },
+ {
+  "job": "pixel5-slow3g",
+  "test": "men",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/collections/Men-perfumes",
+  "text": 374,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": false
+ },
+ {
+  "job": "pixel5-slow3g",
+  "test": "women",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/collections/Women-perfumes",
+  "text": 374,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": false
+ },
+ {
+  "job": "pixel5-slow3g",
+  "test": "product",
+  "status": 200,
+  "ready": 13.9,
+  "path": "/products/Khamrah-Lattafa-man",
+  "text": 173,
+  "broken": [],
+  "wa": "none",
+  "errors": [],
+  "failed": [],
+  "ok": true
+ },
+ {
+  "job": "pixel5-slow3g",
+  "test": "bundle",
+  "status": 200,
+  "ready": 48.8,
+  "path": "/products/bundle-two",
+  "text": 3265,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": true
+ },
+ {
+  "job": "pixel5-slow3g",
+  "test": "stage",
+  "status": 200,
+  "ready": 39.1,
+  "path": "/",
+  "text": 538,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": true
+ },
+ {
+  "job": "pixel5-slow3g",
+  "test": "policy",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/pages/shipping-policy",
+  "text": 1560,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": false
+ },
+ {
+  "job": "pixel5-slow3g",
+  "test": "checkout",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/products/bundle-two",
+  "text": 3265,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [
+   "net::ERR_ABORTED tform/h/g/turnstile/f/av0/rch/j40q4/0x4AAAAAAD4GKvKmAx73rU-j/auto/fbE/new/normal",
+   "net::ERR_NAME_NOT_RESOLVED bqKwCIyjN7lN8pe2elBP2Fqrvuudbvxqlpc0Kjr6zSYaHvvyXlE2XHqRvwhiwbeK4sEztUBW4JEX75Wg"
+  ],
+  "ok": false
+ }
+]

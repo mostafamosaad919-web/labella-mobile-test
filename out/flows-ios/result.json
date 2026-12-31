@@ -1,0 +1,111 @@
+[
+ {
+  "job": "flows-ios",
+  "test": "menu",
+  "ok": true,
+  "note": "links 6",
+  "errors": [],
+  "failed": [
+   "Load request cancelled blob:https://www.labella-perfume.com/acfda35b-2006-40ad-a376-d67ac096e62b"
+  ]
+ },
+ {
+  "job": "flows-ios",
+  "test": "search",
+  "ok": true,
+  "note": "matches 3",
+  "errors": [],
+  "failed": []
+ },
+ {
+  "job": "flows-ios",
+  "test": "addNoSize",
+  "ok": true,
+  "note": "size message",
+  "errors": [
+   "Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full",
+   "Minified React error #423; visit https://reactjs.org/docs/error-decoder.html?invariant=423 for the full message or use the non-minified dev environment for full"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable q_r0dDUQPR-Rd3hXw7Y9YmMy9vZaJaSLmaW6qZlPUajXZ4EHdGqt5lur48ZdB0ZnB6I-0qXAB5qnE_-Q"
+  ]
+ },
+ {
+  "job": "flows-ios",
+  "test": "single",
+  "ok": false,
+  "fail": "page.waitForSelector: Timeout 20000ms exceeded. Call log: - waiting for locator('[name=full_name]:visible') to be visible",
+  "errors": [
+   "Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full",
+   "Minified React error #423; visit https://reactjs.org/docs/error-decoder.html?invariant=423 for the full message or use the non-minified dev environment for full"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable xcMSNVMsIGMWF6hEch4sesYNeu699swmucC6XLE5FChlve6MYCVDscRzsxaGGS1ikVNOAdhLMLi3OSWQ",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable G9Y9upunoz1K9beW3kPFRDlyfdbqknjoiwsWSOr3o8g49Q5z4EjuAvv4qP0AVYdSqNELbGWW0TxE74jg"
+  ]
+ },
+ {
+  "job": "flows-ios",
+  "test": "minOrder",
+  "ok": false,
+  "note": "min 150 shown false at /products/Khamrah-Lattafa-man",
+  "errors": [
+   "Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full",
+   "Minified React error #423; visit https://reactjs.org/docs/error-decoder.html?invariant=423 for the full message or use the non-minified dev environment for full"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable r84jf-irkDyjWxshOPZtY_JlOZpiVN0w17gLVYEjkFl6uY413avqLgfP9DY33MjUzsy3rWmHxFQzPpmA"
+  ]
+ },
+ {
+  "job": "flows-ios",
+  "test": "reload",
+  "ok": false,
+  "fail": "page.waitForSelector: Timeout 40000ms exceeded. Call log: - waiting for locator('[name=full_name]:visible') to be visible",
+  "errors": [],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable JFZVKUqPEym7C8OEB-j6OUDTL1FeHrJLSPH0I_3HSMuDm9I0Lwya7JcD7PDyp-00ShyRQI3r8hr6oLrg",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable JVl4pivBiUhd6H3C_d7chc_otcT98-RfA4YdFSl0L_8ENTAgzwi4DkSLlGnJO5IEjg7TmIC3b5chDz_w",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable abutZ57Km__KBiSWLp6Ldyzo3CAngOy8yxaFsVryqFhXAwkZ_NO3HAW0P2RTioVJO5gBIP9Q-wZYxvWw",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable muMf-qUPRIA5or52Kerirml4h9Er8MLuVkISdGCijvM85g3Lb3mzsZUnn8KslfjEOaO-18lophZuUDgA"
+  ]
+ },
+ {
+  "job": "flows-ios",
+  "test": "back",
+  "ok": false,
+  "fail": "locator.click: Timeout 15000ms exceeded. Call log: - waiting for locator('a[href*=\"bundle-three\"]:visible').first()",
+  "errors": [],
+  "failed": []
+ },
+ {
+  "job": "flows-ios",
+  "test": "stage",
+  "ok": true,
+  "note": "notes 6, next changes true",
+  "errors": [],
+  "failed": []
+ },
+ {
+  "job": "flows-ios",
+  "test": "quiz",
+  "ok": true,
+  "note": "steps 7: L B جديد ✨ مش عارف تختار؟ مساعدك الشخصي في لابيلا قولّه بتحب إيه… ويختارلك عطرك في 15 ثانية + عرض يوفّرلك سؤال 1 من 5 بت",
+  "errors": [],
+  "failed": [
+   "Load request cancelled blob:https://www.labella-perfume.com/9e3e2334-fa27-42f4-8663-8c93b93076e0"
+  ]
+ },
+ {
+  "job": "flows-ios",
+  "test": "validation",
+  "ok": false,
+  "fail": "page.waitForSelector: Timeout 40000ms exceeded. Call log: - waiting for locator('[name=full_name]:visible') to be visible",
+  "errors": [],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable 7Xyz5f_UkIpyM79ZoCcX6nqELGqBQpXTPdNLBusn7_5bn5dLjgr6HQbR4pabaCMT1URZKsMv9SOT-soQ",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable esx41FXVmpv6P2R0gF2Ljzakg0I2x0bw0gQgTfXNutbJi19EOFGRyRTBZURSG989yzp1mb-VPa0bSVTQ",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable 3qXeGliajPKpMXCG7UjFkMS-GCMDEBNLjBxm-Zk6RhBfE8I5MY1kuEtgdcwFGD9FmSNCFAz_ECi7dR-g"
+  ]
+ }
+]

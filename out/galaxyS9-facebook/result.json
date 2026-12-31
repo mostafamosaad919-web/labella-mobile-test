@@ -1,0 +1,132 @@
+[
+ {
+  "job": "galaxyS9-facebook",
+  "test": "home",
+  "status": 200,
+  "ready": 6.1,
+  "path": "/",
+  "text": 2700,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [
+   "net::ERR_ABORTED https://files.easy-orders.net/1783218472705589812.png"
+  ],
+  "ok": true
+ },
+ {
+  "job": "galaxyS9-facebook",
+  "test": "offers",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/collections/bundles",
+  "text": 1284,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": false
+ },
+ {
+  "job": "galaxyS9-facebook",
+  "test": "men",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/collections/Men-perfumes",
+  "text": 374,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": false
+ },
+ {
+  "job": "galaxyS9-facebook",
+  "test": "women",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/collections/Women-perfumes",
+  "text": 374,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": false
+ },
+ {
+  "job": "galaxyS9-facebook",
+  "test": "product",
+  "status": 200,
+  "ready": 5.9,
+  "path": "/products/Khamrah-Lattafa-man",
+  "text": 1884,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED lv8JuQ6sQpyw7gsQW_FlRivipgwc9Q7YMSAKabo_nOtIVd1Q9qBb6jmxo4GsLmXyd0OiuQE0KfDLBw1Q"
+  ],
+  "ok": true
+ },
+ {
+  "job": "galaxyS9-facebook",
+  "test": "bundle",
+  "status": 200,
+  "ready": 6.4,
+  "path": "/products/bundle-two",
+  "text": 3265,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED 7ETY5wQqcY9ihlbQGlDr6PV1algCVPUPWSa2Y0KOD1egl8SFbDRAzKXl8q5NfdZt-pqiY5ZQk9bw3mtw"
+  ],
+  "ok": true
+ },
+ {
+  "job": "galaxyS9-facebook",
+  "test": "stage",
+  "status": 200,
+  "ready": 5.9,
+  "path": "/",
+  "text": 538,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": true
+ },
+ {
+  "job": "galaxyS9-facebook",
+  "test": "policy",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/pages/shipping-policy",
+  "text": 1560,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [],
+  "ok": false
+ },
+ {
+  "job": "galaxyS9-facebook",
+  "test": "checkout",
+  "status": 200,
+  "ready": "NEVER",
+  "path": "/products/bundle-two",
+  "text": 3437,
+  "broken": [],
+  "wa": "flex",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED sOM7wUkpzZvlcfkFqJfKQUhsZSV79SLwmsWPe75Cu-Ly5N-lXCtFuTgYIO_1TtVpMgLf8fwft611h6wQ",
+   "net::ERR_NAME_NOT_RESOLVED dx8jQl9Gnvv5aaLCYN8w0mVxKs7UETPVrVz9txKIpR-eofdrezfI6nwaUPT6bpbp26U5X1Vywy1R1Y5Q",
+   "net::ERR_NAME_NOT_RESOLVED VR-jJymCu4lDYIlKCbH02UKwrMoCvOBtfNRmL4Fgs0laG78GZ9Ow4YqTiTNtNrvqlbJcQbakIFlITmPw",
+   "net::ERR_NAME_NOT_RESOLVED s3PqQqsJ1x_NeEWkZqVqWqcZYdhB_wzHEGp2Gx0NXHN9SP8gik9Y-huD2N5d-TExdxJoBq7qynh5M6QA",
+   "net::ERR_NAME_NOT_RESOLVED djwZROEYqVDjJavX7MqSXLs_LP-LCq8NFVEYI_4lQzBdgWMv2oa1oLnvjvlr8vsbfkjz4K9gpUnq5Fgw",
+   "net::ERR_NAME_NOT_RESOLVED x180yKVcZoQqreYZJmELVB0eije0p8Livwt_NxbZZgyQf0QLEPMgU8GBmF6Hq8WLawJXyyx4yh4lzB1A"
+  ],
+  "ok": false
+ }
+]
