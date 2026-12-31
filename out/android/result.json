@@ -1,0 +1,57 @@
+[
+ {
+  "job": "android",
+  "test": "logo",
+  "ok": true,
+  "note": "480x480 pages 1 180KB -> 40KB"
+ },
+ {
+  "job": "android",
+  "test": "home",
+  "ok": true,
+  "note": "first 1269ms, gone 2613ms",
+  "errors": []
+ },
+ {
+  "job": "android",
+  "test": "click-bundles",
+  "ok": true,
+  "note": "bundles",
+  "errors": []
+ },
+ {
+  "job": "android",
+  "test": "click-Men-",
+  "ok": true,
+  "note": "Men-perfumes",
+  "errors": []
+ },
+ {
+  "job": "android",
+  "test": "click-Women-",
+  "ok": true,
+  "note": "Women-perfumes",
+  "errors": []
+ },
+ {
+  "job": "android",
+  "test": "no-first-elsewhere",
+  "ok": true,
+  "note": "stage and checkout",
+  "errors": []
+ },
+ {
+  "job": "android",
+  "test": "buy",
+  "ok": true,
+  "note": "reached checkout",
+  "errors": []
+ },
+ {
+  "job": "android",
+  "test": "home-to-product-back",
+  "ok": true,
+  "note": "after back: 0",
+  "errors": []
+ }
+]

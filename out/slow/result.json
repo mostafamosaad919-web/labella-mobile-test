@@ -1,0 +1,114 @@
+[
+ {
+  "job": "slow",
+  "test": "logo",
+  "ok": true,
+  "note": "480x480 pages 1 180KB -> 40KB"
+ },
+ {
+  "job": "slow",
+  "test": "home-now",
+  "main": 40.3,
+  "left": 0,
+  "errors": [],
+  "ok": true
+ },
+ {
+  "job": "slow",
+  "test": "home-new",
+  "first": 11.3,
+  "main": 37.1,
+  "left": 0,
+  "errors": [],
+  "ok": true
+ },
+ {
+  "job": "slow",
+  "test": "home-now",
+  "main": 38.9,
+  "left": 0,
+  "errors": [],
+  "ok": true
+ },
+ {
+  "job": "slow",
+  "test": "home-new",
+  "first": 11.3,
+  "main": 37,
+  "left": 0,
+  "errors": [],
+  "ok": true
+ },
+ {
+  "job": "slow",
+  "test": "product-now",
+  "main": 33.3,
+  "left": 0,
+  "errors": [
+   "Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environmen",
+   "Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environmen",
+   "Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environmen"
+  ],
+  "ok": true
+ },
+ {
+  "job": "slow",
+  "test": "product-new",
+  "main": 15,
+  "left": 0,
+  "errors": [],
+  "ok": true
+ },
+ {
+  "job": "slow",
+  "test": "product-now",
+  "main": 33.2,
+  "left": 0,
+  "errors": [
+   "Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environmen",
+   "Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environmen",
+   "Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environmen"
+  ],
+  "ok": true
+ },
+ {
+  "job": "slow",
+  "test": "product-new",
+  "main": 14.8,
+  "left": 0,
+  "errors": [],
+  "ok": true
+ },
+ {
+  "job": "slow",
+  "test": "bundle-now",
+  "main": 33,
+  "left": 0,
+  "errors": [],
+  "ok": true
+ },
+ {
+  "job": "slow",
+  "test": "bundle-new",
+  "main": 14.4,
+  "left": 0,
+  "errors": [],
+  "ok": true
+ },
+ {
+  "job": "slow",
+  "test": "bundle-now",
+  "main": 33.1,
+  "left": 0,
+  "errors": [],
+  "ok": true
+ },
+ {
+  "job": "slow",
+  "test": "bundle-new",
+  "main": 14.9,
+  "left": 0,
+  "errors": [],
+  "ok": true
+ }
+]

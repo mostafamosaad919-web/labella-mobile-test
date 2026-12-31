@@ -1,0 +1,60 @@
+[
+ {
+  "job": "ios",
+  "test": "logo",
+  "ok": true,
+  "note": "480x480 pages 1 180KB -> 40KB"
+ },
+ {
+  "job": "ios",
+  "test": "home",
+  "ok": true,
+  "note": "first 2400ms, gone 4423ms",
+  "errors": []
+ },
+ {
+  "job": "ios",
+  "test": "click-bundles",
+  "ok": true,
+  "note": "bundles",
+  "errors": []
+ },
+ {
+  "job": "ios",
+  "test": "click-Men-",
+  "ok": true,
+  "note": "Men-perfumes",
+  "errors": []
+ },
+ {
+  "job": "ios",
+  "test": "click-Women-",
+  "ok": true,
+  "note": "Women-perfumes",
+  "errors": []
+ },
+ {
+  "job": "ios",
+  "test": "no-first-elsewhere",
+  "ok": true,
+  "note": "stage and checkout",
+  "errors": []
+ },
+ {
+  "job": "ios",
+  "test": "buy",
+  "ok": true,
+  "note": "reached checkout",
+  "errors": [
+   "Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environmen",
+   "Minified React error #423; visit https://reactjs.org/docs/error-decoder.html?invariant=423 for the full message or use the non-minified dev environmen"
+  ]
+ },
+ {
+  "job": "ios",
+  "test": "home-to-product-back",
+  "ok": true,
+  "note": "after back: 0",
+  "errors": []
+ }
+]
