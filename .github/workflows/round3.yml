@@ -1,0 +1,44 @@
+name: round3
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 7
+      matrix:
+        job: [slow, ios, android]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm init -y && npm i playwright sharp && npx playwright install --with-deps webkit chromium
+      - run: node round3.js ${{ matrix.job }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r-${{ matrix.job }}
+          path: out
+  report:
+    needs: test
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: out
+          merge-multiple: true
+      - run: |
+          node merge.js
+          git config user.name mobile-test
+          git config user.email mobile-test@users.noreply.github.com
+          git checkout --orphan results3
+          git rm -rfq --cached .
+          git add out
+          git commit -qm results
+          git push -f origin results3
