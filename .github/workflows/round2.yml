@@ -1,0 +1,44 @@
+name: round2
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 7
+      matrix:
+        job: [flows-v4-android, flows-v4-ios, flows-bundles-v4-android, flows-bundles-v4-ios, flows-v1-android, perf-home, perf-product]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm init -y && npm i playwright && npx playwright install --with-deps webkit chromium
+      - run: node round2.js && node t2.js ${{ matrix.job }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r-${{ matrix.job }}
+          path: out
+  report:
+    needs: test
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: out
+          merge-multiple: true
+      - run: |
+          node merge.js
+          git config user.name mobile-test
+          git config user.email mobile-test@users.noreply.github.com
+          git checkout --orphan results2
+          git rm -rfq --cached .
+          git add out
+          git commit -qm results
+          git push -f origin results2
