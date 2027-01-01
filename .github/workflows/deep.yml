@@ -1,0 +1,38 @@
+name: deep
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        job: ["checkout:android", "checkout:ios", "offers:android", "offers:ios", "offers:ios-small", "home:android", "home:ios", "links:android", "layout:android", "broken:android", "search:android", "soak:android", "soak:ios", "monkey:android1", "monkey:android2", "monkey:ios1", "monkey:ios2", "products:android1of3", "products:android2of3", "products:android3of3", "products:ios1of3", "products:ios2of3", "products:ios3of3"]
+    steps:
+      - uses: actions/checkout@v4
+      - run: cd deep && npm init -y && npm i playwright && npx playwright install --with-deps webkit chromium
+      - run: cd deep && node deep.js "${{ matrix.job }}"
+      - id: n
+        if: always()
+        run: echo "n=$(echo '${{ matrix.job }}' | tr ':' '_')" >> $GITHUB_OUTPUT
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: d-${{ steps.n.outputs.n }}
+          path: deep/deep
+      - name: save results of this job
+        if: always()
+        run: |
+          N=${{ steps.n.outputs.n }}
+          mkdir -p /tmp/o && cp -r deep/deep/* /tmp/o/ || true
+          git config user.name mobile-test
+          git config user.email mobile-test@users.noreply.github.com
+          git checkout --orphan "deep-$N"
+          git rm -rfq --cached .
+          rm -rf out7 && mkdir out7 && cp -r /tmp/o/* out7/ || true
+          git add -f out7
+          git commit -qm results --allow-empty
+          git push -f origin "deep-$N"
