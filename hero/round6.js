@@ -6,7 +6,7 @@ const BOOT = fs.readFileSync('boot.js', 'utf8');
 const IMG = { 'lbw_bg.webp': fs.readFileSync('bg.webp'), 'lbw_logo.webp': fs.readFileSync('logo.webp') };
 const BLOCK = /facebook\.(com|net)|statics\.easy-orders\.net|missed-orders|\/api\/v1\/logs|\/api\/v1\/orders?(\/|\?|$)/, sleep = ms => new Promise(r => setTimeout(r, ms)), out = [];
 const rec = r => { out.push(r); console.log(JSON.stringify(r)); fs.writeFileSync(DIR + '/result.json', JSON.stringify(out, null, 1)); };
-async function open(b, dev, fix, slow) {
+async function open(b, dev, fix, slow) { fix = 0; /* live site as it is */
   const c = await b.newContext({ ...dev, locale: 'ar-EG' }), p = await c.newPage(); p.E = []; p.bytes = 0; p.on('pageerror', e => p.E.push(String(e.message).slice(0, 150)));
   await p.route('**/*', async rt => { const q = rt.request(), u = q.url(); if (BLOCK.test(u)) return rt.abort().catch(() => {});
     try {
@@ -23,7 +23,7 @@ const st = () => { const w = document.getElementById('lbw'), bt = document.getEl
   return { hero: !!(w && w.offsetHeight), boot: !!bt, btn: !!((bt && bt.offsetHeight) || (w && w.querySelector('.wl-b a').offsetHeight)), inFlow: !!(w && w.closest('main')), ov: !!document.getElementById('lbw-ov'), heroTop: h(w), heroH: w && w.offsetHeight, lboTop: h(l), vh: innerHeight, logoOp: lg && getComputedStyle(lg).opacity, hdrBg: (e => e && getComputedStyle(e).backgroundColor)(document.querySelector('header')), bottle: !!(e => e && e.offsetHeight)(document.querySelector('.lb-sequence-wrapper')), vid: !!document.querySelector('.lb-sequence-video'), wide: document.body.scrollWidth - innerWidth, n: document.querySelectorAll('#lbw').length }; };
 (async () => {
   if (JOB === 'slow') { const b = await chromium.launch();
-    for (const fix of [1, 1]) { const p = await open(b, D['Pixel 5'], fix, 1), t0 = Date.now(), r = { test: fix ? 'new' : 'now' }, T = [3, 6, 10, 15, 20, 30, 40, 50]; p.goto(BASE + '/', { timeout: 120000 }).catch(() => {});
+    for (const fix of [1]) { const p = await open(b, D['Pixel 5'], fix, 1), t0 = Date.now(), r = { test: fix ? 'new' : 'now' }, T = [3, 6, 10, 15, 20, 30, 40, 50]; p.goto(BASE + '/', { timeout: 120000 }).catch(() => {});
       while (Date.now() - t0 < 75000) { const s = (Date.now() - t0) / 1000, v = await p.evaluate(st).catch(() => null);
         if (v) { if (v.btn && !r.buttons) r.buttons = +s.toFixed(1); if (v.lboTop !== null && !r.offers) r.offers = +s.toFixed(1); if (v.inFlow && !r.inPage) r.inPage = +s.toFixed(1); }
         if (T.length && s >= T[0]) { const n = T.shift(), g = await p.cdp.send('Page.captureScreenshot', { format: 'jpeg', quality: 55 }).catch(() => null); if (g) fs.writeFileSync(`${DIR}/${r.test}-${n}s.jpg`, Buffer.from(g.data, 'base64')); } await sleep(200); }
