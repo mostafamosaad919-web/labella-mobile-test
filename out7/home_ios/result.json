@@ -1,0 +1,1080 @@
+[
+ {
+  "test": "sections in order",
+  "try": 1,
+  "ok": true,
+  "note": [
+   [
+    "home_section_container css-1yrdzub",
+    0,
+    1105,
+    "LA BELLA PERFUME شوف العروض عطور رجالي ع"
+   ],
+   [
+    "lbw",
+    0,
+    602,
+    "LA BELLA PERFUME شوف العروض عطور رجالي ع"
+   ],
+   [
+    "lb-mob-offers",
+    574,
+    521,
+    "عروض لا بيلا كل ما تزوّد قطعة، توفّر أكت"
+   ],
+   [
+    "lbdPill",
+    1119,
+    66,
+    "L B L B L B ★★★★★ شوف آراء عملائنا اضغط "
+   ],
+   [
+    "home_section_container css-1yrdzub",
+    1191,
+    777,
+    "الأقسام LA BELLA LA BELLA عطور حريمي تسو"
+   ],
+   [
+    "lb-categories-section",
+    1201,
+    757,
+    "الأقسام LA BELLA LA BELLA عطور حريمي تسو"
+   ],
+   [
+    "home_section_container css-1yrdzub",
+    1968,
+    536,
+    "PREMIUM OIL COLLECTION أكتشف قسم التولات"
+   ],
+   [
+    "lb-toulat",
+    1978,
+    516,
+    "PREMIUM OIL COLLECTION أكتشف قسم التولات"
+   ],
+   [
+    "lbQuiz",
+    2526,
+    560,
+    "L B جديد ✨ مش عارف تختار؟ مساعدك الشخصي "
+   ],
+   [
+    "lbm-pairs",
+    3107,
+    518,
+    "LA BELLA DUOS ثنائيات لابيلا عطرين بيكمّ"
+   ],
+   [
+    "lbs-spray",
+    3635,
+    745,
+    "رشّة من لابيلا الكل رجالي حريمي 🌿 فلتر "
+   ],
+   [
+    "lbm-spot",
+    4391,
+    718,
+    "LA BELLA SELECTED اختيار لابيلا الأكثر ط"
+   ],
+   [
+    "home_section_container css-1yrdzub",
+    5108,
+    689,
+    "LA BELLA — آراء حقيقية قبل ما تطلب، شوف "
+   ],
+   [
+    "lbDeck",
+    5108,
+    689,
+    "LA BELLA — آراء حقيقية قبل ما تطلب، شوف "
+   ]
+  ],
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 0.1
+ },
+ {
+  "test": "big empty gaps",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "H": 7024
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 0.5
+ },
+ {
+  "test": "selected tab رجالي",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "cards": [
+    "/products/Khamrah-Lattafa-man",
+    "/products/Black-Afgano-Nasomatto",
+    "/products/Sauvage-Dior"
+   ],
+   "broken": 0,
+   "opened": "/products/Khamrah-Lattafa-man"
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 0.7
+ },
+ {
+  "test": "selected tab حريمي",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "cards": [
+    "/products/Coco-Mademoiselle-Chanel",
+    "/products/Burberry-Her",
+    "/products/Love-is-Heavenly-Victoria-Secret"
+   ],
+   "broken": 0,
+   "opened": "/products/Coco-Mademoiselle-Chanel"
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 0.9
+ },
+ {
+  "test": "selected tab VIP",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "cards": [
+    "/products/Pacific-Chill-Louis-Vuitton-Man",
+    "/products/Imagination-Louis-Vuitton",
+    "/products/SIDEEFFECT"
+   ],
+   "broken": 0,
+   "opened": "/products/Pacific-Chill-Louis-Vuitton-Man"
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 1.1
+ },
+ {
+  "test": "duo card 0",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "name": "+ يوم وليل واحد فريش للشغل والنهار… وواحد دافي للسهرة سوفاج ديور + خمرة 510 ج540 ج خدهم سوا ←",
+   "sub": 510
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 1.5
+ },
+ {
+  "test": "duo card 1",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "name": "+ ليك وليها هدية لاتنين… كل واحد ريحته بلاك افغانو + كوكو شانيل 510 ج540 ج خدهم سوا ←",
+   "sub": 510
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 1.8
+ },
+ {
+  "test": "duo card 2",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "name": "+ صيف وشتا خفيف للحر… وتقيل للبرد لاكوست وايت + عود بوكية 510 ج540 ج خدهم سوا ←",
+   "sub": 510
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f"
+  ],
+  "min": 2.1
+ },
+ {
+  "test": "duo card 3",
+  "try": 1,
+  "ok": true,
+  "note": "no such card",
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 2.3
+ },
+ {
+  "test": "duo card 4",
+  "try": 1,
+  "ok": true,
+  "note": "no such card",
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 2.4
+ },
+ {
+  "test": "duo card 5",
+  "try": 1,
+  "ok": true,
+  "note": "no such card",
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 2.6
+ },
+ {
+  "test": "duo card 6",
+  "try": 1,
+  "ok": true,
+  "note": "no such card",
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 2.8
+ },
+ {
+  "test": "duo card 7",
+  "try": 1,
+  "ok": true,
+  "note": "no such card",
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 2.9
+ },
+ {
+  "test": "quiz path 0",
+  "try": 1,
+  "ok": false,
+  "fail": "locator.innerText: Timeout 15000ms exceeded. Call log: - waiting for locator('#lbQuiz').locator('button:visible').filter({ hasNotText: /التالي|رجوع|اختار واحد أو أكتر/ }).nth(5)",
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 3.6
+ },
+ {
+  "test": "quiz path 0",
+  "try": 2,
+  "ok": true,
+  "note": {
+   "path": [
+    "رجالي ثبات وفخامة",
+    "للجنسين يليق على ا",
+    "🎩 المناسبات",
+    "💼 الشغل واليوم ال",
+    "🪵 خشبية وراقية",
+    "🪵 خشبية وراقية",
+    "(stuck?)",
+    "🪵 خشبية وراقية",
+    "🪵 خشبية وراقية",
+    "(stuck?)",
+    "🪵 خشبية وراقية",
+    "🪵 خشبية وراقية",
+    "(stuck?)",
+    "🪵 خشبية وراقية",
+    "🌊 فريش ومنعشة",
+    "❄️ الشتا",
+    "🎁 + 2 تستر هدية 8"
+   ],
+   "result": "ة + عرض يوفّرلك ✨ دول أنسب 8 عطور ليك 1رجالي جينتل مان سوسايتي خشبي • شتوي 2رجالي بي ام دبليو فريش و خشبي • لطول السنة 3رجالي ديور هوم انتنس خشبي • شتوي 4رجالي سوفاج ديور فريش • لطول السنة 5رجالي بلو شانيل فريش و خشبي • لطول السنة 6رجالي باكو ريبان القديم خشبي و فريش • لطول السنة 7رجالي كريد افينتوس فريش و خشبي • لطول السنة 8رجا",
+   "B": [
+    "اطلبهم في عرض الثمانية قطع بـ 1840 ج 2250 + 🎁 ← اضغط وكمّل بياناتك على طول",
+    "🔄 وريني اختيارات تانية تناسبك",
+    "↺ جاوب تاني"
+   ],
+   "end": "اطلبهم في عرض الثمانية قطع بـ 1840 ج 2250 + 🎁 ← اضغط وكمّل بياناتك على طول -> /products/bundle-eight "
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 4.4
+ },
+ {
+  "test": "quiz path 1",
+  "try": 1,
+  "ok": false,
+  "fail": "locator.innerText: Timeout 15000ms exceeded. Call log: - waiting for locator('#lbQuiz').locator('button:visible').filter({ hasNotText: /التالي|رجوع|اختار واحد أو أكتر/ }).nth(4)",
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 5
+ },
+ {
+  "test": "quiz path 1",
+  "try": 2,
+  "ok": true,
+  "note": {
+   "path": [
+    "للجنسين يليق على ا",
+    "💼 الشغل واليوم ال",
+    "🍯 حلوة ودافية",
+    "☀️ الصيف",
+    "4 عطور 940 ج القطع"
+   ],
+   "result": "ة + عرض يوفّرلك ✨ دول أنسب 4 عطور ليك 1حريمي ايدول لانكوم فريش و حلو • صيفي 2للجنسين مانسيرا روز فانيلا حلو • لطول السنة 3للجنسين 40 عقده زيرجوف فريش • صيفي 4رجالي لابو جان بول حلو و فريش • صيفي اطلبهم في عرض الأربع قطع بـ 940 ج 1080 ← اضغط وكمّل بياناتك على طول الشحن مرة واحدة • الدفع عند الاستلام • تقدر تغيّر أي عطر قبل ما تطل",
+   "B": [
+    "اطلبهم في عرض الأربع قطع بـ 940 ج 1080 ← اضغط وكمّل بياناتك على طول",
+    "🔄 وريني اختيارات تانية تناسبك",
+    "↺ جاوب تاني"
+   ],
+   "end": "اطلبهم في عرض الأربع قطع بـ 940 ج 1080 ← اضغط وكمّل بياناتك على طول -> /checkout اجمالي المنتجات 940"
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 5.6
+ },
+ {
+  "test": "quiz path 2",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "path": [
+    "حريمي رقة وأنوثة",
+    "رجالي ثبات وفخامة",
+    "🌙 الخروجات",
+    "🌊 فريش ومنعشة",
+    "❄️ الشتا",
+    "🔁 طول السنة",
+    "🎁 + تستر هدية 6 ع"
+   ],
+   "result": "ة + عرض يوفّرلك ✨ دول أنسب 6 عطور ليك 1رجالي سوفاج ديور فريش • لطول السنة 2حريمي سي ريد حلو • شتوي 3حريمي بربري هير حلو و فريش • لطول السنة 4رجالي التراميل جان بول حلو • شتوي 5رجالي بي ام دبليو فريش و خشبي • لطول السنة 6حريمي 212 سكسي حلو • شتوي 🎁 تستر هدية (10 ملي) اخترناهملك كمان بلو شانيل رجالي اطلبهم في عرض الست قطع بـ 1380",
+   "B": [
+    "اطلبهم في عرض الست قطع بـ 1380 ج 1665 + 🎁 ← اضغط وكمّل بياناتك على طول",
+    "🔄 وريني اختيارات تانية تناسبك",
+    "↺ جاوب تاني"
+   ],
+   "end": "اطلبهم في عرض الست قطع بـ 1380 ج 1665 + 🎁 ← اضغط وكمّل بياناتك على طول -> /checkout "
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 6.2
+ },
+ {
+  "test": "quiz path 3",
+  "try": 1,
+  "ok": false,
+  "fail": "locator.innerText: Timeout 15000ms exceeded. Call log: - waiting for locator('#lbQuiz').locator('button:visible').filter({ hasNotText: /التالي|رجوع|اختار واحد أو أكتر/ }).nth(2)",
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f"
+  ],
+  "min": 6.9
+ },
+ {
+  "test": "quiz path 3",
+  "try": 2,
+  "ok": true,
+  "note": {
+   "path": [
+    "حريمي رقة وأنوثة",
+    "💼 الشغل واليوم ال",
+    "🕌 عود وشرقي",
+    "🔁 طول السنة",
+    "❄️ الشتا",
+    "الأكثر طلبًا 3 عطو"
+   ],
+   "result": "ة + عرض يوفّرلك ✨ دول أنسب 3 عطور ليك 1للجنسين ريد توباكو مانسيرا عودي • شتوي 2حريمي كوكو شانيل فريش و خشبي • لطول السنة 3للجنسين الكسندرا 2 زيرجوف عودي و خشبي • شتوي اطلبهم في عرض الثلاث قطع بـ 720 ج 810 ← اضغط وكمّل بياناتك على طول الشحن مرة واحدة • الدفع عند الاستلام • تقدر تغيّر أي عطر قبل ما تطلب 🔄 وريني اختيارات تانية تنا",
+   "B": [
+    "اطلبهم في عرض الثلاث قطع بـ 720 ج 810 ← اضغط وكمّل بياناتك على طول",
+    "🔄 وريني اختيارات تانية تناسبك",
+    "↺ جاوب تاني"
+   ],
+   "end": "اطلبهم في عرض الثلاث قطع بـ 720 ج 810 ← اضغط وكمّل بياناتك على طول -> /checkout اجمالي المنتجات 720"
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 7.5
+ },
+ {
+  "test": "quiz path 4",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "path": [
+    "حريمي رقة وأنوثة",
+    "🌙 الخروجات",
+    "🍯 حلوة ودافية",
+    "☀️ الصيف",
+    "🎁 + تستر هدية 6 ع"
+   ],
+   "result": "ة + عرض يوفّرلك ✨ دول أنسب 6 عطور ليك 1حريمي لافي بيل حلو • لطول السنة 2حريمي بربري هير حلو و فريش • لطول السنة 3حريمي يارا حلو • لطول السنة 4حريمي لاف اذ هفنلي فريش و حلو • صيفي 5للجنسين مانسيرا روز فانيلا حلو • لطول السنة 6حريمي بمب شيل فريش و حلو • صيفي 🎁 تستر هدية (10 ملي) اخترناهملك كمان ايدول لانكوم حريمي اطلبهم في عرض ال",
+   "B": [
+    "اطلبهم في عرض الست قطع بـ 1380 ج 1665 + 🎁 ← اضغط وكمّل بياناتك على طول",
+    "🔄 وريني اختيارات تانية تناسبك",
+    "↺ جاوب تاني"
+   ],
+   "end": "اطلبهم في عرض الست قطع بـ 1380 ج 1665 + 🎁 ← اضغط وكمّل بياناتك على طول -> /checkout "
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 8.1
+ },
+ {
+  "test": "quiz path 5",
+  "try": 1,
+  "ok": false,
+  "fail": "locator.innerText: Timeout 15000ms exceeded. Call log: - waiting for locator('#lbQuiz').locator('button:visible').filter({ hasNotText: /التالي|رجوع|اختار واحد أو أكتر/ }).nth(4)",
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 8.7
+ },
+ {
+  "test": "quiz path 5",
+  "try": 2,
+  "ok": true,
+  "note": {
+   "path": [
+    "للجنسين يليق على ا",
+    "للجنسين يليق على ا",
+    "(stuck?)",
+    "للجنسين يليق على ا",
+    "رجالي ثبات وفخامة",
+    "🎩 المناسبات",
+    "🍯 حلوة ودافية",
+    "❄️ الشتا",
+    "🎁 + 2 تستر هدية 8"
+   ],
+   "result": "ة + عرض يوفّرلك ✨ دول أنسب 8 عطور ليك 1للجنسين كيالي فانيلا 28 حلو • شتوي 2رجالي التراميل جان بول حلو • شتوي 3للجنسين مضاوي حلو و عودي • شتوي 4للجنسين كلمات حلو و عودي • شتوي 5رجالي لومال الكسير حلو • شتوي 6رجالي سيلفر سنت حلو و خشبي • لطول السنة 7للجنسين خمرة حلو و عودي • شتوي 8رجالي استرونجر وذ يو انتنس حلو • شتوي 🎁 2 تسترات ",
+   "B": [
+    "اطلبهم في عرض الثمانية قطع بـ 1840 ج 2250 + 🎁 ← اضغط وكمّل بياناتك على طول",
+    "🔄 وريني اختيارات تانية تناسبك",
+    "↺ جاوب تاني"
+   ],
+   "end": "اطلبهم في عرض الثمانية قطع بـ 1840 ج 2250 + 🎁 ← اضغط وكمّل بياناتك على طول -> /products/bundle-eight "
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 9.4
+ },
+ {
+  "test": "quiz path 6",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "path": [
+    "حريمي رقة وأنوثة",
+    "🌙 الخروجات",
+    "🌊 فريش ومنعشة",
+    "❄️ الشتا",
+    "الأكثر طلبًا 3 عطو"
+   ],
+   "result": "ة + عرض يوفّرلك ✨ دول أنسب 3 عطور ليك 1حريمي بربري هير حلو و فريش • لطول السنة 2حريمي 212 سكسي حلو • شتوي 3حريمي كوكو شانيل فريش و خشبي • لطول السنة اطلبهم في عرض الثلاث قطع بـ 720 ج 810 ← اضغط وكمّل بياناتك على طول الشحن مرة واحدة • الدفع عند الاستلام • تقدر تغيّر أي عطر قبل ما تطلب 🔄 وريني اختيارات تانية تناسبك عندنا أكتر من ",
+   "B": [
+    "اطلبهم في عرض الثلاث قطع بـ 720 ج 810 ← اضغط وكمّل بياناتك على طول",
+    "🔄 وريني اختيارات تانية تناسبك",
+    "↺ جاوب تاني"
+   ],
+   "end": "اطلبهم في عرض الثلاث قطع بـ 720 ج 810 ← اضغط وكمّل بياناتك على طول -> /checkout اجمالي المنتجات 720"
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 10
+ },
+ {
+  "test": "quiz path 7",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "path": [
+    "حريمي رقة وأنوثة",
+    "🎩 المناسبات",
+    "🌊 فريش ومنعشة",
+    "❄️ الشتا",
+    "❄️ الشتا",
+    "(stuck?)",
+    "❄️ الشتا",
+    "🔁 طول السنة",
+    "🎁 + 2 تستر هدية 8"
+   ],
+   "result": "ة + عرض يوفّرلك ✨ دول أنسب 8 عطور ليك 1حريمي كوكو شانيل فريش و خشبي • لطول السنة 2حريمي اسكاندال حلو • شتوي 3حريمي بربري هير حلو و فريش • لطول السنة 4حريمي جود جيرل حلو • شتوي 5حريمي بلاك اوبيوم حلو • شتوي 6حريمي لافي بيل حلو • لطول السنة 7للجنسين سكسي فانيلا توم فورد حلو • شتوي 8للجنسين مضاوي حلو و عودي • شتوي 🎁 2 تسترات هدية ",
+   "B": [
+    "اطلبهم في عرض الثمانية قطع بـ 1840 ج 2250 + 🎁 ← اضغط وكمّل بياناتك على طول",
+    "🔄 وريني اختيارات تانية تناسبك",
+    "↺ جاوب تاني"
+   ],
+   "end": "اطلبهم في عرض الثمانية قطع بـ 1840 ج 2250 + 🎁 ← اضغط وكمّل بياناتك على طول -> /products/bundle-eight "
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 10.6
+ },
+ {
+  "test": "quiz path 8",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "path": [
+    "للجنسين يليق على ا",
+    "🎩 المناسبات",
+    "💼 الشغل واليوم ال",
+    "🪵 خشبية وراقية",
+    "🪵 خشبية وراقية",
+    "(stuck?)",
+    "🪵 خشبية وراقية",
+    "🪵 خشبية وراقية",
+    "(stuck?)",
+    "🌊 فريش ومنعشة",
+    "🌊 فريش ومنعشة",
+    "(stuck?)",
+    "🌊 فريش ومنعشة",
+    "🔁 طول السنة",
+    "4 عطور 940 ج القطع"
+   ],
+   "result": "ة + عرض يوفّرلك ✨ دول أنسب 4 عطور ليك 1للجنسين كريد سيلفر ماونتن فريش • صيفي 2للجنسين 40 عقده زيرجوف فريش • صيفي 3للجنسين ريد توباكو مانسيرا عودي • شتوي 4للجنسين الكسندرا 2 زيرجوف عودي و خشبي • شتوي اطلبهم في عرض الأربع قطع بـ 940 ج 1080 ← اضغط وكمّل بياناتك على طول الشحن مرة واحدة • الدفع عند الاستلام • تقدر تغيّر أي عطر قبل ما",
+   "B": [
+    "اطلبهم في عرض الأربع قطع بـ 940 ج 1080 ← اضغط وكمّل بياناتك على طول",
+    "🔄 وريني اختيارات تانية تناسبك",
+    "↺ جاوب تاني"
+   ],
+   "end": "اطلبهم في عرض الأربع قطع بـ 940 ج 1080 ← اضغط وكمّل بياناتك على طول -> /checkout اجمالي المنتجات 940"
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 11.4
+ },
+ {
+  "test": "quiz path 9",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "path": [
+    "حريمي رقة وأنوثة",
+    "🎩 المناسبات",
+    "🎩 المناسبات",
+    "(stuck?)",
+    "🌙 الخروجات",
+    "🌙 الخروجات",
+    "(stuck?)",
+    "💼 الشغل واليوم ال",
+    "🍯 حلوة ودافية",
+    "☀️ الصيف",
+    "🎁 + 2 تستر هدية 8"
+   ],
+   "result": "ة + عرض يوفّرلك ✨ دول أنسب 8 عطور ليك 1حريمي ايدول لانكوم فريش و حلو • صيفي 2حريمي يارا حلو • لطول السنة 3حريمي كوول وتر فريش • صيفي 4حريمي لافي بيل حلو • لطول السنة 5حريمي كوكو شانيل فريش و خشبي • لطول السنة 6للجنسين 40 عقده زيرجوف فريش • صيفي 7للجنسين مانسيرا روز فانيلا حلو • لطول السنة 8للجنسين كريد سيلفر ماونتن فريش • صيفي \ud83c",
+   "B": [
+    "اطلبهم في عرض الثمانية قطع بـ 1840 ج 2250 + 🎁 ← اضغط وكمّل بياناتك على طول",
+    "🔄 وريني اختيارات تانية تناسبك",
+    "↺ جاوب تاني"
+   ],
+   "end": "اطلبهم في عرض الثمانية قطع بـ 1840 ج 2250 + 🎁 ← اضغط وكمّل بياناتك على طول -> /products/bundle-eight "
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 12.1
+ },
+ {
+  "test": "quiz path 10",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "path": [
+    "حريمي رقة وأنوثة",
+    "🌙 الخروجات",
+    "💼 الشغل واليوم ال",
+    "🪵 خشبية وراقية",
+    "🌊 فريش ومنعشة",
+    "☀️ الصيف",
+    "4 عطور 940 ج القطع"
+   ],
+   "result": "ة + عرض يوفّرلك ✨ دول أنسب 4 عطور ليك 1حريمي ايدول لانكوم فريش و حلو • صيفي 2حريمي كوكو شانيل فريش و خشبي • لطول السنة 3حريمي كوول وتر فريش • صيفي 4حريمي لاف اذ هفنلي فريش و حلو • صيفي اطلبهم في عرض الأربع قطع بـ 940 ج 1080 ← اضغط وكمّل بياناتك على طول الشحن مرة واحدة • الدفع عند الاستلام • تقدر تغيّر أي عطر قبل ما تطلب 🔄 وريني",
+   "B": [
+    "اطلبهم في عرض الأربع قطع بـ 940 ج 1080 ← اضغط وكمّل بياناتك على طول",
+    "🔄 وريني اختيارات تانية تناسبك",
+    "↺ جاوب تاني"
+   ],
+   "end": "اطلبهم في عرض الأربع قطع بـ 940 ج 1080 ← اضغط وكمّل بياناتك على طول -> /checkout اجمالي المنتجات 940"
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 12.7
+ },
+ {
+  "test": "quiz path 11",
+  "try": 1,
+  "ok": false,
+  "fail": "locator.innerText: Timeout 15000ms exceeded. Call log: - waiting for locator('#lbQuiz').locator('button:visible').filter({ hasNotText: /التالي|رجوع|اختار واحد أو أكتر/ }).nth(6)",
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 13.6
+ },
+ {
+  "test": "quiz path 11",
+  "try": 2,
+  "ok": false,
+  "fail": "locator.innerText: Timeout 15000ms exceeded. Call log: - waiting for locator('#lbQuiz').locator('button:visible').filter({ hasNotText: /التالي|رجوع|اختار واحد أو أكتر/ }).nth(4)",
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 14.5
+ },
+ {
+  "test": "quiz path 12",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "path": [
+    "للجنسين يليق على ا",
+    "حريمي رقة وأنوثة",
+    "🎩 المناسبات",
+    "💼 الشغل واليوم ال",
+    "🌊 فريش ومنعشة",
+    "❄️ الشتا",
+    "💎 أفخم تشكيلة 3 ع"
+   ],
+   "result": "ة + عرض يوفّرلك ✨ دول أنسب 3 عطور ليك 1للجنسين نيشان هاشيفات فريش و خشبي • لطول السنة 2للجنسين جود اوف فاير فريش و عودي • لطول السنة 3للجنسين خمرة دخان عودي و حلو • شتوي 🎁 تستر هدية (10 ملي) اخترناهملك كمان ناكسوس من زيرجوف للجنسين اطلبهم في عرض VIP 3 قطع بـ 810 ج 1040 + 🎁 ← اضغط وكمّل بياناتك على طول الشحن مرة واحدة • الدفع ع",
+   "B": [
+    "اطلبهم في عرض VIP 3 قطع بـ 810 ج 1040 + 🎁 ← اضغط وكمّل بياناتك على طول",
+    "🔄 وريني اختيارات تانية تناسبك",
+    "↺ جاوب تاني"
+   ],
+   "end": "اطلبهم في عرض VIP 3 قطع بـ 810 ج 1040 + 🎁 ← اضغط وكمّل بياناتك على طول -> /products/bundle-vip "
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f"
+  ],
+  "min": 15.1
+ },
+ {
+  "test": "quiz path 13",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "path": [
+    "للجنسين يليق على ا",
+    "حريمي رقة وأنوثة",
+    "🌙 الخروجات",
+    "🍯 حلوة ودافية",
+    "❄️ الشتا",
+    "❄️ الشتا",
+    "(stuck?)",
+    "☀️ الصيف",
+    "☀️ الصيف",
+    "(stuck?)",
+    "❄️ الشتا",
+    "🎁 + 2 تستر هدية 8"
+   ],
+   "result": "ة + عرض يوفّرلك ✨ دول أنسب 8 عطور ليك 1للجنسين سكسي فانيلا توم فورد حلو • شتوي 2حريمي سي ريد حلو • شتوي 3للجنسين كيالي فانيلا 28 حلو • شتوي 4للجنسين خمرة حلو و عودي • شتوي 5للجنسين مانسيرا روز فانيلا حلو • لطول السنة 6حريمي 212 سكسي حلو • شتوي 7حريمي لافي بيل حلو • لطول السنة 8حريمي يارا حلو • لطول السنة 🎁 2 تسترات هدية (10 ملي",
+   "B": [
+    "اطلبهم في عرض الثمانية قطع بـ 1840 ج 2250 + 🎁 ← اضغط وكمّل بياناتك على طول",
+    "🔄 وريني اختيارات تانية تناسبك",
+    "↺ جاوب تاني"
+   ],
+   "end": "اطلبهم في عرض الثمانية قطع بـ 1840 ج 2250 + 🎁 ← اضغط وكمّل بياناتك على طول -> /products/bundle-eight "
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 15.8
+ },
+ {
+  "test": "stage: all perfumes with next",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "count": 72,
+   "bad": [],
+   "names": [
+    "خمرة",
+    "كلمات من العربية للعود",
+    "بلاك ليكزيس - ريبان",
+    "اسكاندل",
+    "لاف اذ هفنلي - فكتوريا سكريت",
+    "مضاوي من العربية للعود",
+    "ازارو موست ونتد",
+    "باكو ريبان",
+    "بي ام دبليو",
+    "جوتش فلورا",
+    "لومال الكسير - جان بول",
+    "بلاك افغانو",
+    "توباكو فانيلا - توم فورد",
+    "فوياج",
+    "212 سكسي مان",
+    "سوفاج ديور",
+    "يارا - لطافة",
+    "دانهل ديزاير ريد",
+    "اكواديجو بورفومو - بلاك",
+    "لافي بيل - لانكوم",
+    "ديور هوم انتنس",
+    "سي ريد - باشون",
+    "سيلفر سنت",
+    "شامبيون - دافيدوف",
+    "أسد من لطافة",
+    "212 سكسي",
+    "روز فانيلا مانسيرا",
+    "بلاك اوركيد توم فورد",
+    "كريد افينتوس",
+    "كول ووتر - دافيدوف",
+    "40 عقدة من زيرجوف",
+    "فرزاتشي ايروس",
+    "وان مليون - ريبان",
+    "جينتل مان سوسايتي",
+    "روشاس مان",
+    "لاكوست وايت",
+    "ريد توباكو مانسيرا",
+    "بربري هير",
+    "بمب شيل - فكتوريا سكريت",
+    "سبايس بومب اكستريم",
+    "سيجار",
+    "الثائر دي مالي",
+    "لابو جان بول",
+    "ليبرا انتنس",
+    "بلو دي شانيل",
+    "الترا ميل جان بول",
+    "بولو بلو",
+    "باسيفك شيل",
+    "ايماجنيشن",
+    "ليتون اكسكلوسف",
+    "امبريالي قصة",
+    "بيانكو لاتية",
+    "كيالي فانيلا 28",
+    "ناكسوس من زيرجوف",
+    "بلو دي شانيل اكسكلوسف",
+    "جود اوف فاير",
+    "سايد افيكت",
+    "بلاك اوبيوم",
+    "خمرة دخان",
+    "نيشان هاشيفات",
+    "عود بوكية",
+    "مونت بلانك لينجد (مون بلو)",
+    "الكسندرا 2 من زيرجوف",
+    "كريد سيلفر ماونتن واتر",
+    "سكسي فانيلا توم فورد",
+    "استرونجر وذ يو - انتنسلي",
+    "هاج سنت",
+    "جود جيرل",
+    "كوكو شانيل",
+    "انفكتس - ريبان",
+    "ايسي مياكي",
+    "ايدول - لانكوم"
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 20.2
+ },
+ {
+  "test": "stage: open the perfume",
+  "try": 1,
+  "ok": true,
+  "note": [
+   [
+    "خمرة",
+    "/products/Khamrah-Lattafa-Woman"
+   ],
+   [
+    "لاف اذ هفنلي - فكتوريا سكريت",
+    "/products/Love-is-Heavenly-Victoria-Secret"
+   ],
+   [
+    "جوتش فلورا",
+    "/products/Flora-Gorgeous"
+   ],
+   [
+    "فوياج",
+    "/products/Nautica-Voyage"
+   ],
+   [
+    "اكواديجو بورفومو - بلاك",
+    "/products/Acqua-di-Gio-Profumo"
+   ],
+   [
+    "سيلفر سنت",
+    "/products/Silver-Scent"
+   ]
+  ],
+  "errors": [],
+  "http": [
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 21.8
+ },
+ {
+  "test": "welcome written and touched",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "a": [
+    "",
+    ""
+   ],
+   "c": [
+    "",
+    ""
+   ],
+   "url": "https://www.labella-perfume.com/"
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 22.1
+ },
+ {
+  "test": "reviews button",
+  "try": 1,
+  "ok": true,
+  "note": [
+   5096,
+   "https://www.labella-perfume.com/"
+  ],
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 22.3
+ }
+]
