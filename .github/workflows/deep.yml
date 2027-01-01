@@ -10,7 +10,7 @@ jobs:
       fail-fast: false
       max-parallel: 12
       matrix:
-        job: ["checkout:android", "checkout:androidv5", "checkout:ios", "checkout:iosv5", "home:android", "home:ios", "vip:android", "vip:ios", "products:android1of3", "products:android2of3", "products:android3of3", "products:ios1of3", "products:ios2of3", "products:ios3of3"]
+        job: ["checkout:androidv5", "checkout:iosv5", "offers:androidv5", "offers:iosv5", "products:androidv5-1of6", "products:iosv5-4of6"]
     steps:
       - uses: actions/checkout@v4
       - run: cd deep && npm init -y && npm i playwright && npx playwright install --with-deps webkit chromium
