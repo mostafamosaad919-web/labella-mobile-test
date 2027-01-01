@@ -1,0 +1,39 @@
+name: welcome-hero
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        job: [android, ios, ios-small, desktop, slow]
+    steps:
+      - uses: actions/checkout@v4
+      - run: cd hero && npm init -y && npm i playwright && npx playwright install --with-deps webkit chromium
+      - run: cd hero && node round6.js ${{ matrix.job }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r-${{ matrix.job }}
+          path: hero/out6
+  report:
+    needs: test
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: out6
+          merge-multiple: true
+      - run: |
+          git config user.name mobile-test
+          git config user.email mobile-test@users.noreply.github.com
+          git checkout --orphan results6
+          git rm -rfq --cached .
+          git add out6
+          git commit -qm results
+          git push -f origin results6
