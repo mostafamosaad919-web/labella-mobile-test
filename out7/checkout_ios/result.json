@@ -1,0 +1,568 @@
+[
+ {
+  "test": "every governorate: shipping and total",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "bad": [],
+   "L": [
+    "القاهرة=75/585",
+    "الجيزه=75/585",
+    "الإسكندرية=85/595",
+    "القليوبية=85/595",
+    "المنوفية=85/595",
+    "الغربية=85/595",
+    "الدقهلية=85/595",
+    "كفر الشيخ=85/595",
+    "دمياط=85/595",
+    "بورسعيد=85/595",
+    "الإسماعيلية=85/595",
+    "السويس=85/595",
+    "الشرقية=85/595",
+    "البحيره=85/595",
+    "الفيوم=95/605",
+    "بني سويف=95/605",
+    "المنيا=100/610",
+    "أسيوط=100/610",
+    "سوهاج=100/610",
+    "قنا=100/610",
+    "الغردقة=135/645"
+   ]
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 0.8
+ },
+ {
+  "test": "phone numbers",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "bad": [],
+   "L": {
+    "0": "⚠ الرقم ناقص: مكتوب 1 رقم والمفروض 11 رقم",
+    "1012345678": "⚠ الرقم ناقص: مكتوب 10 رقم والمفروض 11 رقم",
+    "01000000000": "accepted as 01000000000",
+    "01100000000": "accepted as 01100000000",
+    "01200000000": "accepted as 01200000000",
+    "01500000000": "accepted as 01500000000",
+    "٠١٠٠٠٠٠٠٠٠٠": "accepted as 01000000000",
+    "۰۱۰۰۰۰۰۰۰۰۰": "accepted as 01000000000",
+    "010 0000 0000": "accepted as 01000000000",
+    "010-0000-0000": "accepted as 01000000000",
+    "01300000000": "⚠ الرقم لازم يكون 11 رقم ويبدأ بـ 010 أو 011 أو 012 أو 015",
+    "0100000000": "⚠ الرقم ناقص: مكتوب 10 رقم والمفروض 11 رقم",
+    "010000000000": "⚠ الرقم ناقص: مكتوب 10 رقم والمفروض 11 رقم",
+    "201000000000": "⚠ الرقم ناقص: مكتوب 10 رقم والمفروض 11 رقم",
+    "+201000000000": "⚠ الرقم ناقص: مكتوب 10 رقم والمفروض 11 رقم",
+    "00201000000000": "⚠ الرقم ناقص: مكتوب 10 رقم والمفروض 11 رقم",
+    "abcdefghijk": "⚠ الرقم ناقص: مكتوب 0 رقم والمفروض 11 رقم",
+    "           ": "⚠ اكتب رقم موبايلك (11 رقم)",
+    "0233333333": "⚠ الرقم ناقص: مكتوب 10 رقم والمفروض 11 رقم",
+    "+201012345678": "⚠ الرقم ناقص: مكتوب 10 رقم والمفروض 11 رقم",
+    "00201112345678": "⚠ الرقم ناقص: مكتوب 10 رقم والمفروض 11 رقم",
+    "201512345678": "⚠ الرقم ناقص: مكتوب 10 رقم والمفروض 11 رقم"
+   }
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark"
+  ],
+  "min": 1.7
+ },
+ {
+  "test": "names and addresses",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "bad": [],
+   "L": {
+    "م / شارع": "⚠ الاسم قصير، اكتب اسمك بالكامل",
+    "محمد / ش": "⚠ العنوان قصير، اكتبه بالتفصيل",
+    "    / شارع 5": "⚠ اكتب اسمك بالكامل",
+    "محمد /    ": "⚠ اكتب عنوانك بالتفصيل (المنطقة، الشارع، رقم العمارة)",
+    "Mohamed Ali / 5 Main St": "accepted",
+    "أحمد 😀 / شارع 5 😀": "accepted",
+    "ممممممممممممممم / ععععععععععععععع": "accepted",
+    "O'Brien <b>x</b / \"شارع\" & <i>5</": "accepted"
+   }
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block"
+  ],
+  "min": 2.3
+ },
+ {
+  "test": "data kept after refresh",
+  "try": 1,
+  "ok": true,
+  "note": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark"
+  ],
+  "min": 2.7
+ },
+ {
+  "test": "missing-field chip goes to the field",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "f": "address",
+   "top": 306.25,
+   "bottom": 358.25,
+   "bar": 138,
+   "vh": 664
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public"
+  ],
+  "min": 3
+ },
+ {
+  "test": "double tap on confirm",
+  "try": 1,
+  "ok": false,
+  "note": "review windows 0, confirmed unseen false, confirm works after undefined",
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block"
+  ],
+  "min": 3.4
+ },
+ {
+  "test": "double tap on confirm",
+  "try": 2,
+  "ok": false,
+  "note": "review windows 0, confirmed unseen false, confirm works after undefined",
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 3.8
+ },
+ {
+  "test": "real submit, network blocked: what is sent",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "posts": [
+    "POST https://statics.easy-orders.net/api/v1/events/visit {\"day\":1,\"hour\":8,\"month\":1,\"year\":2027,\"timezone\":\"Africa/Cairo\",\"store_id\":\"0ef97a22-2375-46f3-8bbf-7a718f6bc98f\"}",
+    "POST https://api.easy-orders.net/api/v1/logs {\"level\":\"error\",\"message\":\"turnstile_error\",\"error\":\"unknown\",\"service\":\"turnstile\",\"url\":\"https://www.labella-perfume.com/checkout\",\"ua\":\"Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1\"}",
+    "POST https://apps.easy-orders.net/api/v1/missed-orders {\"store_id\":\"0ef97a22-2375-46f3-8bbf-7a718f6bc98f\",\"cart_items\":[{\"product_name\":\" عرض القطعتين \",\"id\":\"2a936728-e8ab-4112-a280-e8172c823f7c\",\"updated_at\":\"2027-01-01T05:59:52.900863Z\",\"created_at\":\"2027-01-01T05:59:52.900863Z\",\"guest_id\":\"c460cb63-75e3-4f7c-870a-4740695d1759\",\"product_id\":\"0eec4c64-639a-4330-8ea2-49676991622e\",\"variant_id\":\"52b724d6-5ba3-4b3d-8413-bc27853f2425\",\"store_id\":\"0ef97a22-2375-46f3-8bbf-7a718f6bc98f\",\"price\":255,\"quantity\":1,\"in_cart\":true,\"is_upsell\":true,\"metadata\":{},\"product\":{\"id\":\"0eec4c64-639a-4330-8ea2-49676991622e\",\"updated_at\":\"2026-12-25T11:57:35.756102Z\",\"created_at\":\"2026-05-22T15:56:10.130094Z\",\"store_id\":\"0ef97a22-2375-46f3-8bbf-7a718f6bc98f\",\"name\":\" عرض القطعتين \",\"price\":540,\"sale_price\":510,\"slug\":\"bundle-two\",\"thumb\":\"https://files.easy-orders.net/1797866141332024881.webp\",\"position\":9,\"hidden\":false,\"quantity\":0,\"track_stock\":false,\"disable_orders_for_no_stock\":false,\"meta_description\":\"اختار 2 عطور بـ جودة فاخرة مضمونة 100%، تركيز عالي وثبات — بنفس روائح العطور الأصلية ولكن بسعر لا يُقاوم\",\"show_landing_in_same_page\":false,\"buy_now_text\":\"اضغط هنا للشراء\",\"is_one_page_checkout\":true,\"fake_visitors_min\":20,\"fake_visitors_max\":70,\"fake_timer_hours\":1,\"is_quantity_hidden\":false,\"is_header_hidden\":false,\"is_free_shipping\":false,\"custom_currency\":\"\",\"is_checkout_before_description\":false,\"hide_related_products\":false,\"is_taager_submit_active\":false,\"is_ecombo_submit_active\":false,\"is_mosaweq_submit_active\":false,\"is_alturky_submit_",
+    "POST https://api.easy-orders.net/api/v1/logs {\"level\":\"error\",\"message\":\"turnstile_error\",\"error\":\"unknown\",\"service\":\"turnstile\",\"url\":\"https://www.labella-perfume.com/checkout\",\"ua\":\"Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1\"}"
+   ],
+   "url": "https://www.labella-perfume.com/checkout",
+   "after": [
+    "يرجى إكمال التحقق الأمني والمحاولة مرة أخرى"
+   ]
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 4.3
+ },
+ {
+  "test": "quantity plus and minus",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "first": 270,
+   "q": [
+    [
+     270,
+     540,
+     "<button type=\"button\" class=\"rounded-md border p-1.5 font-me"
+    ],
+    [
+     540,
+     270,
+     "<button type=\"button\" class=\"rounded-md border p-1.5 font-me"
+    ],
+    [
+     270,
+     null,
+     "<button type=\"button\" class=\"font-medium\" aria-label=\"Remove"
+    ]
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET s://api.easy-orders.net/api/v1/plugins/upsell/product/c206c156-0095-41c6-9c14-09bac688bbbc",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark"
+  ],
+  "min": 4.7
+ },
+ {
+  "test": "page does not slide sideways: home",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "HTML-200": 0,
+   "HTML200": 0,
+   "BODY-200": 0,
+   "BODY200": 0,
+   "wide": [
+    "A.lbo-c",
+    "SPAN.lbo-tag",
+    "IMG.lbo-im",
+    "DIV.lbo-n",
+    "DIV.lbo-p"
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f"
+  ],
+  "min": 4.9
+ },
+ {
+  "test": "page does not slide sideways: product",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "HTML-200": 0,
+   "HTML200": 0,
+   "BODY-200": 0,
+   "BODY200": 0,
+   "wide": [
+    "SPAN.absolute top-3 left-3 p-2 md:px-4 md:py-2 bg-[#C43",
+    "DIV.",
+    "DIV.group box-border flex overflow-hidden rounded-[14p",
+    "DIV.text-center w-full px-2 cursor-pointer",
+    "DIV.mt-3 md:mt-5"
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET s://api.easy-orders.net/api/v1/plugins/upsell/product/c206c156-0095-41c6-9c14-09bac688bbbc",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark"
+  ],
+  "min": 5.1
+ },
+ {
+  "test": "page does not slide sideways: vip",
+  "try": 1,
+  "ok": false,
+  "note": {
+   "HTML-200": 0,
+   "HTML200": 0,
+   "BODY-200": -84,
+   "BODY200": 0,
+   "wide": [
+    "IMG.qzr84-mark"
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET tps://apps.easy-orders.net/api/v1/otp/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f/is-active",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 5.3
+ },
+ {
+  "test": "page does not slide sideways: vip",
+  "try": 2,
+  "ok": false,
+  "note": {
+   "HTML-200": 0,
+   "HTML200": 0,
+   "BODY-200": -84,
+   "BODY200": 0,
+   "wide": [
+    "IMG.qzr84-mark"
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 5.5
+ },
+ {
+  "test": "page does not slide sideways: checkout",
+  "try": 1,
+  "ok": false,
+  "note": {
+   "HTML-200": 0,
+   "HTML200": 0,
+   "BODY-200": -90,
+   "BODY200": 0,
+   "wide": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 5.9
+ },
+ {
+  "test": "page does not slide sideways: checkout",
+  "try": 2,
+  "ok": false,
+  "note": {
+   "HTML-200": 0,
+   "HTML200": 0,
+   "BODY-200": -90,
+   "BODY200": 0,
+   "wide": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark"
+  ],
+  "min": 6.2
+ },
+ {
+  "test": "page does not slide sideways: offers",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "HTML-200": 0,
+   "HTML200": 0,
+   "BODY-200": 0,
+   "BODY200": 0,
+   "wide": [
+    "IMG.qzr84-mark"
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f"
+  ],
+  "min": 6.4
+ },
+ {
+  "test": "empty cart checkout",
+  "try": 1,
+  "ok": true,
+  "note": "سلة المشتريات فارغة لا يوجد لديك منتجات في سلة التسوق",
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/order-min",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET tps://apps.easy-orders.net/api/v1/otp/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f/is-active"
+  ],
+  "min": 6.6
+ },
+ {
+  "test": "minimum order",
+  "try": 1,
+  "ok": true,
+  "note": "الحد الأدنى للطلب 150 جنيه قيمة المنتجات في طلبك الحالي 45 جنيه فقط بدون الشحن",
+  "errors": [],
+  "http": [
+   "400 GET s://api.easy-orders.net/api/v1/plugins/upsell/product/c206c156-0095-41c6-9c14-09bac688bbbc",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 6.9
+ },
+ {
+  "test": "two tabs share the cart",
+  "try": 1,
+  "ok": true,
+  "note": 510,
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block"
+  ],
+  "min": 7.3
+ },
+ {
+  "test": "back from checkout then again",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "back": "https://www.labella-perfume.com/products/bundle-two",
+   "now": "https://www.labella-perfume.com/checkout",
+   "sub": "اجمالي المنتجات 510"
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 7.9
+ },
+ {
+  "test": "single + duo in one cart",
+  "try": 1,
+  "ok": true,
+  "note": 780,
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET s://api.easy-orders.net/api/v1/plugins/upsell/product/c206c156-0095-41c6-9c14-09bac688bbbc",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 8.3
+ },
+ {
+  "test": "whole purchase inside Instagram app",
+  "try": 1,
+  "ok": true,
+  "note": "راجع طلبك قبل التأكيد اتأكد إن بياناتك صحيحة عشان الطلب يوصلك من غير تأخير المنتج عرض القطعتين — بي ام دبليو - رجالي × 1 المنتج عرض القطعتين — لابو جان بول - رج",
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f"
+  ],
+  "min": 8.9
+ },
+ {
+  "test": "whole purchase inside Facebook iPhone app",
+  "try": 1,
+  "ok": true,
+  "note": "راجع طلبك قبل التأكيد اتأكد إن بياناتك صحيحة عشان الطلب يوصلك من غير تأخير المنتج عرض القطعتين — بي ام دبليو - رجالي × 1 المنتج عرض القطعتين — لابو جان بول - رج",
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 9.5
+ }
+]
