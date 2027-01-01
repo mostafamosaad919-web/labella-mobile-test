@@ -1,0 +1,104 @@
+[
+ {
+  "job": "flows-bundles-v4-android",
+  "test": "bundle-three",
+  "ok": true,
+  "note": "اخترت 3 من 3 ✓  | subtotal 720",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED 4lrAboylZwsqrQbpI6l_eHmLbf7yLK9ENuWzG_L5NZIgDxOvs3sdWOwLb4cjrw9qnYY84RrwChv_jWtQ",
+   "net::ERR_NAME_NOT_RESOLVED HZp9m2rkOcfCS8uPI0NAs8O1plOgKufNIVkRaKVG_ANb9h3cbFeLZKf2P4UR7FUL6sW9cJV4DiCuWtfQ"
+  ]
+ },
+ {
+  "job": "flows-bundles-v4-android",
+  "test": "bundle-four",
+  "ok": true,
+  "note": "اخترت 4 من 4 ✓  | subtotal 940",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED PIVBSamzHQRJuKuVU713AZUsP92LKP50XKr_HMFdPgJQK_PFnGn6gGph8Nuf91LuYeh8yzWmickV77Bg",
+   "net::ERR_NAME_NOT_RESOLVED _GzAbF6WiH9mb7t9aSsRZHrWR5TSoSFQIpG9hMKpCWx6ZLYjDURooxHJ-ogATSgiUia8o5CM8l8HXa8Q"
+  ]
+ },
+ {
+  "job": "flows-bundles-v4-android",
+  "test": "bundle-five",
+  "ok": true,
+  "note": "اخترت 5 من 5 ✓  | subtotal 1150",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED 2YQY6gK5io6VkqX9SmCxY7ha9KCcNTxhmcBunoYOVTMe_yNNem_fyVckKmR5JtGLX_DxjHdqtVGe-t5g",
+   "net::ERR_NAME_NOT_RESOLVED y13XByVyAfHRgvaIyH8g2RJ0OCqicGditC55SSkAyRqktgkJgd0oPM_wrJhZsIrWTYqctrJq0gSbh1Mg"
+  ]
+ },
+ {
+  "job": "flows-bundles-v4-android",
+  "test": "bundle-six",
+  "ok": true,
+  "note": "اخترت 1 من تستر واحد ✓  / اخترت 6 من 6 ✓  | subtotal 1380",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED 73k5dk-EaRxqMvnFWhbeK-DjoZ5EJ7CvoeU0OU2U0DZZx2IsLjkV2jDUIteX8coHUPBAxkF0YLU4yGkg",
+   "net::ERR_ABORTED https://flles.easy-orders.net/images/logo.webp",
+   "net::ERR_NAME_NOT_RESOLVED 74INvwEj7fBfIbfWe1ffvCoAyxh4CMZHgQQiF-CaSb0VXB7hFGDiORriSdJRahVyWjndqGd7gHzPiErg"
+  ]
+ },
+ {
+  "job": "flows-bundles-v4-android",
+  "test": "bundle-seven",
+  "ok": true,
+  "note": "اخترت 2 من 2 تسترات ✓  / اخترت 7 من 7 ✓  | subtotal 1610",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED zNBMk8leJB9xLu-3aFlhVunPjEyS8tWNn3Qa6GxeufAzSEsZPzDLOPS0CmtGkm6QMbZFpdwL7KN1KA4Q",
+   "net::ERR_NAME_NOT_RESOLVED zIYN0KfJyeUH-ZTbMS45VW9R5QJ1lxqzJgqGStuzMYwFa08fP3KTHayTnKbcF3sMvECEWPjODfIB7ggw"
+  ]
+ },
+ {
+  "job": "flows-bundles-v4-android",
+  "test": "bundle-eight",
+  "ok": true,
+  "note": "اخترت 2 من 2 تسترات ✓  / اخترت 8 من 8 ✓  | subtotal 1840",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED 9VUjitaMobiB1WZ06EyRNOPonyJEW0llkoozCsQbszgqxq3jKReodVZGSCeIUXN4BFvybIcx9UrEZFAQ",
+   "net::ERR_ABORTED https://api.easy-orders.net/api/v1/products/1455b7a4-a4e6-4fb6-bcbd-d44b559c98f7",
+   "net::ERR_NAME_NOT_RESOLVED 25VTfpnOOiw4H80XQsNNepVAtqqbvE_X6NRWjGlRQEKF2Kpffb_YalSYjRC4ueF5JadywWMCWGWDWw7w"
+  ]
+ },
+ {
+  "job": "flows-bundles-v4-android",
+  "test": "bundle-nine",
+  "ok": true,
+  "note": "اخترت 3 من 3 تسترات ✓  / اخترت 9 من 9 ✓  | subtotal 2070",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED Ipq_aPDoRYzzsPTcvzIaibLxBGKjmIylUXjMiLHW1YiBjoejAUjUa0MoptMBU3GEtSPQFnEIb8i2t6UQ",
+   "net::ERR_NAME_NOT_RESOLVED 8Ryxp4Ai9aRpikbgfE2slXtWx6PFuZRkerTbDZopJkAUrwc4khgqM9thUxLAHYbvfmqMIi3bUeZFFubg"
+  ]
+ },
+ {
+  "job": "flows-bundles-v4-android",
+  "test": "bundle-ten",
+  "ok": true,
+  "note": "اخترت 4 من 4 تسترات ✓  / اخترت 10 من 10 ✓  | subtotal 2300",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED KgMNIBWXFcB-vP7aGehSf6f2g6KJip9G9GDz5aedf5mj4EauOKtCoRk0t4YD5-iWAGjoSXF-3j6Vcejw",
+   "net::ERR_ABORTED https://p.easyorders.shop/tr/add-to-cart",
+   "net::ERR_NAME_NOT_RESOLVED ViB3TL_bBpABtYKrLt7gIblOtFIFLeyWOxT8fs4HzCLKT0bwwi8o0CacwQRYUot6LGhzShBIwr7MB0ag"
+  ]
+ },
+ {
+  "job": "flows-bundles-v4-android",
+  "test": "bundle-two",
+  "ok": true,
+  "note": "اخترت 2 من 2 ✓  | subtotal 510",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED qQ4cDUew8NlXzwFQf7DcHzsr4ZZimjGMEq9xuOdaSR26cJhK03v3zYomThjunP7T3Gz4uTvPey60qbxA",
+   "net::ERR_NAME_NOT_RESOLVED U0AYtBbDZO1p7MgCqi0BoKHRzcsnhAeaOdGboxht-lR38TobaQ1O3CDVlx1WChSh987JfQwt0exp1TqQ"
+  ]
+ }
+]

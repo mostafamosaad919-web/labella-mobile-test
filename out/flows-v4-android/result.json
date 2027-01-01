@@ -1,0 +1,166 @@
+[
+ {
+  "job": "flows-v4-android",
+  "test": "menu",
+  "ok": true,
+  "note": "links 6",
+  "errors": [],
+  "failed": [
+   "net::ERR_ABORTED https://files.easy-orders.net/1794226901279713056.webp",
+   "net::ERR_ABORTED https://files.easy-orders.net/1794226901280054597.webp",
+   "net::ERR_ABORTED https://files.easy-orders.net/1794226901665722178.webp",
+   "net::ERR_ABORTED https://files.easy-orders.net/1794226901784706676.webp"
+  ]
+ },
+ {
+  "job": "flows-v4-android",
+  "test": "search",
+  "ok": true,
+  "note": "matches 3",
+  "errors": [],
+  "failed": []
+ },
+ {
+  "job": "flows-v4-android",
+  "test": "addNoSize",
+  "ok": true,
+  "note": "size message",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED i82Cq1LiTqXXDKfTBqC96_PZqoHnAa9ABUcSC6f3YFNqCtjIGO58LAYoPV0JpUVwPCdf5eN2YgFe4_TA"
+  ]
+ },
+ {
+  "job": "flows-v4-android",
+  "test": "single",
+  "ok": true,
+  "note": "total 345: true",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED 1f_SwtNfu1e0VKMeKNsjhH5hFatC2E7EnN6CnzxutUYWai-aCNYH5lrnrjXi7ZLXF5UaAPHeB_MbKmAQ",
+   "net::ERR_ABORTED https://api.easy-orders.net/api/v1/cart-items/guest",
+   "net::ERR_NAME_NOT_RESOLVED HnbphBQs9LQCwtaNmZu8CpKBA_Cvo_xVlCk6NBnrgj1Y9xWnLJ-RcTthQLgRLYEQb1Du2txuUu1Ln6Ew"
+  ]
+ },
+ {
+  "job": "flows-v4-android",
+  "test": "minOrder",
+  "ok": false,
+  "note": "min 150 shown false at /checkout",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED jmMG1RmG7-_WY_mCGYuSq1kDYeFqFI1xAEqIVd1ETTxhqmtUa_2MrzlHU8Ri9pBO_-FYYNa4MYz4UzJQ",
+   "net::ERR_NAME_NOT_RESOLVED kmLmaGs7KvVxgTVydfi-Ij667il0ik35hnD8ky5iPGSpA5IfQTjaXMNHmGl3lg7CBZdIigM0qBnFVdWg"
+  ]
+ },
+ {
+  "job": "flows-v4-android",
+  "test": "reload",
+  "ok": true,
+  "note": "cart kept after reload",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED TKq0kch2xYO8YWgKJPLhOv3cvRm9T-Q6Oxl7HcLSWn2RL7usxQFjTgMLq8iIJmb3pQ02ECqmKiiKhPvg",
+   "net::ERR_ABORTED tform/h/g/turnstile/f/av0/rch/dhbez/0x4AAAAAAD4GKvKmAx73rU-j/auto/fbE/new/normal",
+   "net::ERR_ABORTED https://api.easy-orders.net/api/v1/cart-items/guest",
+   "net::ERR_ABORTED https://api.easy-orders.net/api/v1/coupons/validate",
+   "net::ERR_NAME_NOT_RESOLVED a5OuIpWti1jkf5l-EsJvgN5tE0hXQd7jtHkYwwPsSlwvBMkMX-9KkeDc9Osz9VIoKp7zuXao1mW2iueA"
+  ]
+ },
+ {
+  "job": "flows-v4-android",
+  "test": "back",
+  "ok": true,
+  "note": "offers after back 9",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED mRO1GwXhtQCZt4r3H7dYeJSf58FvkDoa1ymaKPfxO5hO4_1FtgFCA77wj0NVZP6Naqgo7lQIYYK2m9cg"
+  ]
+ },
+ {
+  "job": "flows-v4-android",
+  "test": "stage",
+  "ok": true,
+  "note": "notes 6, next changes true",
+  "errors": [],
+  "failed": []
+ },
+ {
+  "job": "flows-v4-android",
+  "test": "quiz",
+  "ok": true,
+  "note": "steps 7: L B جديد ✨ مش عارف تختار؟ مساعدك الشخصي في لابيلا قولّه بتحب إيه… ويختارلك عطرك في 15 ثانية + عرض يوفّرلك سؤال 1 من 5 بت",
+  "errors": [],
+  "failed": []
+ },
+ {
+  "job": "flows-v4-android",
+  "test": "validation",
+  "ok": true,
+  "note": "empty:ok short:ok landline:ok code20:ok noGov:ok shipping:ok popup:ok dryRun:ok | القاهرة=75 الجيزه=75 الإسكندرية=85 القليوبية=85 المنوفية=85 الغربية=85 الدقهلية=85 كفر الشيخ=85 دمياط=85 بورسعيد=85 الإسماعيلية=85 السويس=85 الشرقية=85 البحيره=85 الفيوم=95 بني سويف=95 المنيا=100 أسيوط=100 سوهاج=100 قنا=100 الغردقة=135",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED umB264x8lfT4h7JffBWViPfDrkVUXKyOKx_qGUEGiqoCmPNcjKP-txnMdgV00Zo9dzbdzRvhq2RZrlgQ",
+   "net::ERR_NAME_NOT_RESOLVED cHnqnRMAtAc5koN_1lj-Uo3Z-0ZsmoeSaRsnTnv7rCslroId6Jg1OYe5XsIDxlfc9YtkKTe8kyJcvIaQ",
+   "net::ERR_NAME_NOT_RESOLVED Le_N22k5ncEK2iEcY9iMtdqygaC2OomDco0DjSwCroJ01GcmikJ1Vj5X02lANXARwATdmxZM0TiSRLuw",
+   "net::ERR_NAME_NOT_RESOLVED 4yi_2sM1PEcabCGPtf4Z0TCmO69OoS9G69uRJm8-Zs1cPIxxnlyAHIo37xs-cI8QRLTYS8p0VaS8OVtg"
+  ]
+ },
+ {
+  "job": "flows-v4-android",
+  "test": "duo0",
+  "ok": true,
+  "note": "checkout 510",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED Zl8l55u8UcewaQbTT7UY5GQ1mfWu00NRgbtsck4PkI3QDjeIC68QN6v8ux8eMUnegyx4TlYxOs47aP2A",
+   "net::ERR_NAME_NOT_RESOLVED yoNRxueUhucJfZNzXdPMG-9u0eHc3-2EtqLyG9AwVQNeW_ZnaS_Umiy3a541_8X_FqgxEE1MhVJNRqEQ"
+  ]
+ },
+ {
+  "job": "flows-v4-android",
+  "test": "duo1",
+  "ok": true,
+  "note": "checkout 510",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED aTyESCoVIyVNnmH2s880FnGKBrAd2aUqLHeQNHhZoqQy2-WDUjQ4gpJc5VX64K8ToyAQ9WiF8PFD5FTg",
+   "net::ERR_NAME_NOT_RESOLVED 6qE6xpsDcPcrA5bwxdGLrdX9xrGXjHAZn6XDSI19cLFcd_FLV6sqqolNr3mDwoQAFJk3tGMGxEHN_RGw"
+  ]
+ },
+ {
+  "job": "flows-v4-android",
+  "test": "duo2",
+  "ok": true,
+  "note": "checkout 510",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED g4TtKCnoE7IiMWgrVXitFDDH6zQei6EL6-_ZWrEJ-MKgPwHkSTfVgGb3zL9uYnDueIjnSQmzTPxzRSlg",
+   "net::ERR_NAME_NOT_RESOLVED ufpNiCenhlPCozhKiyCdksFq3nU1GB1SrKvcSpFtENMKObW90HyUkU-rOqw-rteVQMeRiQNMZeeJ8jlA"
+  ]
+ },
+ {
+  "job": "flows-v4-android",
+  "test": "cartThenBuy",
+  "ok": true,
+  "note": "bar on checkout 1, buy after that ok",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED NJm1XzkG_5d9ozBTrBvbTXW18yQ3Q0u27fm8VEXddsxzqCTYYSqMEscs2vEIPuH8r_cJDJi8DkZctvTA",
+   "net::ERR_NAME_NOT_RESOLVED 3eMpBPQbBx-prDbQyzJpa3aM1Qn-C1P4Xea2_4HKVO4qDYP_8TFBygfdNL5yneol2FUY2Mfkc6KTUpfg",
+   "net::ERR_ABORTED x55iX3pL_-bT2MvPNEfMyTOgRPb_uOHyQVA4MihQvWqjkItfonKDFMeEr-TFs9qPuqNLJPcSp2HLizQo",
+   "net::ERR_NAME_NOT_RESOLVED dsnBs3xTv0sJEvAuf9C0G6mKN_Dar3XVXkdoEtR2J2z_gqsR6XJxqltLqyBZ0ryeYQhdh4R4GPwWpvVg"
+  ]
+ },
+ {
+  "job": "flows-v4-android",
+  "test": "whatsapp",
+  "ok": true,
+  "note": "home true, checkout false",
+  "errors": [],
+  "failed": [
+   "net::ERR_NAME_NOT_RESOLVED W4RG_PMy--pMwzIE_1qSJT9ivRK5drlvryJ9tEceZ6kXkn_MYyTAi_hDC6NMjSK0VUlo9skev1ssjDPA",
+   "net::ERR_NAME_NOT_RESOLVED Rtii39TxcwKn29dzOUC8GBg2EF-aFW8Lu1mTJChH90BVkwIw-Lw65VPoUuhPI3_RAM5G7NT8md2FHjIw"
+  ]
+ }
+]

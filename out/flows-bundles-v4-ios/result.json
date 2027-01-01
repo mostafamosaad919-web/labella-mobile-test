@@ -1,0 +1,132 @@
+[
+ {
+  "job": "flows-bundles-v4-ios",
+  "test": "bundle-three",
+  "ok": true,
+  "note": "اخترت 3 من 3 ✓  | subtotal 720",
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable 2aWDJ2NceQ_xyVeI0iu97BKBO4FrEmmiaoOUqGr2KeleCYrE5Xk9ltNGXREUjZXYdhIYxR-_JWVODqfA",
+   "Load request cancelled https://p.easyorders.shop/tr/add-to-cart",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable 3ilN1tPmdkhXX7_DxF7O0jcUDrOwBNBO3u9KT7i4Yy3Gk7UiaBjbGV_3dQjcE0NUwPpwoqrdWGZhN9qA"
+  ]
+ },
+ {
+  "job": "flows-bundles-v4-ios",
+  "test": "bundle-four",
+  "ok": true,
+  "note": "اخترت 4 من 4 ✓  | subtotal 940",
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable vTFG-dFlCLdV_FPcnhHOXx00JDpK01YaeiEVGz1bvoFj-GjGLFy-kQPgmU8433J3cXcqm35COroMmldA",
+   "Load request cancelled https://api.easy-orders.net/api/v1/cart-items/guest",
+   "Load request cancelled https://p.easyorders.shop/tr/add-to-cart",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable Je4gSJfs74o-M-vG8pVeJnUuar97m3wxPLZNwbzYqScfKxzTS6CgsB8Gdz3E-ICCh4SBGVhewFzu48LQ"
+  ]
+ },
+ {
+  "job": "flows-bundles-v4-ios",
+  "test": "bundle-five",
+  "ok": true,
+  "note": "اخترت 5 من 5 ✓  | subtotal 1150",
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable hHJHvqhUOwu4pSNlY0OLeCRwIa59oxL68cSp82E_K3MORa55-ZjfeOEfjhPwcF-3GNrIF0zkL0ErZh1A",
+   "Load request cancelled https://p.easyorders.shop/tr/add-to-cart",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable suVaO6gutuVc9NSniPT0QRQCcxUU6m8vRsXVPJ7WAzpOC784hKn7f1XU-EkT9MWkLYi64GzSXNHgcqpw"
+  ]
+ },
+ {
+  "job": "flows-bundles-v4-ios",
+  "test": "bundle-six",
+  "ok": true,
+  "note": "اخترت 1 من تستر واحد ✓  / اخترت 6 من 6 ✓  | subtotal 1380",
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable IG9Svib6_Fi0caVWF7wJdQYcMqDut64D7gXCwW3GRMnjDZtT60LTa36YYYlfwxVSutuDCa-L8KhFvVag",
+   "Load request cancelled https://p.easyorders.shop/tr/add-to-cart",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable C25x3HzNJWgnFffxjDPJOb3CWzhyut12_NH9sJ5Tz8iCcjGjWuYSwwNOuQNyjQZKvQxGNtkbpJz0YAgQ"
+  ]
+ },
+ {
+  "job": "flows-bundles-v4-ios",
+  "test": "bundle-seven",
+  "ok": true,
+  "note": "اخترت 2 من 2 تسترات ✓  / اخترت 7 من 7 ✓  | subtotal 1610",
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable NzuaSFe8m4Rg59CtHDVRyS8FcuFeuQ55ZDzznXRt7WX-uCktnokQvnRxNfxatXc8HKokdGEFFhPZFxjw",
+   "Load request cancelled https://p.easyorders.shop/tr/add-to-cart",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable egyJQxFJ4AGCrpG1ZwQIDvvftE0Y3BYdFDwn7poJlCumjl7kEvtaf_AgFw_X557f3kcaNedSvqCB6mjQ"
+  ]
+ },
+ {
+  "job": "flows-bundles-v4-ios",
+  "test": "bundle-eight",
+  "ok": true,
+  "note": "اخترت 2 من 2 تسترات ✓  / اخترت 8 من 8 ✓  | subtotal 1840",
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable KhylqXvGmtn2PjNZS7tABrvaYFkAnlDa7ZZgCsySpT14j8f3Wp1oQHGe7SMU5I19SQCJHjb1ivBlgOCA",
+   "Load request cancelled https://p.easyorders.shop/tr/add-to-cart",
+   "Load request cancelled https://api.easy-orders.net/api/v1/cart-items/guest",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable KL1OdZtpLFNdak3eAT9hEiNcu9Ooca0exBAcJy82yA9YWomNWRWFplbrsSs1DtiCCBqY3ASJ84_BYuDw"
+  ]
+ },
+ {
+  "job": "flows-bundles-v4-ios",
+  "test": "bundle-nine",
+  "ok": true,
+  "note": "اخترت 3 من 3 تسترات ✓  / اخترت 9 من 9 ✓  | subtotal 2070",
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable iwSRcqCQdBrpaMvjFg_RUjqJBVvoFgkUyB6DAeGFrVlPSpW-GRWka3VAjDelKoWZYyYxGMyOslxSBUHQ",
+   "Load request cancelled https://p.easyorders.shop/tr/add-to-cart",
+   "Load request cancelled https://api.easy-orders.net/api/v1/cart-items/guest",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable nHOU3-vTUM0JWsR2sUo6wqFzYSLsOCAIJxiIPBJMQUXlMsV9uTQlSQmyW3iE2arSKo-il2bKajqTv5RQ"
+  ]
+ },
+ {
+  "job": "flows-bundles-v4-ios",
+  "test": "bundle-ten",
+  "ok": true,
+  "note": "اخترت 4 من 4 تسترات ✓  / اخترت 10 من 10 ✓  | subtotal 2300",
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable 5C2XXtOnQ2nAfT4GYn4l1E21oxsQnBRZOGCP0iw6vH4OmENps-HNukNHuNTKfXzt8XhSDyctuqzVl9PA",
+   "Load request cancelled https://p.easyorders.shop/tr/add-to-cart",
+   "Load request cancelled https://api.easy-orders.net/api/v1/cart-items/guest",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable WGRljehrBU8xuCtuU3y0rxRdHu6FYFUGADuGJKfMvrzfvI8uBjCAP2yq0SmXXNvN4PEWDPMS6rsuKgHw"
+  ]
+ },
+ {
+  "job": "flows-bundles-v4-ios",
+  "test": "bundle-two",
+  "ok": true,
+  "note": "اخترت 2 من 2 ✓  | subtotal 510",
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable KPaG59x7HZCoAeGW7H92WVBvPLO9PVS-2out3uPwWYqTUpz3P6hxoM4W8pjOBmmyurm55ninCkJX-hfw",
+   "Load request cancelled https://p.easyorders.shop/tr/add-to-cart",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable ShxkcRv792zz6OaMjiZ0na-4FNXJQmERagskWLKdVN8Bbws4dlKRnZJZjc9n_DhlDL2X0UBFf0LlYyIw"
+  ]
+ }
+]

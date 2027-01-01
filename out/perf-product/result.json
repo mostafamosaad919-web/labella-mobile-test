@@ -1,0 +1,470 @@
+[
+ {
+  "job": "perf-product",
+  "test": "base",
+  "ready": 8.1,
+  "fcp": 8.1,
+  "kb": {
+   "all": 493,
+   "ours": 140,
+   "platform": 215,
+   "media": 0,
+   "wasm": 0
+  },
+  "note": "ready 8.1 fcp 8.1 {\"all\":493,\"ours\":140,\"platform\":215,\"media\":0,\"wasm\":0}",
+  "list": [
+   [
+    0.9,
+    12,
+    "/files.easy-orders.net/1798761237345114466LA_BELLA_CONFIRM_ORDER_V4.js"
+   ],
+   [
+    1.3,
+    1,
+    "https://fonts.googleapis.com/css2"
+   ],
+   [
+    1.5,
+    1,
+    "tps://next.easy-orders.net/_next/static/chunks/583.013cfc5a77dee8fd.js"
+   ],
+   [
+    1.6,
+    1,
+    "/next.easy-orders.net/_next/static/chunks/737a5600-cf4c2be94e1e9785.js"
+   ],
+   [
+    1.9,
+    1,
+    "s://files.easy-orders.net/1784012952205631210solylong-header-scroll.js"
+   ],
+   [
+    2.4,
+    2,
+    "iles.easy-orders.net/1793169658588008788LA_BELLA_CARDS_MOBILE_FX_V1.js"
+   ],
+   [
+    2.4,
+    3,
+    "ttps://files.easy-orders.net/1793121210803714512LA_BELLA_QUIZ_FS_V2.js"
+   ],
+   [
+    2.5,
+    2,
+    "//files.easy-orders.net/1793693170544511808LA_BELLA_ROUTE_SCROLL_V5.js"
+   ],
+   [
+    2.7,
+    2,
+    "/next.easy-orders.net/_next/static/chunks/cb355538-9137829273cbbc77.js"
+   ],
+   [
+    2.8,
+    2,
+    "ps://next.easy-orders.net/_next/static/chunks/8618.85b95e1abacf2fcd.js"
+   ],
+   [
+    2.8,
+    2,
+    "s://files.easy-orders.net/1784010043487939988HEADERSMOKE%20%20JS%20.js"
+   ],
+   [
+    3,
+    3,
+    "tps://files.easy-orders.net/1794287942059207894header-controller-V3.js"
+   ],
+   [
+    3,
+    2,
+    "files.easy-orders.net/1784009720068130459labella-sale-wheel-scatter.js"
+   ],
+   [
+    3.1,
+    3,
+    "iles.easy-orders.net/1785357652023158568la-bella-shipping-policy-v5.js"
+   ],
+   [
+    3.2,
+    2,
+    "https://files.easy-orders.net/178668945744542780202-scroll-top.js"
+   ],
+   [
+    3.3,
+    2,
+    "https://files.easy-orders.net/178668946490675296401-refund-policy.js"
+   ],
+   [
+    3.3,
+    2,
+    "https://files.easy-orders.net/1788364480432722390Alert.js"
+   ],
+   [
+    3.4,
+    2,
+    "//files.easy-orders.net/1791790144535222432LA_BELLA_BUNDLE_LIGHTBOX.js"
+   ],
+   [
+    3.5,
+    4,
+    "://files.easy-orders.net/1793255585474671757LA_BELLA_BUNDLE_FLOW_V8.js"
+   ],
+   [
+    3.8,
+    4,
+    "//files.easy-orders.net/1794226794001949857LA_BELLA_HERO_DESKTOP_R3.js"
+   ],
+   [
+    3.8,
+    4,
+    "/files.easy-orders.net/1793486535117304474LA_BELLA_MOBILE_OFFERS_V5.js"
+   ],
+   [
+    3.9,
+    3,
+    "https://files.easy-orders.net/1794227560518240558OFFERALERTJS_V3.js"
+   ],
+   [
+    3.9,
+    4,
+    "iles.easy-orders.net/1784276063995933537la-bella-checkout-override.css"
+   ],
+   [
+    4,
+    4,
+    "sy-orders.net/1794255498931103702labella-product-bundle-note-spa-V2.js"
+   ],
+   [
+    4.1,
+    3,
+    "-orders.net/1792996511853668989labella-mobile-menu-v6-premium-safe.css"
+   ],
+   [
+    4.2,
+    4,
+    "files.easy-orders.net/1793712329630788813LA_BELLA_HERSHOP_PRICE_V13.js"
+   ],
+   [
+    4.2,
+    3,
+    "tps://files.easy-orders.net/1793723368778741876LA_BELLA_VIP_PAGE_V6.js"
+   ],
+   [
+    4.3,
+    4,
+    "https://files.easy-orders.net/1796020481585110895LA_BELLA_DUOS_V4.js"
+   ],
+   [
+    4.5,
+    5,
+    "//files.easy-orders.net/1794226793997939761JS_BUNDLE_PREVIEW_R10_HQ.js"
+   ],
+   [
+    4.5,
+    6,
+    "es.easy-orders.net/1785363073020477390labella-sale-wheel-easyorders.js"
+   ],
+   [
+    4.6,
+    5,
+    "/files.easy-orders.net/1798279487442769087LA_BELLA_MIN_ORDER_150_V2.js"
+   ],
+   [
+    4.7,
+    5,
+    "es.easy-orders.net/1791875641180975741LA_BELLA_BUNDLE_CART_EDIT_V10.js"
+   ],
+   [
+    4.7,
+    5,
+    "/files.easy-orders.net/1796018737419216454LA_BELLA_SELECTED_TABS_V2.js"
+   ],
+   [
+    5.1,
+    8,
+    "https://files.easy-orders.net/1794227239223376481LB_MERGED_B.css"
+   ],
+   [
+    5.2,
+    9,
+    "//files.easy-orders.net/1798766184629535965LA_BELLA_WELCOME_HERO_V2.js"
+   ],
+   [
+    5.4,
+    10,
+    "/files.easy-orders.net/1792647338758481818LA_BELLA_REVIEWS_DECK_V13.js"
+   ],
+   [
+    5.7,
+    12,
+    "https://files.easy-orders.net/1794227239223414464LB_MERGED_A.css"
+   ],
+   [
+    5.9,
+    13,
+    "files.easy-orders.net/1798202450976663529LA_BELLA_TESTER_PICKER_V26.js"
+   ],
+   [
+    5.9,
+    14,
+    "://files.easy-orders.net/1798202775890036036LA_BELLA_SCENT_QUIZ_V28.js"
+   ],
+   [
+    5.9,
+    45,
+    "https://www.labella-perfume.com/products/Khamrah-Lattafa-man"
+   ],
+   [
+    6.8,
+    4,
+    "ps://next.easy-orders.net/_next/static/chunks/8356.1c21b2676db81749.js"
+   ],
+   [
+    6.9,
+    29,
+    "tps://next.easy-orders.net/_next/static/chunks/719-f3b3d82f8543b3e0.js"
+   ],
+   [
+    7.1,
+    6,
+    "tps://next.easy-orders.net/_next/static/chunks/236-00d006f33f8155d0.js"
+   ],
+   [
+    7.2,
+    8,
+    "ps://next.easy-orders.net/_next/static/chunks/7536-cf54019338459244.js"
+   ],
+   [
+    7.2,
+    1,
+    "ps://next.easy-orders.net/_next/static/chunks/9097.1c741fbfabaf049a.js"
+   ],
+   [
+    7.4,
+    1,
+    "ps://next.easy-orders.net/_next/static/chunks/2031.a649a34f6f67cdb7.js"
+   ],
+   [
+    7.4,
+    12,
+    "tps://next.easy-orders.net/_next/static/chunks/263-6d81fb7fd4c6639c.js"
+   ],
+   [
+    7.5,
+    38,
+    "https://next.easy-orders.net/_next/static/css/ba9ad728e4ba77c1.css"
+   ],
+   [
+    7.5,
+    1,
+    "tps://next.easy-orders.net/_next/static/chunks/938.8d84bdfe3fe70760.js"
+   ],
+   [
+    7.6,
+    1,
+    "ps://next.easy-orders.net/_next/static/chunks/1826.430450d4428b4230.js"
+   ],
+   [
+    7.8,
+    6,
+    "ps://next.easy-orders.net/_next/static/chunks/3354.8a42c719ec75c1a6.js"
+   ],
+   [
+    7.8,
+    2,
+    "ps://next.easy-orders.net/_next/static/chunks/9747.e88c13df67d84fa6.js"
+   ],
+   [
+    7.9,
+    1,
+    "/next.easy-orders.net/_next/static/chunks/e21e5bbe.606c011ff771086a.js"
+   ],
+   [
+    8,
+    1,
+    "https://fonts.googleapis.com/css2"
+   ],
+   [
+    8.1,
+    3,
+    "ps://next.easy-orders.net/_next/static/chunks/2163.42170ae1d8b36050.js"
+   ],
+   [
+    8.2,
+    7,
+    "//next.easy-orders.net/_next/static/chunks/webpack-c7610e31e25338ac.js"
+   ],
+   [
+    8.6,
+    1,
+    "/next.easy-orders.net/_next/static/chunks/4577d2ec-7b09aeb6a9a92988.js"
+   ],
+   [
+    12.8,
+    31,
+    "tic.com/s/cairo/v31/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscQyyS8p4_RHH1.woff2"
+   ],
+   [
+    13,
+    36,
+    "ps://next.easy-orders.net/_next/static/chunks/main-c6447da9ede2311e.js"
+   ],
+   [
+    13.1,
+    33,
+    "tatic.com/s/cairo/v31/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscRiyS8p4_RA.woff2"
+   ],
+   [
+    13.4,
+    47,
+    "next.easy-orders.net/_next/static/chunks/framework-3236775a9ca336a2.js"
+   ],
+   [
+    13.5,
+    1,
+    "/next.easy-orders.net/_next/static/chunks/646e0218-668de61a61eb5a56.js"
+   ],
+   [
+    13.8,
+    2,
+    "ps://next.easy-orders.net/_next/static/chunks/4423-78282d3f8f794e4e.js"
+   ],
+   [
+    13.9,
+    2,
+    "ps://next.easy-orders.net/_next/static/chunks/3790-16ed06941e2c0b18.js"
+   ]
+  ],
+  "ok": true
+ },
+ {
+  "job": "perf-product",
+  "test": "noOurJs",
+  "ready": 5,
+  "fcp": 5,
+  "kb": {
+   "all": 367,
+   "ours": 12,
+   "platform": 217,
+   "media": 0,
+   "wasm": 0
+  },
+  "note": "ready 5 fcp 5 {\"all\":367,\"ours\":12,\"platform\":217,\"media\":0,\"wasm\":0}",
+  "ok": true
+ },
+ {
+  "job": "perf-product",
+  "test": "lateOurJs",
+  "ready": 5.4,
+  "fcp": 5,
+  "kb": {
+   "all": 365,
+   "ours": 12,
+   "platform": 215,
+   "media": 0,
+   "wasm": 0
+  },
+  "note": "ready 5.4 fcp 5 {\"all\":365,\"ours\":12,\"platform\":215,\"media\":0,\"wasm\":0}",
+  "ok": true
+ },
+ {
+  "job": "perf-product",
+  "test": "noVideo",
+  "ready": 5.4,
+  "fcp": 5,
+  "kb": {
+   "all": 367,
+   "ours": 12,
+   "platform": 217,
+   "media": 0,
+   "wasm": 0
+  },
+  "note": "ready 5.4 fcp 5 {\"all\":367,\"ours\":12,\"platform\":217,\"media\":0,\"wasm\":0}",
+  "ok": true
+ },
+ {
+  "job": "perf-product",
+  "test": "lateImages",
+  "ready": 5,
+  "fcp": 5,
+  "kb": {
+   "all": 534,
+   "ours": 133,
+   "platform": 263,
+   "media": 0,
+   "wasm": 0
+  },
+  "note": "ready 5 fcp 5 {\"all\":534,\"ours\":133,\"platform\":263,\"media\":0,\"wasm\":0}",
+  "ok": true
+ },
+ {
+  "job": "perf-product",
+  "test": "lateBoth",
+  "ready": 10.4,
+  "fcp": 10.4,
+  "kb": {
+   "all": 659,
+   "ours": 133,
+   "platform": 388,
+   "media": 0,
+   "wasm": 0
+  },
+  "note": "ready 10.4 fcp 10.4 {\"all\":659,\"ours\":133,\"platform\":388,\"media\":0,\"wasm\":0}",
+  "ok": true
+ },
+ {
+  "job": "perf-product",
+  "test": "noFonts",
+  "ready": 13,
+  "fcp": 12.8,
+  "kb": {
+   "all": 465,
+   "ours": 131,
+   "platform": 262,
+   "media": 0,
+   "wasm": 0
+  },
+  "note": "ready 13 fcp 12.8 {\"all\":465,\"ours\":131,\"platform\":262,\"media\":0,\"wasm\":0}",
+  "ok": true
+ },
+ {
+  "job": "perf-product",
+  "test": "noCaptcha",
+  "ready": 13.5,
+  "fcp": 13.2,
+  "kb": {
+   "all": 656,
+   "ours": 131,
+   "platform": 388,
+   "media": 0,
+   "wasm": 0
+  },
+  "note": "ready 13.5 fcp 13.2 {\"all\":656,\"ours\":131,\"platform\":388,\"media\":0,\"wasm\":0}",
+  "ok": true
+ },
+ {
+  "job": "perf-product",
+  "test": "nostore",
+  "ok": false,
+  "errors": [],
+  "console": [
+   "SecurityError: blocked",
+   "SecurityError: blocked",
+   "A client-side exception has occurred, see here for more info: https://nextjs.org/docs/messages/client-side-exception-occurred",
+   "SecurityError: blocked",
+   "SecurityError: blocked"
+  ]
+ },
+ {
+  "job": "perf-product",
+  "test": "nostore-noOurJs",
+  "ok": false,
+  "errors": [],
+  "console": [
+   "SecurityError: blocked",
+   "SecurityError: blocked",
+   "A client-side exception has occurred, see here for more info: https://nextjs.org/docs/messages/client-side-exception-occurred",
+   "SecurityError: blocked",
+   "SecurityError: blocked"
+  ]
+ }
+]

@@ -1,0 +1,196 @@
+[
+ {
+  "job": "flows-v4-ios",
+  "test": "menu",
+  "ok": true,
+  "note": "links 6",
+  "errors": [],
+  "failed": []
+ },
+ {
+  "job": "flows-v4-ios",
+  "test": "search",
+  "ok": true,
+  "note": "matches 3",
+  "errors": [],
+  "failed": []
+ },
+ {
+  "job": "flows-v4-ios",
+  "test": "addNoSize",
+  "ok": true,
+  "note": "size message",
+  "errors": [
+   "Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full",
+   "Minified React error #423; visit https://reactjs.org/docs/error-decoder.html?invariant=423 for the full message or use the non-minified dev environment for full"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable RtQhoSGirlK6KOeQtXPRIJtyZs9Me1EBMR_Cv05gIIroHJu5oU2t5TQwk_F5dY6CKE7MTRfKU4IlY7tg"
+  ]
+ },
+ {
+  "job": "flows-v4-ios",
+  "test": "single",
+  "ok": true,
+  "note": "total 345: true",
+  "errors": [
+   "Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full",
+   "Minified React error #423; visit https://reactjs.org/docs/error-decoder.html?invariant=423 for the full message or use the non-minified dev environment for full"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable BIOQdFed_wGWegoSmhK8uDjV9J6uQJpuqglQBvbCmYKYz7ZlhrDnoRkCK3pfFamBT3XPnpf5NVYxTztg",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable NmposGuEPtsVLZlBg0lGz_j7oubpZ_nT9Z-_PbOwXBdcidSMooabOz9QXSjDBRjyCoNsGjtHH-OZz3FQ"
+  ]
+ },
+ {
+  "job": "flows-v4-ios",
+  "test": "minOrder",
+  "ok": false,
+  "note": "min 150 shown false at /checkout",
+  "errors": [
+   "Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full",
+   "Minified React error #423; visit https://reactjs.org/docs/error-decoder.html?invariant=423 for the full message or use the non-minified dev environment for full"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable ZjkJrfIsSQcpML4pI_iyU8hDOwFuVjYv1owAEBnj8l6dBqoMXXhEfHlfsDc5UNs9FdaHqhpXH8OcpVmg",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable _tfF-bsLOEGJI5MpuC7c_4Tc6AZGvoDkMVLKxghDrZbh36GSY87Q8juwduWtPs_oKDEkbJ6az-85UoIA"
+  ]
+ },
+ {
+  "job": "flows-v4-ios",
+  "test": "reload",
+  "ok": true,
+  "note": "cart kept after reload",
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable Jb9V7GuDoSWSUy9VuPE6x9JwUtmXAk_dPw6xNF9l5LqOnOB1fHjTXIZ5diyBsRG35yuJtEz6lTV4t0Fw",
+   "Load request cancelled https://api.easy-orders.net/api/v1/cart-items/guest",
+   "Load request cancelled https://p.easyorders.shop/tr/add-to-cart",
+   "Load request cancelled ers.net/api/v1/store-payment-methods/active/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "Load request cancelled https://api.easy-orders.net/api/v1/turnstile-config",
+   "Load request cancelled https://p.easyorders.shop/tr/initiate-checkout"
+  ]
+ },
+ {
+  "job": "flows-v4-ios",
+  "test": "back",
+  "ok": true,
+  "note": "offers after back 9",
+  "errors": [],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable qBlAErOOfKY-sQ7008SVT0mIrxAwDGp_jty0KTdZjb6NYI-2sF5Uvhm8sJ8fbdVFW2AZ8YYRcnKCGfGQ"
+  ]
+ },
+ {
+  "job": "flows-v4-ios",
+  "test": "stage",
+  "ok": true,
+  "note": "notes 6, next changes true",
+  "errors": [],
+  "failed": []
+ },
+ {
+  "job": "flows-v4-ios",
+  "test": "quiz",
+  "ok": true,
+  "note": "steps 7: L B جديد ✨ مش عارف تختار؟ مساعدك الشخصي في لابيلا قولّه بتحب إيه… ويختارلك عطرك في 15 ثانية + عرض يوفّرلك سؤال 1 من 5 بت",
+  "errors": [],
+  "failed": []
+ },
+ {
+  "job": "flows-v4-ios",
+  "test": "validation",
+  "ok": true,
+  "note": "empty:ok short:ok landline:ok code20:ok noGov:ok shipping:ok popup:ok dryRun:ok | القاهرة=75 الجيزه=75 الإسكندرية=85 القليوبية=85 المنوفية=85 الغربية=85 الدقهلية=85 كفر الشيخ=85 دمياط=85 بورسعيد=85 الإسماعيلية=85 السويس=85 الشرقية=85 البحيره=85 الفيوم=95 بني سويف=95 المنيا=100 أسيوط=100 سوهاج=100 قنا=100 الغردقة=135",
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable BN2mZPGeDZUcYbiYS5vccztrJcW6My_dPdTJ_j7FT_9loAB0Bf1TDAt28aW8V1qhChuK4QAgVsfvZtSg",
+   "Load request cancelled https://api.easy-orders.net/api/v1/cart-items/guest",
+   "Load request cancelled https://p.easyorders.shop/tr/add-to-cart",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable SMt_kQ6Gq4UwfRGjD0sw7AC_q4faO1V3wG2ZSs0gLxf5KP_ZzpPvAIoy-z5g4r1bgKCuYlA4_5HMCgXw",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable XK2_B-Er_Yg7B5BojDrQnZbYsSviVZGkyXhFdfXbqK03LW8CTUMGTYoJOwySh1M47_nlPqmzmZ6ADdAg",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable KauxzFImzxa30cIu0_PN7r5FiD1J6qQbpedrv324mhh3pCZJEVa7JS9ZV5U1JdPZx5uJaFAHKrsNqWAw"
+  ]
+ },
+ {
+  "job": "flows-v4-ios",
+  "test": "duo0",
+  "ok": true,
+  "note": "checkout 510",
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable 0Wtwvmstj_GxR02oo8ZWEJ9FzyEApiauOS9hJ8mZM7hivHDl18BQzxj7I8kCmhuP37pLhXRnSlkE-_Cw",
+   "Load request cancelled https://p.easyorders.shop/tr/add-to-cart",
+   "Load request cancelled https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/order-min",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable ap5ULJW7OOiU3Q8W15KzjuAj7e_cqh9LrkoJ-rWAyTVBU0lVvp3Jv9au0WXTbB17jINuMIdEeqTumICQ"
+  ]
+ },
+ {
+  "job": "flows-v4-ios",
+  "test": "duo1",
+  "ok": true,
+  "note": "checkout 510",
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable D3ME4cM1qv5R1VzaPdQyB5g4BbYJnDYunmYz11HaZCj3TxqhFkV-DW4B4gkc_ekli68wDu0UzPUT4vxA",
+   "Load request cancelled https://p.easyorders.shop/tr/add-to-cart",
+   "Load request cancelled https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/order-min",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable I3-zDlWY4UE6aKxfHCXOaL7TUAg67TxdYkr_v7Tg0mk4-Dl614DWYr1xaMXOaqho3t-b13G_ecdhDbkg"
+  ]
+ },
+ {
+  "job": "flows-v4-ios",
+  "test": "duo2",
+  "ok": true,
+  "note": "checkout 510",
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable sp1Xz7cn9RNRSkRICJCK4NRxZlwPN2ezq5lehBiCQY6vY24orXpFANwANhAhAYQo55y0fZoRxsgVvM9A",
+   "Load request cancelled https://api.easy-orders.net/api/v1/cart-items/guest",
+   "Load request cancelled https://p.easyorders.shop/tr/add-to-cart",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable AELe6H-UQnKUr89r70t_KaUmb-TgL1_AcnbhAeqXtY6kqcoELKGlz7XSHhD_HFGh6Zn7l_oHPNP6yWqg"
+  ]
+ },
+ {
+  "job": "flows-v4-ios",
+  "test": "cartThenBuy",
+  "ok": true,
+  "note": "bar on checkout 1, buy after that ok",
+  "errors": [
+   "Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full",
+   "Minified React error #423; visit https://reactjs.org/docs/error-decoder.html?invariant=423 for the full message or use the non-minified dev environment for full"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable 9_WQL_cs00YJVTA9cTnmQ9wYCiM-v6NpELHG-DR4sij7n-bUVga6Zmx6XetaRN89AthwC0qXthXqRkHA",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable NiWLM04bLYyhM8aVroeZM6vLi4hzmKArxTMQyu76un8w3rmMwVePFkRdx1Wc4hVVaOKHK-Y0Apj2dguQ",
+   "Load request cancelled NiWLM04bLYyhM8aVroeZM6vLi4hzmKArxTMQyu76un8w3rmMwVePFkRdx1Wc4hVVaOKHK-Y0Apj2dguQ",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable s8_6PsNrIY6QyrP-aZqJRMSUfNkivcE3FS7l86jDvDAyjTs-T96UWP-OfzQjlBCb8DGq-qHdVIGNmzEw",
+   "Load request cancelled https://api.easy-orders.net/api/v1/cart-items/guest"
+  ]
+ },
+ {
+  "job": "flows-v4-ios",
+  "test": "whatsapp",
+  "ok": true,
+  "note": "home true, checkout false",
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "failed": [
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable 6hcuQc42GIy5kaygzU4md0o0YakgG61Ch8cOm_5TEKfgLqYbtyP8zQnpv3mWt4Eh8QoAWvV1E2DGHVJA",
+   "Load request cancelled https://api.easy-orders.net/api/v1/cart-items/guest",
+   "Load request cancelled https://p.easyorders.shop/tr/add-to-cart",
+   "Could not connect to brunhild.challenges.cloudflare.com: Network is unreachable n25jJ1ypZwnBX2CEYxwFoTXCtLoj8xqx9UHZlX6cRqCciFwYR8YvpOwT1xgCDTLiczqlQWwilRafgUtQ"
+  ]
+ }
+]
