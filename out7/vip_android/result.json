@@ -1,0 +1,80 @@
+[
+ {
+  "test": "bundle-vip round 1",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    3,
+    3
+   ],
+   "sub": 810,
+   "lines": 7,
+   "stillEnabledAfterFull": false,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 0.3
+ },
+ {
+  "test": "bundle-vip round 2",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    3,
+    3
+   ],
+   "sub": 810,
+   "lines": 7,
+   "stillEnabledAfterFull": false,
+   "edit": "/products/bundle-vip 0/3",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell"
+  ],
+  "min": 0.7
+ },
+ {
+  "test": "bundle-vip round 3",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    3,
+    3
+   ],
+   "sub": 810,
+   "lines": 7,
+   "stillEnabledAfterFull": false,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block"
+  ],
+  "min": 1.1
+ }
+]
