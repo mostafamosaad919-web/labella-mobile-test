@@ -1,0 +1,1 @@
+window.addEventListener('input',function(e){var t=e.target;if(!t||(t.name!=='phone'&&t.name!=='phone_alt'))return;var d=digits(t.value),n=d.replace(/^(0020|20)(?=1[0125][0-9]{8}$)/,'0');if(n!==d)Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(t,n)},true);
