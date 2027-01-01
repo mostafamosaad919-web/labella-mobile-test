@@ -1,0 +1,718 @@
+[
+ {
+  "test": "page /",
+  "ok": true,
+  "note": {
+   "status": 200,
+   "links": 72,
+   "broken": [],
+   "dead": [],
+   "len": 3138
+  },
+  "errors": [],
+  "min": 0.2
+ },
+ {
+  "test": "page /collections/bundles",
+  "ok": true,
+  "note": {
+   "status": 200,
+   "links": 24,
+   "broken": [],
+   "dead": [],
+   "len": 1416
+  },
+  "errors": [],
+  "min": 0.4
+ },
+ {
+  "test": "page /collections/Men-perfumes",
+  "ok": true,
+  "note": {
+   "status": 200,
+   "links": 24,
+   "broken": [],
+   "dead": [],
+   "len": 506
+  },
+  "errors": [],
+  "min": 0.6
+ },
+ {
+  "test": "page /collections/Women-perfumes",
+  "ok": true,
+  "note": {
+   "status": 200,
+   "links": 24,
+   "broken": [],
+   "dead": [],
+   "len": 506
+  },
+  "errors": [],
+  "min": 0.8
+ },
+ {
+  "test": "page /search",
+  "ok": true,
+  "note": {
+   "status": 200,
+   "links": 24,
+   "broken": [],
+   "dead": [],
+   "len": 439
+  },
+  "errors": [],
+  "min": 1
+ },
+ {
+  "test": "page /products/Khamrah-Lattafa-man",
+  "ok": true,
+  "note": {
+   "status": 200,
+   "links": 30,
+   "broken": [],
+   "dead": [],
+   "len": 2016
+  },
+  "errors": [],
+  "min": 1.2
+ },
+ {
+  "test": "page /products/bundle-three",
+  "ok": true,
+  "note": {
+   "status": 200,
+   "links": 27,
+   "broken": [],
+   "dead": [],
+   "len": 3434
+  },
+  "errors": [],
+  "min": 1.4
+ },
+ {
+  "test": "page /?lbstage=1",
+  "ok": true,
+  "note": {
+   "status": 200,
+   "links": 73,
+   "broken": [],
+   "dead": [],
+   "len": 669
+  },
+  "errors": [],
+  "min": 1.6
+ },
+ {
+  "test": "page /checkout",
+  "ok": true,
+  "note": {
+   "status": 200,
+   "links": 8,
+   "broken": [],
+   "dead": [],
+   "len": 54
+  },
+  "errors": [],
+  "min": 1.8
+ },
+ {
+  "test": "page /collections/new-collection",
+  "ok": true,
+  "note": {
+   "status": 200,
+   "links": 25,
+   "broken": [],
+   "dead": [],
+   "len": 1571
+  },
+  "errors": [],
+  "min": 2
+ },
+ {
+  "test": "page /collections/Toulat",
+  "ok": true,
+  "note": {
+   "status": 200,
+   "links": 24,
+   "broken": [],
+   "dead": [],
+   "len": 891
+  },
+  "errors": [],
+  "min": 2.2
+ },
+ {
+  "test": "page /pages/shipping-policy",
+  "ok": true,
+  "note": {
+   "status": 200,
+   "links": 24,
+   "broken": [],
+   "dead": [],
+   "len": 1692
+  },
+  "errors": [],
+  "min": 2.4
+ },
+ {
+  "test": "page /pages/refund-policy",
+  "ok": true,
+  "note": {
+   "status": 200,
+   "links": 24,
+   "broken": [],
+   "dead": [],
+   "len": 1737
+  },
+  "errors": [],
+  "min": 2.6
+ },
+ {
+  "test": "page /collections/Shopall",
+  "ok": true,
+  "note": {
+   "status": 200,
+   "links": 24,
+   "broken": [],
+   "dead": [],
+   "len": 1515
+  },
+  "errors": [],
+  "min": 2.8
+ },
+ {
+  "test": "page /collections/Oriental-perfumes-men",
+  "ok": true,
+  "note": {
+   "status": 200,
+   "links": 24,
+   "broken": [],
+   "dead": [],
+   "len": 1827
+  },
+  "errors": [],
+  "min": 3
+ },
+ {
+  "test": "link /",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "",
+   "vis": true
+  },
+  "min": 3.1
+ },
+ {
+  "test": "link /search",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "Search",
+   "vis": true
+  },
+  "min": 3.1
+ },
+ {
+  "test": "link /collections/new-collection",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "مجموعة العطور VIP",
+   "vis": true
+  },
+  "min": 3.1
+ },
+ {
+  "test": "link /collections/Toulat",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "تولات الزيوت الخام",
+   "vis": true
+  },
+  "min": 3.2
+ },
+ {
+  "test": "link /pages/shipping-policy",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "سياسة الشحن",
+   "vis": true
+  },
+  "min": 3.2
+ },
+ {
+  "test": "link /pages/refund-policy",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "سياسة الاستبدال و الاسترجاع",
+   "vis": true
+  },
+  "min": 3.2
+ },
+ {
+  "test": "link /collections/bundles",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "شوف العروض",
+   "vis": true
+  },
+  "min": 3.3
+ },
+ {
+  "test": "link /collections/Men-perfumes",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "عطور رجالي",
+   "vis": true
+  },
+  "min": 3.3
+ },
+ {
+  "test": "link /collections/Women-perfumes",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "عطور حريمي",
+   "vis": true
+  },
+  "min": 3.3
+ },
+ {
+  "test": "link /products/bundle-two",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "عرض القطعتين\n510 ج\n540\nوفّر 30 ج\nاختار ع",
+   "vis": true
+  },
+  "min": 3.3
+ },
+ {
+  "test": "link /products/bundle-three",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "الأكثر طلبًا ⭐\nعرض الثلاث قطع\n720 ج\n810\n",
+   "vis": true
+  },
+  "min": 3.4
+ },
+ {
+  "test": "link /products/bundle-six",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "🎁 + تستر هدية\nعرض الست قطع\n1380 ج\n1665\n",
+   "vis": true
+  },
+  "min": 3.4
+ },
+ {
+  "test": "link /products/bundle-ten",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "🎁 + 4 تسترات\nعرض العشر قطع\n2300 ج\n2880\n",
+   "vis": true
+  },
+  "min": 3.4
+ },
+ {
+  "test": "link /products/bundle-two?lbduo=0",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "خدهم سوا ←",
+   "vis": true
+  },
+  "min": 3.5
+ },
+ {
+  "test": "link /products/bundle-two?lbduo=1",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "خدهم سوا ←",
+   "vis": true
+  },
+  "min": 3.5
+ },
+ {
+  "test": "link /products/bundle-two?lbduo=2",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "خدهم سوا ←",
+   "vis": true
+  },
+  "min": 3.5
+ },
+ {
+  "test": "link /products/Pacific-Chill-Louis-Vuitton-Man",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "",
+   "vis": false
+  },
+  "min": 3.6
+ },
+ {
+  "test": "link /products/Legend-Montblanc",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "",
+   "vis": false
+  },
+  "min": 3.6
+ },
+ {
+  "test": "link /products/Black-Afgano-Nasomatto",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "",
+   "vis": true
+  },
+  "min": 3.6
+ },
+ {
+  "test": "link /products/Khamrah-Lattafa-man",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "",
+   "vis": true
+  },
+  "min": 3.7
+ },
+ {
+  "test": "link /products/Acqua-di-Gio-Profumo",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "",
+   "vis": false
+  },
+  "min": 3.7
+ },
+ {
+  "test": "link /products/Champion-Davidoff",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "",
+   "vis": false
+  },
+  "min": 3.7
+ },
+ {
+  "test": "link /products/Sauvage-Dior",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "",
+   "vis": true
+  },
+  "min": 3.8
+ },
+ {
+  "test": "link /products/Nautica-Voyage",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "",
+   "vis": false
+  },
+  "min": 3.8
+ },
+ {
+  "test": "link /products/White-Lacoste",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "",
+   "vis": false
+  },
+  "min": 3.8
+ },
+ {
+  "test": "link /products/Bianco-Latte-Giardini-Di-Toscana-Man",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "",
+   "vis": false
+  },
+  "min": 3.9
+ },
+ {
+  "test": "link /products/Khamrah-Lattafa-Woman",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "شوف العطر ←",
+   "vis": true
+  },
+  "min": 3.9
+ },
+ {
+  "test": "outside link https://wa.me/?text=%D8%AC%D8%B1%D9%91%D8%A8%20%D8%B1%D8%B4%D9%91%D8%A9%20%D8%AE%D9%85%D8%B1%D8%A9%20%D9%85%D9%86%20%D9%84%D8%A7%D8%A8%D9%8A",
+  "ok": true,
+  "note": {
+   "from": "/",
+   "t": "ابعتها لصاحبك",
+   "vis": true
+  },
+  "min": 3.9
+ },
+ {
+  "test": "link /products/Black-Opium",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "",
+   "vis": false
+  },
+  "min": 3.9
+ },
+ {
+  "test": "link /products/Bianco-Latte-Giardini-Di-Toscana-Woman",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "",
+   "vis": false
+  },
+  "min": 4
+ },
+ {
+  "test": "link /products/Oud-Bouquet",
+  "ok": false,
+  "note": {
+   "c": 410,
+   "from": "/",
+   "t": "",
+   "vis": false
+  },
+  "min": 4
+ },
+ {
+  "test": "link /products/Good-Girl",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "",
+   "vis": false
+  },
+  "min": 4
+ },
+ {
+  "test": "link /products/Kalemat-Arabian-Oud",
+  "ok": false,
+  "note": {
+   "c": 410,
+   "from": "/",
+   "t": "",
+   "vis": false
+  },
+  "min": 4.1
+ },
+ {
+  "test": "link /products/Flora-Gorgeous",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "",
+   "vis": false
+  },
+  "min": 4.1
+ },
+ {
+  "test": "link /products/Burberry-Her",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "",
+   "vis": false
+  },
+  "min": 4.1
+ },
+ {
+  "test": "link /products/Libre-Intense",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "",
+   "vis": false
+  },
+  "min": 4.2
+ },
+ {
+  "test": "link /products/Black-Orchid-Tom-Ford",
+  "ok": false,
+  "note": {
+   "c": 410,
+   "from": "/",
+   "t": "",
+   "vis": false
+  },
+  "min": 4.2
+ },
+ {
+  "test": "link /products/Coco-Mademoiselle-Chanel",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/",
+   "t": "اطلب الآن",
+   "vis": false
+  },
+  "min": 4.2
+ },
+ {
+  "test": "outside link https://api.whatsapp.com/send/?phone=201027449161&type=phone_number&app_absent=0",
+  "ok": true,
+  "note": {
+   "from": "/",
+   "t": "WHATSAPP",
+   "vis": true
+  },
+  "min": 4.3
+ },
+ {
+  "test": "outside link https://www.instagram.com/la.bella.perfume.oct?igsh=MXBmNW5kZnhyZWJubA%3D%3D",
+  "ok": true,
+  "note": {
+   "from": "/",
+   "t": "INSTAGRAM",
+   "vis": true
+  },
+  "min": 4.3
+ },
+ {
+  "test": "outside link https://www.facebook.com/laBellaPerfume1",
+  "ok": true,
+  "note": {
+   "from": "/",
+   "t": "FACEBOOK",
+   "vis": true
+  },
+  "min": 4.3
+ },
+ {
+  "test": "outside link https://www.tiktok.com/@labellaperfume?_r=1&_t=ZS-97VnR5Xd52D",
+  "ok": true,
+  "note": {
+   "from": "/",
+   "t": "TIKTOK",
+   "vis": true
+  },
+  "min": 4.3
+ },
+ {
+  "test": "outside link https://mohamedmind.mwaheed6607.workers.dev/",
+  "ok": true,
+  "note": {
+   "from": "/",
+   "t": "Mohamed Waheed",
+   "vis": true
+  },
+  "min": 4.3
+ },
+ {
+  "test": "outside link https://wa.me/201027449161",
+  "ok": true,
+  "note": {
+   "from": "/",
+   "t": "WhatsApp",
+   "vis": true
+  },
+  "min": 4.3
+ },
+ {
+  "test": "link /collections/Shopall",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/products/Khamrah-Lattafa-man",
+   "t": "SHOP All",
+   "vis": false
+  },
+  "min": 4.3
+ },
+ {
+  "test": "link /collections/Oriental-perfumes-men",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/products/Khamrah-Lattafa-man",
+   "t": "العطور الشرقية - رجالي",
+   "vis": true
+  },
+  "min": 4.3
+ },
+ {
+  "test": "link /?lbstage=1&lbp=Khamrah-Lattafa-man",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/products/Khamrah-Lattafa-man",
+   "t": "ارفع الستارة وشوفها على المسرح ←",
+   "vis": true
+  },
+  "min": 4.3
+ },
+ {
+  "test": "link /products/bundle-vip",
+  "ok": true,
+  "note": {
+   "c": 200,
+   "from": "/collections/new-collection",
+   "t": "💎 خد 3 عطور VIP بـ 810 ج 1040\n+ تستر هد",
+   "vis": true
+  },
+  "min": 4.4
+ }
+]
