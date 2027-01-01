@@ -70,6 +70,8 @@ topBar.innerHTML='<b>'+(bad.length===1?'طلبك لسه ماتبعتش، فاض�
 [].forEach.call(topBar.querySelectorAll('button'),function(b){b.onclick=function(){goTo(f,b.getAttribute('data-n'))}});
 }
 function setV(e,v){Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(e,v);e.dispatchEvent(new Event('input',{bubbles:true}))}
+/* a pasted or auto-filled +20 / 0020 / 20 number is longer than 11 digits and the store drops it: turn it into 01.. before the store reads it */
+window.addEventListener('input',function(e){var t=e.target;if(!t||(t.name!=='phone'&&t.name!=='phone_alt'))return;var d=digits(t.value),n=d.replace(/^(0020|20)(?=1[0125][0-9]{8}$)/,'0');if(n!==d)Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(t,n)},true);
 function fixPhones(f){['phone','phone_alt'].forEach(function(n){var e=fld(f,n);if(!e||!e.value)return;var d=digits(e.value).replace(/^(0020|20)?(?=1[0125][0-9]{8}$)/,'0');/* +20 10.. or 10.. -> 010.. */if(d!==e.value&&d.length===11)setV(e,d)})}
 function validate(f){return ORDER.filter(function(n){return check(f,n)})}
 function showBad(f,bad){active=f;ORDER.forEach(function(n){mark(f,n,check(f,n))});bar(f,bad);goTo(f,bad[0])}
