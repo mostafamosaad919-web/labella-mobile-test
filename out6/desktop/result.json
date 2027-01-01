@@ -1,0 +1,24 @@
+[
+ {
+  "test": "desktop",
+  "ok": true,
+  "note": {
+   "hero": false,
+   "boot": false,
+   "btn": false,
+   "inFlow": true,
+   "ov": false,
+   "heroTop": null,
+   "heroH": 0,
+   "lboTop": null,
+   "vh": 720,
+   "logoOp": "1",
+   "hdrBg": "rgba(0, 0, 0, 0)",
+   "bottle": false,
+   "vid": false,
+   "wide": 0,
+   "n": 1
+  },
+  "errors": []
+ }
+]

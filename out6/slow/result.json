@@ -1,0 +1,28 @@
+[
+ {
+  "test": "new",
+  "buttons": 6.3,
+  "offers": 40.9,
+  "inPage": 41.1,
+  "KBin75s": 2069,
+  "cut": 52,
+  "end": {
+   "hero": true,
+   "boot": false,
+   "btn": true,
+   "inFlow": true,
+   "ov": false,
+   "heroTop": 0,
+   "heroH": 665,
+   "lboTop": 637,
+   "vh": 727,
+   "logoOp": "0",
+   "hdrBg": "rgba(0, 0, 0, 0)",
+   "bottle": false,
+   "vid": false,
+   "wide": 0,
+   "n": 1
+  },
+  "errors": []
+ }
+]

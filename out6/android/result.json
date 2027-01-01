@@ -1,0 +1,207 @@
+[
+ {
+  "test": "home",
+  "ok": true,
+  "note": {
+   "ph": [
+    [
+     "",
+     "rgb(91, 20, 112)"
+    ],
+    [
+     "",
+     "rgb(91, 20, 112)"
+    ]
+   ],
+   "cut": 52,
+   "a": {
+    "hero": true,
+    "boot": false,
+    "btn": true,
+    "inFlow": true,
+    "ov": false,
+    "heroTop": 0,
+    "heroH": 665,
+    "lboTop": 637,
+    "vh": 727,
+    "logoOp": "0",
+    "hdrBg": "rgba(0, 0, 0, 0)",
+    "bottle": false,
+    "vid": false,
+    "wide": 0,
+    "n": 1
+   },
+   "d": {
+    "hero": true,
+    "boot": false,
+    "btn": true,
+    "inFlow": true,
+    "ov": false,
+    "heroTop": 0,
+    "heroH": 665,
+    "lboTop": 637,
+    "vh": 727,
+    "logoOp": "0",
+    "hdrBg": "rgba(0, 0, 0, 0)",
+    "bottle": false,
+    "vid": false,
+    "wide": 0,
+    "n": 1
+   }
+  },
+  "errors": []
+ },
+ {
+  "test": "tap-bundles",
+  "ok": true,
+  "note": "bundles",
+  "errors": []
+ },
+ {
+  "test": "tap-Men-",
+  "ok": true,
+  "note": "Men-perfumes",
+  "errors": []
+ },
+ {
+  "test": "tap-Women-",
+  "ok": true,
+  "note": "Women-perfumes",
+  "errors": []
+ },
+ {
+  "test": "early-tap",
+  "ok": true,
+  "note": "ok",
+  "errors": []
+ },
+ {
+  "test": "offer-card-and-back",
+  "ok": true,
+  "note": {
+   "hero": true,
+   "boot": false,
+   "btn": true,
+   "inFlow": true,
+   "ov": false,
+   "heroTop": 0,
+   "heroH": 665,
+   "lboTop": 637,
+   "vh": 727,
+   "logoOp": "0",
+   "hdrBg": "rgba(0, 0, 0, 0)",
+   "bottle": false,
+   "vid": false,
+   "wide": 0,
+   "n": 1
+  },
+  "errors": []
+ },
+ {
+  "test": "logo-home",
+  "ok": true,
+  "note": {
+   "hero": true,
+   "boot": false,
+   "btn": true,
+   "inFlow": true,
+   "ov": false,
+   "heroTop": 0,
+   "heroH": 665,
+   "lboTop": 637,
+   "vh": 727,
+   "logoOp": "0",
+   "hdrBg": "rgba(0, 0, 0, 0)",
+   "bottle": false,
+   "vid": false,
+   "wide": 0,
+   "n": 1
+  },
+  "errors": []
+ },
+ {
+  "test": "menu",
+  "ok": true,
+  "note": "links 6",
+  "errors": []
+ },
+ {
+  "test": "stage",
+  "ok": true,
+  "note": {
+   "hero": false,
+   "boot": false,
+   "btn": false,
+   "inFlow": true,
+   "ov": false,
+   "heroTop": null,
+   "heroH": 0,
+   "lboTop": null,
+   "vh": 727,
+   "logoOp": "1",
+   "hdrBg": "rgba(0, 0, 0, 0)",
+   "bottle": false,
+   "vid": false,
+   "wide": 0,
+   "n": 1
+  },
+  "errors": []
+ },
+ {
+  "test": "buy-single",
+  "ok": true,
+  "note": "checkout",
+  "errors": []
+ },
+ {
+  "test": "buy-duo-from-home",
+  "ok": true,
+  "note": "checkout 510",
+  "errors": []
+ },
+ {
+  "test": "whatsapp",
+  "ok": true,
+  "note": {
+   "a": {
+    "top": 577,
+    "bottom": 635,
+    "btnBottom": 559,
+    "hit": false
+   },
+   "c": {
+    "top": 653,
+    "bottom": 711,
+    "btnBottom": 493,
+    "hit": false
+   }
+  },
+  "errors": []
+ },
+ {
+  "test": "BASE-home",
+  "ok": null,
+  "note": {
+   "wide": 0,
+   "lboTop": 637,
+   "pad": [
+    "0px",
+    "relative"
+   ]
+  },
+  "errors": []
+ },
+ {
+  "test": "BASE-logo-home",
+  "ok": null,
+  "note": {
+   "wide": 0,
+   "lboTop": 637,
+   "pad": [
+    "0px",
+    "relative"
+   ]
+  },
+  "errors": []
+ }
+]
