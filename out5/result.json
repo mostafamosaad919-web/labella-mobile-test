@@ -1,0 +1,42 @@
+[
+ {
+  "w": "three",
+  "n": 3,
+  "taps": 3,
+  "lost": 0,
+  "js": "https://files.easy-orders.net/1798761237345114466LA_BELLA_CONFIRM_ORDER_V4.js",
+  "picked": "[[3,3]]",
+  "subtotal": "720",
+  "ok": true
+ },
+ {
+  "w": "six",
+  "n": 6,
+  "taps": 6,
+  "lost": 0,
+  "js": "https://files.easy-orders.net/1798761237345114466LA_BELLA_CONFIRM_ORDER_V4.js",
+  "picked": "[[6,6]]",
+  "subtotal": "1380",
+  "ok": true
+ },
+ {
+  "w": "nine",
+  "n": 9,
+  "taps": 9,
+  "lost": 0,
+  "js": "https://files.easy-orders.net/1798761237345114466LA_BELLA_CONFIRM_ORDER_V4.js",
+  "picked": "[[3,3],[9,9]]",
+  "subtotal": "2070",
+  "ok": true
+ },
+ {
+  "w": "three",
+  "n": 3,
+  "taps": 3,
+  "lost": 0,
+  "js": "https://files.easy-orders.net/1798761237345114466LA_BELLA_CONFIRM_ORDER_V4.js",
+  "picked": "[[3,3]]",
+  "subtotal": "720",
+  "ok": true
+ }
+]
