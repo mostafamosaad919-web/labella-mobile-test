@@ -1,0 +1,854 @@
+[
+ {
+  "test": "bundle-two round 1",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    2,
+    2
+   ],
+   "sub": 510,
+   "lines": 5,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public"
+  ],
+  "min": 0.4
+ },
+ {
+  "test": "bundle-three round 1",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    3,
+    3
+   ],
+   "sub": 720,
+   "lines": 6,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public"
+  ],
+  "min": 0.8
+ },
+ {
+  "test": "bundle-four round 1",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    4,
+    4
+   ],
+   "sub": 940,
+   "lines": 7,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET tps://apps.easy-orders.net/api/v1/otp/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f/is-active",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang"
+  ],
+  "min": 1.2
+ },
+ {
+  "test": "bundle-five round 1",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    5,
+    5
+   ],
+   "sub": 1150,
+   "lines": 8,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f"
+  ],
+  "min": 1.6
+ },
+ {
+  "test": "bundle-six round 1",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    6,
+    6
+   ],
+   "sub": 1380,
+   "lines": 10,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f"
+  ],
+  "min": 2
+ },
+ {
+  "test": "bundle-seven round 1",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    7,
+    7
+   ],
+   "sub": 1610,
+   "lines": 11,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 2.5
+ },
+ {
+  "test": "bundle-eight round 1",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    8,
+    8
+   ],
+   "sub": 1840,
+   "lines": 11,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public"
+  ],
+  "min": 3
+ },
+ {
+  "test": "bundle-nine round 1",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    9,
+    9
+   ],
+   "sub": 2070,
+   "lines": 13,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public"
+  ],
+  "min": 3.5
+ },
+ {
+  "test": "bundle-ten round 1",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    10,
+    10
+   ],
+   "sub": 2300,
+   "lines": 13,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block"
+  ],
+  "min": 4
+ },
+ {
+  "test": "bundle-vip round 1",
+  "try": 1,
+  "ok": false,
+  "fail": "page.waitForSelector: Timeout 30000ms exceeded. Call log: - waiting for locator('[name=full_name]:visible') to be visible",
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f"
+  ],
+  "min": 4.7
+ },
+ {
+  "test": "bundle-vip round 1",
+  "try": 2,
+  "ok": false,
+  "fail": "page.waitForSelector: Timeout 30000ms exceeded. Call log: - waiting for locator('[name=full_name]:visible') to be visible",
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public"
+  ],
+  "min": 5.4
+ },
+ {
+  "test": "bundle-two round 2",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    2,
+    2
+   ],
+   "sub": 510,
+   "lines": 5,
+   "stillEnabledAfterFull": 0,
+   "edit": "/products/bundle-two 0/2",
+   "bad": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark"
+  ],
+  "min": 5.9
+ },
+ {
+  "test": "bundle-three round 2",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    3,
+    3
+   ],
+   "sub": 720,
+   "lines": 6,
+   "stillEnabledAfterFull": 0,
+   "edit": "/products/bundle-three 0/3",
+   "bad": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public"
+  ],
+  "min": 6.4
+ },
+ {
+  "test": "bundle-four round 2",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    4,
+    4
+   ],
+   "sub": 940,
+   "lines": 7,
+   "stillEnabledAfterFull": 0,
+   "edit": "/products/bundle-four 0/4",
+   "bad": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public"
+  ],
+  "min": 6.9
+ },
+ {
+  "test": "bundle-five round 2",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    5,
+    5
+   ],
+   "sub": 1150,
+   "lines": 7,
+   "stillEnabledAfterFull": 0,
+   "edit": "/products/bundle-five 0/5",
+   "bad": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public"
+  ],
+  "min": 7.4
+ },
+ {
+  "test": "bundle-six round 2",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    6,
+    6
+   ],
+   "sub": 1380,
+   "lines": 10,
+   "stillEnabledAfterFull": 0,
+   "edit": "/products/bundle-six 0/6",
+   "bad": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 7.9
+ },
+ {
+  "test": "bundle-seven round 2",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    7,
+    7
+   ],
+   "sub": 1610,
+   "lines": 9,
+   "stillEnabledAfterFull": 0,
+   "edit": "/products/bundle-seven 0/7",
+   "bad": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block"
+  ],
+  "min": 8.4
+ },
+ {
+  "test": "bundle-eight round 2",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    8,
+    8
+   ],
+   "sub": 1840,
+   "lines": 12,
+   "stillEnabledAfterFull": 0,
+   "edit": "/products/bundle-eight 0/8",
+   "bad": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block"
+  ],
+  "min": 9
+ },
+ {
+  "test": "bundle-nine round 2",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    9,
+    9
+   ],
+   "sub": 2070,
+   "lines": 13,
+   "stillEnabledAfterFull": 0,
+   "edit": "/products/bundle-nine 0/9",
+   "bad": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block"
+  ],
+  "min": 9.6
+ },
+ {
+  "test": "bundle-ten round 2",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    10,
+    10
+   ],
+   "sub": 2300,
+   "lines": 13,
+   "stillEnabledAfterFull": 0,
+   "edit": "/products/bundle-ten 0/10",
+   "bad": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public"
+  ],
+  "min": 10.2
+ },
+ {
+  "test": "bundle-vip round 2",
+  "try": 1,
+  "ok": false,
+  "fail": "page.waitForSelector: Timeout 30000ms exceeded. Call log: - waiting for locator('[name=full_name]:visible') to be visible",
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public"
+  ],
+  "min": 10.9
+ },
+ {
+  "test": "bundle-vip round 2",
+  "try": 2,
+  "ok": false,
+  "fail": "page.waitForSelector: Timeout 30000ms exceeded. Call log: - waiting for locator('[name=full_name]:visible') to be visible",
+  "errors": [],
+  "http": [
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 11.6
+ },
+ {
+  "test": "bundle-two round 3",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    2,
+    2
+   ],
+   "sub": 510,
+   "lines": 5,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark"
+  ],
+  "min": 12.1
+ },
+ {
+  "test": "bundle-three round 3",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    3,
+    3
+   ],
+   "sub": 720,
+   "lines": 6,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 12.5
+ },
+ {
+  "test": "bundle-four round 3",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    4,
+    4
+   ],
+   "sub": 940,
+   "lines": 7,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 13
+ },
+ {
+  "test": "bundle-five round 3",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    5,
+    5
+   ],
+   "sub": 1150,
+   "lines": 8,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public"
+  ],
+  "min": 13.5
+ },
+ {
+  "test": "bundle-six round 3",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    6,
+    6
+   ],
+   "sub": 1380,
+   "lines": 10,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public"
+  ],
+  "min": 14
+ },
+ {
+  "test": "bundle-seven round 3",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    7,
+    7
+   ],
+   "sub": 1610,
+   "lines": 11,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark"
+  ],
+  "min": 14.5
+ },
+ {
+  "test": "bundle-eight round 3",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    8,
+    8
+   ],
+   "sub": 1840,
+   "lines": 12,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f"
+  ],
+  "min": 15.1
+ },
+ {
+  "test": "bundle-nine round 3",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    9,
+    9
+   ],
+   "sub": 2070,
+   "lines": 13,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public"
+  ],
+  "min": 15.7
+ },
+ {
+  "test": "bundle-ten round 3",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    10,
+    10
+   ],
+   "sub": 2300,
+   "lines": 13,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [
+   "AxiosError: Network Error"
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public"
+  ],
+  "min": 16.2
+ },
+ {
+  "test": "bundle-vip round 3",
+  "try": 1,
+  "ok": false,
+  "fail": "page.waitForSelector: Timeout 30000ms exceeded. Call log: - waiting for locator('[name=full_name]:visible') to be visible",
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 16.9
+ },
+ {
+  "test": "bundle-vip round 3",
+  "try": 2,
+  "ok": false,
+  "fail": "page.waitForSelector: Timeout 30000ms exceeded. Call log: - waiting for locator('[name=full_name]:visible') to be visible",
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f"
+  ],
+  "min": 17.6
+ }
+]
