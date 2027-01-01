@@ -1,0 +1,39 @@
+name: ios-offers
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm init -y && npm i playwright && npx playwright install --with-deps webkit
+      - run: |
+          cat > ios.js <<'JS'
+          const { webkit, devices } = require('playwright'), fs = require('fs'); fs.mkdirSync('out5', { recursive: true });
+          const BLOCK = /facebook\.(com|net)|statics\.easy-orders\.net|missed-orders|\/api\/v1\/logs|\/api\/v1\/orders?(\/|\?|$)/, z = ms => new Promise(r => setTimeout(r, ms)), out = [];
+          (async () => { const b = await webkit.launch();
+            for (const [w, n] of [['three', 3], ['six', 6], ['nine', 9], ['three', 3]]) { const c = await b.newContext({ ...devices['iPhone 13'], locale: 'ar-EG' }), p = await c.newPage(), r = { w, n, taps: 0, lost: 0 };
+              await p.route('**/*', x => BLOCK.test(x.request().url()) ? x.abort().catch(() => {}) : x.continue().catch(() => {}));
+              try { await p.goto('https://www.labella-perfume.com/products/bundle-' + w); await p.waitForSelector('button.pl:visible', { timeout: 30000 }); await z(5000);
+                r.js = await p.evaluate(() => [...document.scripts].map(s => s.src).filter(s => /CONFIRM/.test(s)).join());
+                const cnt = () => p.evaluate(() => { const m = [...document.body.innerText.matchAll(/اخترت\s+(\d+)\s+من\s+(\d+)/g)].map(x => [+x[1], +x[2]]); return m; });
+                const main = async () => { const m = (await cnt()).filter(x => x[1] === n); return m.length ? m[0][0] : 0; };
+                for (let i = 0; i < n + 6 && await main() < n; i++) { const before = await main(); const l = p.locator('button.pl:visible:not(.lb-tester-note__content *)'); await l.nth((i % 5) * 2).tap(); r.taps++; await z(1200); if (await main() === before) r.lost++; }
+                for (let i = 0; i < 6; i++) { const l = p.locator('.lb-tester-note__content button.pl:visible:enabled'); if (!await l.count()) break; await l.nth(i).tap({ timeout: 4000 }).catch(() => {}); await z(900); }
+                r.picked = JSON.stringify(await cnt());
+                await p.locator('button:visible', { hasText: /إتمام الطلب|اضغط هنا للشراء/ }).first().tap(); await p.waitForSelector('[name=full_name]:visible', { timeout: 25000 }); await z(3000);
+                r.subtotal = ((await p.locator('body').innerText()).replace(/\s+/g, ' ').match(/اجمالي المنتجات (\d+)/) || [])[1]; r.ok = !!r.subtotal;
+              } catch (e) { r.ok = false; r.fail = String(e.message).slice(0, 300); }
+              await p.screenshot({ path: 'out5/' + out.length + w + '.jpg', type: 'jpeg', quality: 60 }).catch(() => {}); out.push(r); console.log(JSON.stringify(r)); fs.writeFileSync('out5/result.json', JSON.stringify(out, null, 1)); await c.close(); await z(3000); }
+            await b.close(); })();
+          JS
+          node ios.js
+          git config user.name mobile-test
+          git config user.email mobile-test@users.noreply.github.com
+          git checkout --orphan results5
+          git rm -rfq --cached .
+          git add out5
+          git commit -qm results
+          git push -f origin results5
