@@ -1,0 +1,560 @@
+[
+ {
+  "test": "Alexandria-II-Xerjoff-Woman",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "name": "الكسندرا 2 من زيرجوف - حريمي",
+   "radios": [
+    [
+     "100 ملي",
+     false
+    ],
+    [
+     "10 ملي تستر",
+     false
+    ]
+   ],
+   "price": 270,
+   "sub": 270,
+   "notes": false,
+   "bad": [],
+   "api": [
+    300,
+    270
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET s://api.easy-orders.net/api/v1/plugins/upsell/product/84c6be90-92cf-4031-b1b4-1789742dc907",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 0.4
+ },
+ {
+  "test": "GoodOFFIRE",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "name": "جود اوف فاير",
+   "radios": [
+    [
+     "100 ملي",
+     false
+    ],
+    [
+     "10 ملي تستر",
+     false
+    ]
+   ],
+   "price": 280,
+   "sub": 280,
+   "notes": false,
+   "bad": [],
+   "api": [
+    330,
+    280
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET s://api.easy-orders.net/api/v1/plugins/upsell/product/1364ff85-111d-4fdf-b01a-d884630aeb7d",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 0.7
+ },
+ {
+  "test": "Madawi-Arabian-Oud-Man",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "name": "مضاوي من العربية للعود - رجالي",
+   "radios": [
+    [
+     "100 ملي",
+     false
+    ],
+    [
+     "10 ملي تستر",
+     false
+    ]
+   ],
+   "price": 270,
+   "sub": 270,
+   "notes": false,
+   "bad": [],
+   "api": [
+    300,
+    270
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET tps://apps.easy-orders.net/api/v1/otp/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f/is-active",
+   "400 GET s://api.easy-orders.net/api/v1/plugins/upsell/product/c483c8ca-ae98-4940-8261-2777ddab8535"
+  ],
+  "min": 0.9
+ },
+ {
+  "test": "FLOWEROUD",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "name": "عود وود - للجنسين",
+   "radios": [],
+   "price": null,
+   "sub": 50,
+   "notes": false,
+   "bad": [],
+   "api": [
+    70,
+    50
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET s://api.easy-orders.net/api/v1/plugins/upsell/product/b16e2aa2-3425-4a59-baaf-c435dc5a0252",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark"
+  ],
+  "min": 1.1
+ },
+ {
+  "test": "WESSAMOUD",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "name": "عود الوسام - للجنسين",
+   "radios": [],
+   "price": null,
+   "sub": 50,
+   "notes": false,
+   "bad": [],
+   "api": [
+    70,
+    50
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET s://api.easy-orders.net/api/v1/plugins/upsell/product/4ba9e027-1a2f-474d-a9cf-0f725a5645b1",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public"
+  ],
+  "min": 1.3
+ },
+ {
+  "test": "Black-Orchid-Tom-Ford-Woman",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "name": "بلاك اوركيد توم فورد - حريمي",
+   "radios": [
+    [
+     "100 ملي",
+     false
+    ],
+    [
+     "10 ملي تستر",
+     false
+    ]
+   ],
+   "price": 270,
+   "sub": 270,
+   "notes": false,
+   "bad": [],
+   "api": [
+    300,
+    270
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET s://api.easy-orders.net/api/v1/plugins/upsell/product/077c2e50-491f-40d3-88e4-af2af86c3491",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark"
+  ],
+  "min": 1.6
+ },
+ {
+  "test": "Pacific-Chill-Louis-Vuitton-Woman",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "name": "باسيفك شيل - للجنسين",
+   "radios": [
+    [
+     "100 ملي",
+     false
+    ],
+    [
+     "10 ملي تستر",
+     false
+    ]
+   ],
+   "price": 280,
+   "sub": 280,
+   "notes": false,
+   "bad": [],
+   "api": [
+    330,
+    280
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET s://api.easy-orders.net/api/v1/plugins/upsell/product/1cefd6b0-9c91-41c8-a0d5-b999b2b352c2",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 1.8
+ },
+ {
+  "test": "Roses-Vanille-Mancera-Woman",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "name": "روز فانيلا مانسيرا - حريمي",
+   "radios": [
+    [
+     "100 ملي",
+     false
+    ],
+    [
+     "10 ملي تستر",
+     false
+    ]
+   ],
+   "price": 270,
+   "sub": 270,
+   "notes": false,
+   "bad": [],
+   "api": [
+    300,
+    270
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET s://api.easy-orders.net/api/v1/plugins/upsell/product/183f5696-c1f2-4581-98b2-19a015aac2a7",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark"
+  ],
+  "min": 2
+ },
+ {
+  "test": "Sauvage-Dior",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "name": "سوفاج ديور",
+   "radios": [
+    [
+     "100 ملي",
+     false
+    ],
+    [
+     "10 ملي تستر",
+     false
+    ]
+   ],
+   "price": 270,
+   "sub": 270,
+   "notes": false,
+   "bad": [],
+   "api": [
+    300,
+    270
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET s://api.easy-orders.net/api/v1/plugins/upsell/product/93da911a-eed5-48fe-bf72-04a1866ec9f8",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 2.2
+ },
+ {
+  "test": "Cool-Water-Davidoff",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "name": "كول ووتر - دافيدوف",
+   "radios": [
+    [
+     "100 ملي",
+     false
+    ],
+    [
+     "10 ملي تستر",
+     false
+    ]
+   ],
+   "price": 270,
+   "sub": 270,
+   "notes": false,
+   "bad": [],
+   "api": [
+    300,
+    270
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET s://api.easy-orders.net/api/v1/plugins/upsell/product/530cdd27-04b0-4c91-8a02-2ae2d4a3f1ae",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 2.5
+ },
+ {
+  "test": "Good-Girl",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "name": "جود جيرل",
+   "radios": [
+    [
+     "100 ملي",
+     false
+    ],
+    [
+     "10 ملي تستر",
+     false
+    ]
+   ],
+   "price": 270,
+   "sub": 270,
+   "notes": false,
+   "bad": [],
+   "api": [
+    300,
+    270
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET s://api.easy-orders.net/api/v1/plugins/upsell/product/e48c7931-0b7c-479b-be32-73ad64123416",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block"
+  ],
+  "min": 2.7
+ },
+ {
+  "test": "Vanilla-28-Kayali-Man",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "name": "كيالي فانيلا 28 - للجنسين",
+   "radios": [
+    [
+     "100 ملي",
+     false
+    ],
+    [
+     "10 ملي تستر",
+     false
+    ]
+   ],
+   "price": 270,
+   "sub": 270,
+   "notes": false,
+   "bad": [],
+   "api": [
+    300,
+    270
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET tps://apps.easy-orders.net/api/v1/otp/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f/is-active",
+   "400 GET s://api.easy-orders.net/api/v1/plugins/upsell/product/d270c5f3-8ffd-4f4f-a5e4-537b5d1213c2"
+  ],
+  "min": 2.9
+ },
+ {
+  "test": "Vanilla-Tom-Ford-Woman",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "name": "سكسي فانيلا توم فورد - حريمي",
+   "radios": [
+    [
+     "100 ملي",
+     false
+    ],
+    [
+     "10 ملي تستر",
+     false
+    ]
+   ],
+   "price": 270,
+   "sub": 270,
+   "notes": false,
+   "bad": [],
+   "api": [
+    300,
+    270
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET s://api.easy-orders.net/api/v1/plugins/upsell/product/eccbfcb3-3116-4915-a446-99db072c939f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark"
+  ],
+  "min": 3.1
+ },
+ {
+  "test": "Vanilla-28-Kayali-Woman",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "name": "كيالي فانيلا 28 - للجنسين",
+   "radios": [
+    [
+     "100 ملي",
+     false
+    ],
+    [
+     "10 ملي تستر",
+     false
+    ]
+   ],
+   "price": 270,
+   "sub": 270,
+   "notes": false,
+   "bad": [],
+   "api": [
+    300,
+    270
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET s://api.easy-orders.net/api/v1/plugins/upsell/product/4ca62bfe-c53b-496b-ac50-842c4e1e3bba",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark"
+  ],
+  "min": 3.4
+ },
+ {
+  "test": "Polo-Blue",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "name": "بولو بلو",
+   "radios": [
+    [
+     "100 ملي",
+     false
+    ],
+    [
+     "10 ملي تستر",
+     false
+    ]
+   ],
+   "price": 270,
+   "sub": 270,
+   "notes": false,
+   "bad": [],
+   "api": [
+    300,
+    270
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET s://api.easy-orders.net/api/v1/plugins/upsell/product/04a17f7b-4432-4b3d-9537-025a1fea85f8",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 3.6
+ },
+ {
+  "test": "La-Vie-Est-Belle-Lancome",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "name": "لافي بيل - لانكوم",
+   "radios": [
+    [
+     "100 ملي",
+     false
+    ],
+    [
+     "10 ملي تستر",
+     false
+    ]
+   ],
+   "price": 270,
+   "sub": 270,
+   "notes": false,
+   "bad": [],
+   "api": [
+    300,
+    270
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET s://api.easy-orders.net/api/v1/plugins/upsell/product/7d35939a-ff7a-4d21-99c0-ae7a0e4396f7",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block"
+  ],
+  "min": 3.8
+ }
+]
