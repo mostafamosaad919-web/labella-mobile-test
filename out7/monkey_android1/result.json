@@ -1,0 +1,772 @@
+[
+ {
+  "test": "session 1",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/products/FLOWEROUD",
+   "steps": 70,
+   "last": [
+    "tap LI عود وود - للجنسين 5",
+    "tap IMG ",
+    "tap IMG "
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 1.3
+ },
+ {
+  "test": "session 2",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/products/bundle-two",
+   "steps": 71,
+   "last": [
+    "press Mohamed Waheed",
+    "tap A WHATSAPP",
+    "scroll"
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f"
+  ],
+  "min": 2.8
+ },
+ {
+  "test": "session 3",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/products/Layton-Exclusif",
+   "steps": 72,
+   "last": [
+    "press TIKTOK",
+    "tap DIV LA BELLA PERFUME An",
+    "tap DIV "
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET tps://apps.easy-orders.net/api/v1/otp/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f/is-active",
+   "400 GET s://api.easy-orders.net/api/v1/plugins/upsell/product/93da911a-eed5-48fe-bf72-04a1866ec9f8",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 4.2
+ },
+ {
+  "test": "session 4",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/search",
+   "steps": 71,
+   "last": [
+    "tap H1 عود مراكوجا - رجالي",
+    "tap BODY Open menu Search 1 i",
+    "tap svg "
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark"
+  ],
+  "min": 5.5
+ },
+ {
+  "test": "session 5",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/pages/shipping-policy",
+   "steps": 71,
+   "last": [
+    "tap IMG ",
+    "press Open menu",
+    "tap A سياسة الشحن"
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 7
+ },
+ {
+  "test": "session 6",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/search",
+   "steps": 72,
+   "last": [
+    "scroll",
+    "tap DIV ",
+    "scroll"
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET s://api.easy-orders.net/api/v1/plugins/upsell/product/93da911a-eed5-48fe-bf72-04a1866ec9f8",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang"
+  ],
+  "min": 8.4
+ },
+ {
+  "test": "session 7",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/search",
+   "steps": 70,
+   "last": [
+    "scroll",
+    "tap DIV LA BELLA PERFUME An",
+    "scroll"
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f"
+  ],
+  "min": 9.8
+ },
+ {
+  "test": "session 8",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/",
+   "steps": 71,
+   "last": [
+    "tap BUTTON 🎩 المناسبات",
+    "back",
+    "press L B جديد ✨ مساعدك الشخصي "
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public"
+  ],
+  "min": 11.4
+ },
+ {
+  "test": "session 9",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/collections/new-collection",
+   "steps": 70,
+   "last": [
+    "scroll",
+    "press ",
+    "back"
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public"
+  ],
+  "min": 13
+ },
+ {
+  "test": "session 10",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/products/Khamrah-Lattafa-Woman",
+   "steps": 73,
+   "last": [
+    "tap IMG ",
+    "tap DIV SHOP All باسيفك شيل ",
+    "tap DIV SHOP All باسيفك شيل "
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell"
+  ],
+  "min": 14.6
+ },
+ {
+  "test": "session 11",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/collections/bundles",
+   "steps": 72,
+   "last": [
+    "tap IMG ",
+    "back",
+    "tap DIV انفكتس - رجالي +"
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell"
+  ],
+  "min": 15.9
+ },
+ {
+  "test": "session 12",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/collections/Men-perfumes",
+   "steps": 71,
+   "last": [
+    "press الأعلى تقييما",
+    "press items in cart, view bag",
+    "tap DIV سلة التسوق Close pan"
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET s://api.easy-orders.net/api/v1/plugins/upsell/product/93da911a-eed5-48fe-bf72-04a1866ec9f8",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang"
+  ],
+  "min": 17.1
+ },
+ {
+  "test": "session 13",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/collections/Shopall",
+   "steps": 70,
+   "last": [
+    "tap IMG ",
+    "tap IMG ",
+    "scroll"
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f"
+  ],
+  "min": 18.5
+ },
+ {
+  "test": "session 14",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/collections/Oriental-perfumes-men",
+   "steps": 71,
+   "last": [
+    "scroll",
+    "scroll",
+    "press "
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET tps://apps.easy-orders.net/api/v1/otp/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f/is-active"
+  ],
+  "min": 19.9
+ },
+ {
+  "test": "session 15",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/collections/Women-perfumes",
+   "steps": 70,
+   "last": [
+    "tap DIV سلة المشتريات فارغة ",
+    "scroll",
+    "tap DIV سلة المشتريات فارغة "
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 21.2
+ },
+ {
+  "test": "session 16",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/collections/bundles",
+   "steps": 71,
+   "last": [
+    "press الأقسام",
+    "tap A ",
+    "press FACEBOOK"
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 22.8
+ },
+ {
+  "test": "session 17",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/?lbstage=1",
+   "steps": 70,
+   "last": [
+    "scroll",
+    "press ",
+    "scroll"
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f"
+  ],
+  "min": 24.4
+ },
+ {
+  "test": "session 18",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/search",
+   "steps": 72,
+   "last": [
+    "press Search",
+    "tap H3 الصفحات",
+    "tap BODY Open menu Search ite"
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f"
+  ],
+  "min": 25.7
+ },
+ {
+  "test": "session 19",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/collections/Oriental-perfumes-men",
+   "steps": 71,
+   "last": [
+    "press ",
+    "scroll",
+    "type"
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public"
+  ],
+  "min": 27.3
+ },
+ {
+  "test": "session 20",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/collections/bundles",
+   "steps": 72,
+   "last": [
+    "press Mohamed Waheed",
+    "tap DIV سلة المشتريات فارغة ",
+    "scroll"
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET tps://apps.easy-orders.net/api/v1/otp/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f/is-active"
+  ],
+  "min": 29.2
+ },
+ {
+  "test": "session 21",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/collections/Oriental-perfumes-men",
+   "steps": 71,
+   "last": [
+    "scroll",
+    "back",
+    "back"
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f"
+  ],
+  "min": 30.6
+ },
+ {
+  "test": "session 22",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/products/Alexandria-II-Xerjoff-Woman",
+   "steps": 72,
+   "last": [
+    "press الصفحات",
+    "scroll",
+    "tap DIV LA BELLA PERFUME An"
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang"
+  ],
+  "min": 31.9
+ },
+ {
+  "test": "session 23",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/collections/Women-perfumes",
+   "steps": 72,
+   "last": [
+    "tap DIV LA BELLA PERFUME An",
+    "tap DIV الأقسام الصفحات",
+    "scroll"
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET s://api.easy-orders.net/api/v1/plugins/upsell/product/93da911a-eed5-48fe-bf72-04a1866ec9f8",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 33.6
+ },
+ {
+  "test": "session 24",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/products/Sauvage-Dior",
+   "steps": 70,
+   "last": [
+    "tap STRONG رشه لما...",
+    "press ",
+    "tap IMG "
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f"
+  ],
+  "min": 35.1
+ },
+ {
+  "test": "session 25",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/products/bundle-six",
+   "steps": 72,
+   "last": [
+    "tap DIV 🎁 FREE TESTER اختر ",
+    "scroll",
+    "press +"
+   ]
+  },
+  "errors": [
+   "Failed to execute 'createRadialGradient' on 'CanvasRenderingContext2D': The provided double value is non-finite."
+  ],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 36.4
+ },
+ {
+  "test": "session 26",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/collections/Oriental-perfumes-women",
+   "steps": 70,
+   "last": [
+    "press ",
+    "type",
+    "type"
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell"
+  ],
+  "min": 37.9
+ },
+ {
+  "test": "session 27",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/products/bundle-two",
+   "steps": 71,
+   "last": [
+    "scroll",
+    "scroll",
+    "press "
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public"
+  ],
+  "min": 39.4
+ },
+ {
+  "test": "session 28",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/",
+   "steps": 71,
+   "last": [
+    "tap DIV LA BELLA PERFUME شوف",
+    "scroll",
+    "press "
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 40.7
+ },
+ {
+  "test": "session 29",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/?lbstage=1",
+   "steps": 72,
+   "last": [
+    "tap DIV ",
+    "back",
+    "tap SECTION رشّة من لابيلا الكل "
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell"
+  ],
+  "min": 42.3
+ },
+ {
+  "test": "session 30",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/collections/Toulat",
+   "steps": 70,
+   "last": [
+    "tap DIV تولات الزيوت الخام ع",
+    "press ",
+    "tap DIV 1"
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark"
+  ],
+  "min": 43.6
+ },
+ {
+  "test": "session 31",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/products/bundle-three",
+   "steps": 71,
+   "last": [
+    "tap IMG ",
+    "scroll",
+    "tap DIV اختر العرض المناسب "
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 44.8
+ },
+ {
+  "test": "session 32",
+  "ok": true,
+  "note": {
+   "bad": "",
+   "url": "https://www.labella-perfume.com/products/Vanilla-Tom-Ford-Man",
+   "steps": 71,
+   "last": [
+    "press ",
+    "scroll",
+    "tap DIV العطور الشرقية - رجا"
+   ]
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang"
+  ],
+  "min": 46.2
+ }
+]
