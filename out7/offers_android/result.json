@@ -1,0 +1,800 @@
+[
+ {
+  "test": "bundle-two round 1",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    2,
+    2
+   ],
+   "sub": 510,
+   "lines": 5,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET tps://apps.easy-orders.net/api/v1/otp/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f/is-active",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f"
+  ],
+  "min": 0.3
+ },
+ {
+  "test": "bundle-three round 1",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    3,
+    3
+   ],
+   "sub": 720,
+   "lines": 6,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 0.6
+ },
+ {
+  "test": "bundle-four round 1",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    4,
+    4
+   ],
+   "sub": 940,
+   "lines": 6,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f"
+  ],
+  "min": 1
+ },
+ {
+  "test": "bundle-five round 1",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    5,
+    5
+   ],
+   "sub": 1150,
+   "lines": 8,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 1.3
+ },
+ {
+  "test": "bundle-six round 1",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    6,
+    6
+   ],
+   "sub": 1380,
+   "lines": 9,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public"
+  ],
+  "min": 1.7
+ },
+ {
+  "test": "bundle-seven round 1",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    7,
+    7
+   ],
+   "sub": 1610,
+   "lines": 11,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 2.1
+ },
+ {
+  "test": "bundle-eight round 1",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    8,
+    8
+   ],
+   "sub": 1840,
+   "lines": 12,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public"
+  ],
+  "min": 2.4
+ },
+ {
+  "test": "bundle-nine round 1",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    9,
+    9
+   ],
+   "sub": 2070,
+   "lines": 13,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET tps://apps.easy-orders.net/api/v1/otp/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f/is-active",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f"
+  ],
+  "min": 2.9
+ },
+ {
+  "test": "bundle-ten round 1",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    10,
+    10
+   ],
+   "sub": 2300,
+   "lines": 13,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET tps://apps.easy-orders.net/api/v1/otp/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f/is-active"
+  ],
+  "min": 3.3
+ },
+ {
+  "test": "bundle-vip round 1",
+  "try": 1,
+  "ok": false,
+  "fail": "page.waitForSelector: Timeout 30000ms exceeded. Call log: - waiting for locator('[name=full_name]:visible') to be visible",
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET tps://apps.easy-orders.net/api/v1/otp/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f/is-active"
+  ],
+  "min": 4
+ },
+ {
+  "test": "bundle-vip round 1",
+  "try": 2,
+  "ok": false,
+  "fail": "page.waitForSelector: Timeout 30000ms exceeded. Call log: - waiting for locator('[name=full_name]:visible') to be visible",
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET tps://apps.easy-orders.net/api/v1/otp/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f/is-active",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f"
+  ],
+  "min": 4.7
+ },
+ {
+  "test": "bundle-two round 2",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    2,
+    2
+   ],
+   "sub": 510,
+   "lines": 5,
+   "stillEnabledAfterFull": 0,
+   "edit": "/products/bundle-two 0/2",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET tps://apps.easy-orders.net/api/v1/otp/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f/is-active",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 5.1
+ },
+ {
+  "test": "bundle-three round 2",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    3,
+    3
+   ],
+   "sub": 720,
+   "lines": 6,
+   "stillEnabledAfterFull": 0,
+   "edit": "/products/bundle-three 0/3",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f"
+  ],
+  "min": 5.6
+ },
+ {
+  "test": "bundle-four round 2",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    4,
+    4
+   ],
+   "sub": 940,
+   "lines": 7,
+   "stillEnabledAfterFull": 0,
+   "edit": "/products/bundle-four 0/4",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang"
+  ],
+  "min": 6
+ },
+ {
+  "test": "bundle-five round 2",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    5,
+    5
+   ],
+   "sub": 1150,
+   "lines": 8,
+   "stillEnabledAfterFull": 0,
+   "edit": "/products/bundle-five 0/5",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET tps://apps.easy-orders.net/api/v1/otp/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f/is-active",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark"
+  ],
+  "min": 6.5
+ },
+ {
+  "test": "bundle-six round 2",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    6,
+    6
+   ],
+   "sub": 1380,
+   "lines": 10,
+   "stillEnabledAfterFull": 0,
+   "edit": "/products/bundle-six 0/6",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f"
+  ],
+  "min": 7
+ },
+ {
+  "test": "bundle-seven round 2",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    7,
+    7
+   ],
+   "sub": 1610,
+   "lines": 11,
+   "stillEnabledAfterFull": 0,
+   "edit": "/products/bundle-seven 0/7",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 7.5
+ },
+ {
+  "test": "bundle-eight round 2",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    8,
+    8
+   ],
+   "sub": 1840,
+   "lines": 12,
+   "stillEnabledAfterFull": 0,
+   "edit": "/products/bundle-eight 0/8",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f"
+  ],
+  "min": 8
+ },
+ {
+  "test": "bundle-nine round 2",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    9,
+    9
+   ],
+   "sub": 2070,
+   "lines": 12,
+   "stillEnabledAfterFull": 0,
+   "edit": "/products/bundle-nine 0/9",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block"
+  ],
+  "min": 8.6
+ },
+ {
+  "test": "bundle-ten round 2",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    10,
+    10
+   ],
+   "sub": 2300,
+   "lines": 12,
+   "stillEnabledAfterFull": 0,
+   "edit": "/products/bundle-ten 0/10",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block"
+  ],
+  "min": 9.1
+ },
+ {
+  "test": "bundle-vip round 2",
+  "try": 1,
+  "ok": false,
+  "fail": "page.waitForSelector: Timeout 30000ms exceeded. Call log: - waiting for locator('[name=full_name]:visible') to be visible",
+  "errors": [],
+  "http": [
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block"
+  ],
+  "min": 9.8
+ },
+ {
+  "test": "bundle-vip round 2",
+  "try": 2,
+  "ok": false,
+  "fail": "page.waitForSelector: Timeout 30000ms exceeded. Call log: - waiting for locator('[name=full_name]:visible') to be visible",
+  "errors": [],
+  "http": [
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark"
+  ],
+  "min": 10.5
+ },
+ {
+  "test": "bundle-two round 3",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    2,
+    2
+   ],
+   "sub": 510,
+   "lines": 5,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 10.9
+ },
+ {
+  "test": "bundle-three round 3",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    3,
+    3
+   ],
+   "sub": 720,
+   "lines": 6,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block"
+  ],
+  "min": 11.3
+ },
+ {
+  "test": "bundle-four round 3",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    4,
+    4
+   ],
+   "sub": 940,
+   "lines": 7,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET tps://apps.easy-orders.net/api/v1/otp/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f/is-active",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f"
+  ],
+  "min": 11.7
+ },
+ {
+  "test": "bundle-five round 3",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    5,
+    5
+   ],
+   "sub": 1150,
+   "lines": 8,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang"
+  ],
+  "min": 12.2
+ },
+ {
+  "test": "bundle-six round 3",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    6,
+    6
+   ],
+   "sub": 1380,
+   "lines": 10,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell"
+  ],
+  "min": 12.6
+ },
+ {
+  "test": "bundle-seven round 3",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    7,
+    7
+   ],
+   "sub": 1610,
+   "lines": 11,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET tps://apps.easy-orders.net/api/v1/otp/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f/is-active",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark"
+  ],
+  "min": 13.1
+ },
+ {
+  "test": "bundle-eight round 3",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    8,
+    8
+   ],
+   "sub": 1840,
+   "lines": 12,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/multi-lang"
+  ],
+  "min": 13.6
+ },
+ {
+  "test": "bundle-nine round 3",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    9,
+    9
+   ],
+   "sub": 2070,
+   "lines": 12,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/downsell",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup"
+  ],
+  "min": 14.1
+ },
+ {
+  "test": "bundle-ten round 3",
+  "try": 1,
+  "ok": true,
+  "note": {
+   "got": [
+    10,
+    10
+   ],
+   "sub": 2300,
+   "lines": 14,
+   "stillEnabledAfterFull": 0,
+   "edit": "none",
+   "bad": []
+  },
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block"
+  ],
+  "min": 14.6
+ },
+ {
+  "test": "bundle-vip round 3",
+  "try": 1,
+  "ok": false,
+  "fail": "page.waitForSelector: Timeout 30000ms exceeded. Call log: - waiting for locator('[name=full_name]:visible') to be visible",
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/sales-popup",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/spam-blocker"
+  ],
+  "min": 15.3
+ },
+ {
+  "test": "bundle-vip round 3",
+  "try": 2,
+  "ok": false,
+  "fail": "page.waitForSelector: Timeout 30000ms exceeded. Call log: - waiting for locator('[name=full_name]:visible') to be visible",
+  "errors": [],
+  "http": [
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/remove-watermark",
+   "400 GET https://apps.easy-orders.net/api/v1/newsletter/store/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET s.easy-orders.net/api/v1/store-payment-methods/tamara/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET ts.easy-orders.net/api/v1/store-payment-methods/tabby/0ef97a22-2375-46f3-8bbf-7a718f6bc98f",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/store-plugins/is-active/vpn-block",
+   "400 GET https://api.easy-orders.net/api/v1/plugins/social-links/public"
+  ],
+  "min": 16
+ }
+]
